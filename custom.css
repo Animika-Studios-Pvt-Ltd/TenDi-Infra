@@ -1,3 +1,6 @@
+@import url("header.css");
+@import url("footer.css");
+
 /* -------------------------------- Fonts: PlusJakartaSans (300, 400, 500, 600) -------------------------------- */
 @font-face {
   font-family: "PlusJakartaSans-Light";
@@ -50,172 +53,7 @@ p {
 }
 
 
-/* -------------------------------- 1. Header Section -------------------------------- */
-.site-header {
-  position: absolute;
-  top: 30px;
-  left: 0;
-  width: 100%;
-  z-index: 100;
-}
-
-.header-fluid {
-  padding-left: 60px;
-  padding-right: 60px;
-}
-
-.header-bar {
-  background-color: #edf4fc;
-  border-radius: 12px;
-  padding: 10px 30px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  box-shadow: 0 8px 28px rgba(26, 46, 89, 0.08);
-  position: relative;
-}
-
-.header-brand {
-  display: inline-flex;
-  align-items: center;
-  text-decoration: none;
-  flex-shrink: 0;
-}
-
-.header-brand img {
-  display: block;
-  width: auto;
-  max-width: 100%;
-}
-
-.header-nav {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-grow: 1;
-  margin-left: 48px;
-}
-
-.header-nav ul {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-grow: 1;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  gap: 28px;
-}
-
-.header-nav ul li a {
-  font-size: 20px;
-  font-family: "PlusJakartaSans-Regular";
-  color: #1a2e59;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: color 0.2s ease;
-}
-
-.header-nav ul li a:hover {
-  color: #ea4f24;
-}
-
-.header-actions {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 18px;
-  font-family: "PlusJakartaSans-Regular";
-  color: #1a2e59;
-  flex-shrink: 0;
-}
-
-.header-actions a {
-  color: #1a2e59;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: color 0.2s ease;
-}
-
-.header-actions a:hover {
-  color: #ea4f24;
-}
-
-.header-actions span {
-  color: #94a3b8;
-}
-
-.header-menu-toggle {
-  display: none;
-  flex-direction: column;
-  justify-content: center;
-  gap: 5px;
-  width: 36px;
-  height: 36px;
-  background: transparent;
-  border: 1px solid rgba(26, 46, 89, 0.2);
-  border-radius: 4px;
-  padding: 6px;
-  cursor: pointer;
-}
-
-.header-menu-toggle span {
-  display: block;
-  width: 100%;
-  height: 2px;
-  background-color: #1a2e59;
-  border-radius: 2px;
-}
-
-@media (max-width: 991.98px) {
-  .header-menu-toggle {
-    display: flex;
-  }
-
-  .header-nav {
-    display: none;
-    position: absolute;
-    top: calc(100% + 8px);
-    left: 0;
-    right: 0;
-    margin-left: 0;
-    background-color: #ffffff;
-    border-radius: 6px;
-    padding: 20px 24px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 18px;
-    box-shadow: 0 12px 30px rgba(26, 46, 89, 0.14);
-  }
-
-  .header-nav.is-open {
-    display: flex;
-  }
-
-  .header-nav ul {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-    width: 100%;
-  }
-}
-
-@media (max-width: 767.98px) {
-  .header-fluid {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-
-  .header-bar {
-    padding: 12px 18px;
-  }
-
-  .header-brand img {
-    height: 38px;
-  }
-}
-
-/* -------------------------------- 2. Hero Banner Section -------------------------------- */
+/* -------------------------------- 1. Hero Banner Section -------------------------------- */
 .hero-banner {
   position: relative;
   width: 100%;
@@ -339,7 +177,7 @@ p {
   }
 }
 
-/* -------------------------------- 3. Intro Section -------------------------------- */
+/* -------------------------------- 2. Intro Section -------------------------------- */
 .intro-section {
   background-color: #ffffff;
   padding: 60px 0;
@@ -378,7 +216,7 @@ p {
   font-family: "PlusJakartaSans-Regular";
   color: #264aa0;
   text-decoration: none;
-  transition: color 0.2s ease, transform 0.2s ease;
+  transition: color 0.2s ease;
 }
 
 .intro-section a:hover {
@@ -396,7 +234,7 @@ p {
   transform: translateX(4px);
 }
 
-/* -------------------------------- 4. Tendi Advantage Section -------------------------------- */
+/* -------------------------------- 3. Tendi Advantage Section -------------------------------- */
 .advantage-section {
   background-image: url("images/tendi-advantage.webp");
   background-position: right center;
@@ -406,15 +244,6 @@ p {
   display: flex;
   align-items: center;
   padding: 100px 0;
-  overflow: hidden;
-}
-
-.advantage-section .row {
-  align-items: center;
-}
-
-.advantage-content {
-  padding: 0;
 }
 
 .advantage-section h2 {
@@ -435,7 +264,7 @@ p {
   font-family: "PlusJakartaSans-Regular";
   color: #264aa0;
   text-decoration: none;
-  transition: color 0.2s ease, transform 0.2s ease;
+  transition: color 0.2s ease;
 }
 
 .advantage-section a:hover {
@@ -467,7 +296,6 @@ p {
   .advantage-section {
     min-height: 320px;
     padding: 54px 0;
-    background-position: left center;
   }
 
   .advantage-section h2 {
@@ -475,7 +303,7 @@ p {
   }
 }
 
-/* -------------------------------- 5. Core Competence Section -------------------------------- */
+/* -------------------------------- 4. Core Competence Section -------------------------------- */
 .competence-section {
   background-color: #ffffff;
   padding: 74px 0;
@@ -536,7 +364,7 @@ p {
   }
 }
 
-/* -------------------------------- 6. Verticals Section -------------------------------- */
+/* -------------------------------- 5. Verticals Section -------------------------------- */
 .verticals-section {
   background-color: #1a2e59;
   padding: 74px 0 64px;
@@ -659,7 +487,7 @@ p {
   }
 }
 
-/* -------------------------------- 7. Services Section -------------------------------- */
+/* -------------------------------- 6. Services Section -------------------------------- */
 .services-section {
   background-color: #ffffff;
   padding: 78px 0;
@@ -753,7 +581,7 @@ p {
   }
 }
 
-/* -------------------------------- 8. The Ten Dimensions Section -------------------------------- */
+/* -------------------------------- 7. The Ten Dimensions Section -------------------------------- */
 .dimensions-section {
   background-color: #f2f4f7;
   padding: 64px 0;
@@ -913,7 +741,7 @@ p {
   }
 }
 
-/* -------------------------------- 9. Success Stories Section -------------------------------- */
+/* -------------------------------- 8. Success Stories Section -------------------------------- */
 .stories-section {
   background-color: #ffffff;
   padding: 86px 0 74px;
@@ -1020,7 +848,7 @@ p {
   }
 }
 
-/* -------------------------------- 10. Testimonials Section -------------------------------- */
+/* -------------------------------- 9. Testimonials Section -------------------------------- */
 .testimonials-section {
   background-color: #d9ecfa;
   padding: 54px 0;
@@ -1107,7 +935,7 @@ p {
   }
 }
 
-/* -------------------------------- 11. Clients Section -------------------------------- */
+/* -------------------------------- 10. Clients Section -------------------------------- */
 .clients-section {
   background-color: #ffffff;
   padding: 66px 0 74px;
@@ -1139,117 +967,4 @@ p {
 .client-logo-box:hover {
   background-color: #e6eaf1;
   box-shadow: 0 4px 14px rgba(26, 46, 89, 0.06);
-}
-
-/* -------------------------------- 12. Footer Section -------------------------------- */
-.site-footer {
-  background-color: #1a2e59;
-  color: #ffffff;
-}
-
-.footer-main {
-  padding: 58px 0 48px;
-}
-
-.footer-row {
-  row-gap: 32px;
-}
-
-.footer-brand-col img {
-  display: block;
-  height: 38px;
-  width: auto;
-  max-width: 100%;
-  margin-bottom: 22px;
-}
-
-.footer-address-label {
-  font-size: 14px;
-  font-family: "PlusJakartaSans-Medium";
-  color: rgba(255, 255, 255, 0.9);
-  margin: 0 0 6px;
-}
-
-.footer-address-text {
-  font-size: 13px;
-  font-family: "PlusJakartaSans-Light";
-  color: rgba(255, 255, 255, 0.78);
-  margin: 0;
-  line-height: 1.6;
-}
-
-.site-footer ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.site-footer ul li a {
-  font-size: 14px;
-  font-family: "PlusJakartaSans-Regular";
-  color: rgba(255, 255, 255, 0.85);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.site-footer ul li a:hover {
-  color: #f17821;
-}
-
-.footer-social-wrap {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 14px;
-}
-
-.footer-social-wrap a {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
-  text-decoration: none;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
-}
-
-.footer-social-wrap a:hover {
-  background-color: #ea4f24;
-  border-color: #ea4f24;
-  color: #ffffff;
-}
-
-.footer-social-wrap i {
-  font-size: 14px;
-  line-height: 1;
-}
-
-.footer-bottom {
-  background-color: #132244;
-  padding: 14px 0;
-}
-
-.footer-bottom-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.footer-bottom p {
-  margin: 0;
-  color: rgba(255, 255, 255, 0.72);
-}
-
-@media (max-width: 991.98px) {
-  .footer-social-wrap {
-    justify-content: flex-start;
-  }
 }

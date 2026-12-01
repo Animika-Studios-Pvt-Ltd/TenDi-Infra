@@ -1,0 +1,112 @@
+/* -------------------------------- Footer Section -------------------------------- */
+.site-footer {
+  background-color: #1a2e59;
+  color: #ffffff;
+}
+
+.footer-main {
+  padding: 58px 0 48px;
+}
+
+.footer-row {
+  row-gap: 32px;
+}
+
+.footer-brand-col img {
+  display: block;
+  height: 38px;
+  width: auto;
+  max-width: 100%;
+  margin-bottom: 22px;
+}
+
+.footer-address-label {
+  font-size: 14px;
+  font-family: "PlusJakartaSans-Medium";
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 6px;
+}
+
+.footer-address-text {
+  font-size: 13px;
+  font-family: "PlusJakartaSans-Light";
+  color: rgba(255, 255, 255, 0.78);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.site-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.site-footer ul li a {
+  font-size: 14px;
+  font-family: "PlusJakartaSans-Regular";
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-footer ul li a:hover {
+  color: #f17821;
+}
+
+.footer-social-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+}
+
+.footer-social-wrap a {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.footer-social-wrap a:hover {
+  background-color: #ea4f24;
+  border-color: #ea4f24;
+  color: #ffffff;
+}
+
+.footer-social-wrap i {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.footer-bottom {
+  background-color: #132244;
+  padding: 14px 0;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+@media (max-width: 991.98px) {
+  .footer-social-wrap {
+    justify-content: flex-start;
+  }
+}
