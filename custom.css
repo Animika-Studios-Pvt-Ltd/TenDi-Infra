@@ -406,6 +406,7 @@ p {
 .verticals-carousel {
   max-width: 1020px;
   margin: 0 auto;
+  padding-top: 95px;
 }
 
 .verticals-grid {
@@ -415,15 +416,15 @@ p {
 }
 
 .verticals-section article {
-  background: linear-gradient(135deg, rgba(105, 165, 225, 0.36) 0%, rgba(26, 46, 89, 0) 75%);
-  padding: 0 24px 30px;
+  background: linear-gradient(150deg, rgba(105, 165, 225, 0.36) 0%, rgba(26, 46, 89, 0) 75%);
+  padding: 1px 24px 34px;
   text-align: center;
   height: 100%;
   transition: transform 0.25s ease;
 }
 
 .verticals-section .col-lg-3:nth-child(even) article {
-  background: linear-gradient(315deg, rgba(105, 165, 225, 0.36) 0%, rgba(26, 46, 89, 0) 75%);
+  background: linear-gradient(330deg, rgba(105, 165, 225, 0.36) 0%, rgba(26, 46, 89, 0) 75%);
 }
 
 .verticals-section article:hover {
@@ -431,9 +432,9 @@ p {
 }
 
 .vertical-card-thumb {
-  width: 110px;
-  height: 110px;
-  margin: -50px auto 18px;
+  width: 116px;
+  height: 130px;
+  margin: -65px auto 20px;
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
