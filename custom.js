@@ -23,44 +23,39 @@ document.addEventListener("DOMContentLoaded", () => {
       {
         img: "images/residential.webp",
         title: "Residential",
-        text: "High-rise apartments, gated villas, and integrated townships."
+        text: "Homes, apartments and residential communities."
       },
       {
         img: "images/commercial.webp",
         title: "Commercial",
-        text: "Grade-A office towers, retail hubs, and corporate campuses."
+        text: "Offices, business centres and commercial developments."
       },
       {
         img: "images/industrial.webp",
         title: "Industrial",
-        text: "Manufacturing plants, logistics parks, and heavy-load warehouses."
+        text: "Manufacturing facilities and industrial structures."
       },
       {
         img: "images/institutional.webp",
         title: "Institutional",
-        text: "Educational campuses, healthcare centers, and civic facilities."
+        text: "Educational institutions, campuses and specialised facilities."
       }
     ],
     [
       {
         img: "images/government.webp",
         title: "Government",
-        text: "Administrative complexes, civic buildings, and public utilities."
+        text: "Government buildings and public-sector developments."
       },
       {
         img: "images/public-infrastructure.webp",
         title: "Public Infrastructure",
-        text: "Transit hubs, bridges, and urban utility corridors."
+        text: "Civil infrastructure and essential public facilities."
       },
       {
         img: "images/sustainable-buildings.webp",
         title: "Sustainable Buildings",
-        text: "LEED-certified green developments and net-zero facilities."
-      },
-      {
-        img: "images/commercial.webp",
-        title: "Mixed-Use",
-        text: "Integrated urban developments combining retail, work, and living."
+        text: "Resource-efficient and environmentally conscious developments."
       }
     ]
   ];
@@ -90,7 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>`
       )
       .join("");
-    verticalsCounter.textContent = `0${index + 1}/0${verticalsSlides.length}`;
+    verticalsCounter.innerHTML = `<u>0${index + 1}</u>/0${verticalsSlides.length}`;
   }
 
   if (verticalsPrev && verticalsNext) {

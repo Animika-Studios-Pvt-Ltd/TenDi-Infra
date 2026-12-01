@@ -375,63 +375,68 @@ p {
 /* -------------------------------- 5. Verticals Section -------------------------------- */
 .verticals-section {
   background-color: #1a2e59;
-  padding: 74px 0 64px;
+  padding: 40px 0;
   color: #ffffff;
 }
-
-.verticals-header {
-  text-align: center;
-  max-width: 720px;
-  margin: 0 auto 52px;
-}
-
 .verticals-section h2 {
-  margin: 0 0 10px;
+  margin: 0 0 8px;
+  background: none;
+  -webkit-text-fill-color: #ffffff;
   color: #ffffff;
+  text-align: center;
 }
 
 .verticals-tagline {
-  font-size: 16px;
-  font-family: "PlusJakartaSans-Regular";
-  color: #82b8f8;
-  margin: 0 0 12px;
+  font-size: 24px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #56b4f5;
+  margin: 0 0 8px;
+  text-align: center;
 }
 
 .verticals-description {
-  font-size: 14px;
-  font-family: "PlusJakartaSans-Light";
-  color: rgba(255, 255, 255, 0.84);
+  color: rgba(255, 255, 255, 0.9);
   margin: 0;
+  line-height: 1.5;
+  max-width: 60%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.verticals-carousel {
+  max-width: 1020px;
+  margin: 0 auto;
 }
 
 .verticals-grid {
-  row-gap: 44px;
+  --bs-gutter-x: 0;
+  row-gap: 64px;
+  justify-content: center;
 }
 
 .verticals-section article {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 6px;
-  padding: 0 18px 24px;
+  background: linear-gradient(135deg, rgba(105, 165, 225, 0.36) 0%, rgba(26, 46, 89, 0) 75%);
+  padding: 0 24px 30px;
   text-align: center;
   height: 100%;
-  margin-top: 28px;
-  transition: transform 0.25s ease, border-color 0.25s ease;
+  transition: transform 0.25s ease;
+}
+
+.verticals-section .col-lg-3:nth-child(even) article {
+  background: linear-gradient(315deg, rgba(105, 165, 225, 0.36) 0%, rgba(26, 46, 89, 0) 75%);
 }
 
 .verticals-section article:hover {
   transform: translateY(-4px);
-  border-color: rgba(241, 120, 33, 0.6);
 }
 
 .vertical-card-thumb {
-  width: 112px;
-  height: 112px;
-  margin: -34px auto 16px;
-  border-radius: 6px;
+  width: 110px;
+  height: 110px;
+  margin: -50px auto 18px;
+  border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
-  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
 }
 
 .vertical-card-thumb img {
@@ -442,39 +447,42 @@ p {
 }
 
 .verticals-section article h3 {
-  font-size: 16px;
-  font-family: "PlusJakartaSans-Medium";
-  color: #ffffff;
-  margin: 0 0 8px;
+  font-size: 20px;
+  font-family: "PlusJakartaSans-Regular";
+  color: #56b4f5;
+  margin: 0 0 10px;
 }
 
 .verticals-section article p {
-  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  font-family: "PlusJakartaSans-Light";
+  color: rgba(255, 255, 255, 0.92);
   margin: 0;
+  line-height: 1.45;
 }
 
 .verticals-controls {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   justify-content: flex-end;
-  margin-top: 26px;
+  margin-top: 32px;
 }
 
 .verticals-controls button {
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   background: transparent;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 17px;
+  font-size: 12px;
   line-height: 1;
   cursor: pointer;
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.75);
   color: #ffffff;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .verticals-controls button:hover {
@@ -483,10 +491,11 @@ p {
 }
 
 .verticals-controls span {
-  font-size: 13px;
-  font-family: "PlusJakartaSans-Medium";
-  margin-left: 4px;
-  color: rgba(255, 255, 255, 0.85);
+  font-size: 18px;
+  font-family: "PlusJakartaSans-Light";
+  margin-left: 6px;
+  color: #ffffff;
+  letter-spacing: 1px;
 }
 
 @media (max-width: 767.98px) {
