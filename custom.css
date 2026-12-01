@@ -240,10 +240,9 @@ p {
   background-position: right center;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  min-height: 560px;
+  min-height: 520px;
   display: flex;
   align-items: center;
-  padding: 100px 0;
 }
 
 .advantage-section h2 {
@@ -306,12 +305,17 @@ p {
 /* -------------------------------- 4. Core Competence Section -------------------------------- */
 .competence-section {
   background-color: #ffffff;
-  padding: 74px 0;
+  padding: 80px 0;
+}
+
+.competence-section .container-fluid {
+  width: 80%;
+  margin: 0 auto;
 }
 
 .competence-header {
   text-align: center;
-  margin-bottom: 46px;
+  margin-bottom: 50px;
 }
 
 .competence-section h2 {
@@ -322,6 +326,8 @@ p {
 
 .competence-header p {
   margin: 0;
+  font-size: 32px;
+  font-family: "PlusJakartaSans-Regular";
   color: #1a2e59;
 }
 
@@ -331,20 +337,18 @@ p {
 
 .competence-card {
   text-align: center;
-  padding: 12px 10px;
+  padding: 0;
 }
 
 .competence-icon-wrap {
-  height: 76px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 16px;
+  margin-bottom: 10px;
 }
 
 .competence-icon-wrap img {
   display: block;
-  max-height: 68px;
   max-width: 100%;
   width: auto;
   height: auto;
@@ -352,15 +356,19 @@ p {
 
 .competence-section h3 {
   margin: 0;
-  font-size: 15px;
+  font-size: 24px;
   font-family: "PlusJakartaSans-Medium";
   color: #1a2e59;
-  line-height: 1.4;
+  line-height: 1.35;
 }
 
 @media (max-width: 767.98px) {
   .competence-section {
     padding: 54px 0;
+  }
+
+  .competence-section .container-fluid {
+    width: 100%;
   }
 }
 
