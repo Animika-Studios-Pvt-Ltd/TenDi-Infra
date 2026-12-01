@@ -342,7 +342,7 @@ p {
 /* -------------------------------- 3. Intro Section -------------------------------- */
 .intro-section {
   background-color: #ffffff;
-  padding: 78px 0;
+  padding: 60px 0;
 }
 
 .intro-section .row {
@@ -374,7 +374,7 @@ p {
   align-items: center;
   gap: 10px;
   margin-top: 12px;
-  font-size: 18px;
+  font-size: 20px;
   font-family: "PlusJakartaSans-Regular";
   color: #264aa0;
   text-decoration: none;
@@ -398,8 +398,14 @@ p {
 
 /* -------------------------------- 4. Tendi Advantage Section -------------------------------- */
 .advantage-section {
-  background: linear-gradient(90deg, #d8ecfb 0%, #c8e3f9 55%, #b8dbf6 100%);
-  padding: 54px 0 0;
+  background-image: url("images/tendi-advantage.webp");
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  padding: 100px 0;
   overflow: hidden;
 }
 
@@ -408,7 +414,7 @@ p {
 }
 
 .advantage-content {
-  padding-bottom: 54px;
+  padding: 0;
 }
 
 .advantage-section h2 {
@@ -424,10 +430,10 @@ p {
 .advantage-section a {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  font-size: 14px;
-  font-family: "PlusJakartaSans-Medium";
-  color: #1a2e59;
+  gap: 10px;
+  font-size: 20px;
+  font-family: "PlusJakartaSans-Regular";
+  color: #264aa0;
   text-decoration: none;
   transition: color 0.2s ease, transform 0.2s ease;
 }
@@ -436,46 +442,36 @@ p {
   color: #ea4f24;
 }
 
-.advantage-section a span:last-child {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  border: 1px solid #1a2e59;
-  font-size: 12px;
+.advantage-section a i {
+  font-size: 16px;
   line-height: 1;
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  margin-top: 2px;
+  transition: transform 0.2s ease;
 }
 
-.advantage-section a:hover span:last-child {
-  border-color: #ea4f24;
-  transform: translateX(3px);
+.advantage-section a:hover i {
+  transform: translateX(4px);
 }
 
-.advantage-media {
-  display: flex;
-  justify-content: flex-end;
-  align-items: flex-end;
-}
-
-.advantage-media img {
-  display: block;
-  max-width: 100%;
-  max-height: 360px;
-  width: auto;
-  height: auto;
-  object-fit: contain;
+@media (max-width: 991.98px) {
+  .advantage-section {
+    background-attachment: scroll;
+    background-size: cover;
+    background-position: left center;
+    min-height: 380px;
+    padding: 64px 0;
+  }
 }
 
 @media (max-width: 767.98px) {
   .advantage-section {
-    padding-top: 44px;
+    min-height: 320px;
+    padding: 54px 0;
+    background-position: left center;
   }
 
-  .advantage-content {
-    padding-bottom: 24px;
+  .advantage-section h2 {
+    font-size: 31px;
   }
 }
 
