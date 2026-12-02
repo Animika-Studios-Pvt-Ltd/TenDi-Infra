@@ -104,81 +104,81 @@ document.addEventListener("DOMContentLoaded", () => {
     [
       {
         num: "01",
-        badgeClass: "dimension-badge-soft",
+        badgeClass: "dimension-badge-1",
         img: "images/engineering-expertise.webp",
         title: "Engineering Expertise",
-        desc: "Deep structural knowledge across complex terrains."
+        desc: "Engineering-led thinking at the heart of every decision."
       },
       {
         num: "02",
-        badgeClass: "dimension-badge-teal",
+        badgeClass: "dimension-badge-2",
         img: "images/domain-intelligence.webp",
         title: "Domain Intelligence",
-        desc: "Data-driven insights from decades of execution."
+        desc: "Deep industry experience. Informed execution."
       }
     ],
     [
       {
         num: "03",
-        badgeClass: "dimension-badge-soft",
-        img: "images/systematic-processes.webp",
-        title: "Systematic Processes",
-        desc: "Standardized workflows for predictable delivery."
+        badgeClass: "dimension-badge-3",
+        img: "images/engineering-precision.webp",
+        title: "Engineering Precision",
+        desc: "Structured SOPs that bring discipline to execution."
       },
       {
         num: "04",
-        badgeClass: "dimension-badge-teal",
-        img: "images/industry-standards.webp",
-        title: "Industry Standards",
-        desc: "Global benchmarks in safety and structural integrity."
+        badgeClass: "dimension-badge-4",
+        img: "images/systematic-processes.webp",
+        title: "Systematic Processes",
+        desc: "Structured SOPs that bring discipline to execution."
       }
     ],
     [
       {
         num: "05",
-        badgeClass: "dimension-badge-soft",
-        img: "images/advanced-methodologies.webp",
-        title: "Advanced Methodologies",
-        desc: "Modern formwork, pre-cast, and post-tension systems."
+        badgeClass: "dimension-badge-5",
+        img: "images/technology-integration.webp",
+        title: "Technology Integration",
+        desc: "ERP-enabled systems for smarter project management."
       },
       {
         num: "06",
-        badgeClass: "dimension-badge-teal",
-        img: "images/technology-integration.webp",
-        title: "Technology Integration",
-        desc: "BIM coordination and real-time site telemetry."
+        badgeClass: "dimension-badge-6",
+        img: "images/advanced-methodologies.webp",
+        title: "Advanced Methodologies",
+        desc: "Contemporary techniques for complex construction challenges."
       }
     ],
     [
       {
         num: "07",
-        badgeClass: "dimension-badge-soft",
-        img: "images/quality-assurance.webp",
-        title: "Quality Assurance",
-        desc: "Multi-stage material testing and audit protocols."
+        badgeClass: "dimension-badge-7",
+        img: "images/industry-standards.webp",
+        title: "Industry Standards",
+        desc: "Built around recognised technical and construction benchmarks."
       },
       {
         num: "08",
-        badgeClass: "dimension-badge-teal",
+        badgeClass: "dimension-badge-8",
         img: "images/compliance-governance.webp",
-        title: "Compliance Governance",
-        desc: "Transparent regulatory and environmental adherence."
+        title: "Compliance & Governance",
+        desc: "Responsible adherence to statutory and regulatory requirements."
       }
     ],
     [
       {
         num: "09",
-        badgeClass: "dimension-badge-soft",
-        img: "images/engineering-precision.webp",
-        title: "Engineering Precision",
-        desc: "Millimeter-level tolerances on every structural element."
+        badgeClass: "dimension-badge-9",
+        img: "images/professional-management.webp",
+        title: "Professional Management",
+        desc: "Clear accountability, coordination and control."
       },
       {
         num: "10",
-        badgeClass: "dimension-badge-teal",
-        img: "images/professional-management.webp",
-        title: "Professional Management",
-        desc: "Dedicated leadership from concept to commissioning."
+        badgeClass: "dimension-badge-10",
+        img: "images/quality-assurance.webp",
+        title: "Quality Assurance",
+        desc: "Quality embedded into every stage, not inspected in at the end."
       }
     ]
   ];
@@ -209,7 +209,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>`
       )
       .join("");
-    dimensionsCounter.textContent = `0${index + 1}/0${dimensionSlides.length}`;
+    dimensionsCounter.innerHTML = `<u>0${index + 1}</u>/0${dimensionSlides.length}`;
   }
 
   if (dimensionsPrev && dimensionsNext) {
