@@ -449,7 +449,7 @@ p {
 /* -------------------------------- 4. Core Competence Section -------------------------------- */
 .competence-section {
   background-color: #ffffff;
-  padding: 80px 0;
+  padding: 70px 0;
 }
 
 .competence-section .container-fluid {
@@ -479,6 +479,10 @@ p {
   row-gap: 28px;
 }
 
+.competence-grid .col-lg {
+  padding: 0 !important;
+}
+
 .competence-card {
   text-align: center;
   padding: 0;
@@ -501,18 +505,222 @@ p {
 .competence-section h3 {
   margin: 0;
   font-size: 24px;
-  font-family: "PlusJakartaSans-Medium";
+  font-family: "PlusJakartaSans-Regular";
   color: #1a2e59;
   line-height: 1.35;
 }
 
-@media (max-width: 767.98px) {
+@media (max-width: 1440px) {
   .competence-section {
-    padding: 54px 0;
+  padding: 60px 0;
+}
+
+  .competence-section .container-fluid {
+    width: 96%;
+  }
+
+  .competence-header {
+    margin-bottom: 44px;
+  }
+
+  .competence-header p {
+    font-size: 28px;
+  }
+
+  .competence-section h3 {
+    font-size: 21px;
+  }
+
+   .competence-icon-wrap {
+    margin-bottom: 0;
+   }
+
+  .competence-icon-wrap img {
+    max-height: 110px;
+  }
+}
+
+@media (max-width: 1366px) {
+  .competence-section {
+    padding: 50px 0;
   }
 
   .competence-section .container-fluid {
     width: 100%;
+  }
+
+  .competence-header {
+    margin-bottom: 40px;
+  }
+
+  .competence-header p {
+    font-size: 26px;
+  }
+
+  .competence-section h3 {
+    font-size: 20px;
+  }
+
+  .competence-icon-wrap img {
+    max-height: 100px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .competence-section {
+    padding: 40px 0;
+  }
+
+  .competence-header {
+    margin-bottom: 40px;
+  }
+
+  .competence-header p {
+    font-size: 24px;
+  }
+
+  .competence-section h3 {
+    font-size: 18px;
+  }
+
+  .competence-icon-wrap img {
+    max-height: 90px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .competence-section {
+    padding: 35px 0;
+  }
+
+  .competence-header {
+    margin-bottom: 32px;
+  }
+
+  .competence-header p {
+    font-size: 22px;
+  }
+
+  .competence-section h3 {
+    font-size: 17px;
+  }
+
+  .competence-icon-wrap img {
+    max-height: 80px;
+  }
+}
+
+@media (max-width: 991px) {
+  .competence-section {
+    padding: 30px 0;
+  }
+
+  .competence-header {
+    margin-bottom: 34px;
+  }
+
+  .competence-header p {
+    font-size: 20px;
+  }
+
+  .competence-section h3 {
+    font-size: 17px;
+  }
+
+  .competence-icon-wrap {
+    margin-bottom: 6px;
+  }
+
+  .competence-icon-wrap img {
+    max-height: 80px;
+  }
+}
+
+@media (max-width: 767px) {
+  .competence-section {
+    padding: 25px 0;
+  }
+
+  .competence-section .container-fluid {
+    width: 100%;
+  }
+
+  .competence-header {
+    margin-bottom: 28px;
+  }
+
+  .competence-header p {
+    font-size: 18px;
+  }
+
+  .competence-icon-wrap img {
+    max-height: 70px;
+  }
+
+  .competence-section h3 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 575px) {
+  .competence-section {
+    padding: 20px 0;
+  }
+
+  .competence-header {
+    margin-bottom: 20px;
+  }
+
+  .competence-section h2 {
+    margin-bottom: 4px;
+  }
+
+  .competence-header p {
+    font-size: 16px;
+  }
+
+  .competence-grid {
+    row-gap: 20px;
+  }
+
+  .competence-icon-wrap img {
+    max-height: 60px;
+  }
+
+  .competence-section h3 {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .competence-section {
+    padding: 15px 0;
+  }
+
+  .competence-header {
+    margin-bottom: 20px;
+  }
+
+  .competence-header p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 360px) {
+  .competence-section {
+    padding: 10px 0;
+  }
+
+  .competence-header {
+    margin-bottom: 16px;
+  }
+
+  .competence-header p {
+    font-size: 14px;
+  }
+
+  .competence-section h3 {
+    font-size: 14px;
   }
 }
 
