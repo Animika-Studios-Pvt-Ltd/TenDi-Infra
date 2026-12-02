@@ -23,17 +23,12 @@
   <header class="header-section">
     <div class="container-fluid header-fluid">
       <div class="header-bar">
-        <a href="index.html" class="header-brand">
+        <a href="#" class="header-brand">
           <img src="images/tendi-logo.webp" alt="TenDi Logo" />
         </a>
 
-        <button
-          type="button"
-          class="header-menu-toggle"
-          id="menuToggle"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-        >
+        <button type="button" class="header-menu-toggle" id="menuToggle" aria-label="Toggle navigation"
+          aria-expanded="false">
           <span></span>
           <span></span>
           <span></span>
@@ -41,8 +36,30 @@
 
         <nav class="header-nav" id="headerNav" aria-label="Primary Navigation">
           <ul>
-            <li><a href="index.html">About Us</a></li>
-            <li><a href="#">Projects</a></li>
+            <li>
+              <a href="index.html" aria-label="Home"><i class="bi bi-house"></i></a>
+            </li>
+            <li class="header-dropdown">
+              <a href="#">About Us <i class="fa-solid fa-chevron-down"></i></a>
+              <ul class="header-dropdown-menu">
+                <li><a href="#">Overview</a></li>
+                <li><a href="#">Management</a></li>
+                <li>
+                  <a href="vision-mission.html">Vision, Mission, Values</a>
+                </li>
+                <li><a href="#">Tendi Principle</a></li>
+              </ul>
+            </li>
+            <li class="header-dropdown">
+              <a href="#">Projects <i class="fa-solid fa-chevron-down"></i></a>
+              <ul class="header-dropdown-menu">
+                <li><a href="#">Residential</a></li>
+                <li><a href="#">Commercial</a></li>
+                <li><a href="#">Industrial</a></li>
+                <li><a href="#">Institutional</a></li>
+                <li><a href="#">Public Infrastructure</a></li>
+              </ul>
+            </li>
             <li><a href="#">Services</a></li>
             <li><a href="#">Quality</a></li>
             <li><a href="#">Clients</a></li>
