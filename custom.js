@@ -230,12 +230,20 @@ document.addEventListener("DOMContentLoaded", () => {
       text: "Delivering an iconic waterfront cultural pavilion with complex free-form shell geometry, post-tensioned spans, and architectural exposed concrete—completed ahead of schedule with zero safety incidents."
     },
     {
-      img: "images/commercial.webp",
+      img: "images/success-stories.webp",
       text: "Constructing a 28-story Grade-A corporate headquarters featuring high-performance curtain walling, seismic damping systems, and LEED Platinum sustainability certification."
     },
     {
-      img: "images/industrial.webp",
+      img: "images/success-stories.webp",
       text: "Executing a 450,000 sq. ft. automated manufacturing and logistics hub with super-flat industrial flooring and long-span structural steel trusses in record turnaround time."
+    },
+    {
+      img: "images/success-stories.webp",
+      text: "Delivering high-rise residential towers with precision post-tensioned slabs, integrated green podiums, and ahead-of-schedule handover."
+    },
+    {
+      img: "images/success-stories.webp",
+      text: "Building multi-disciplinary educational and civic campuses engineered for long-term durability, acoustic comfort, and energy efficiency."
     }
   ];
 
@@ -250,7 +258,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!storyImage || !storyText || !storiesCounter) return;
     storyImage.src = stories[index].img;
     storyText.textContent = stories[index].text;
-    storiesCounter.textContent = `0${index + 1}/0${stories.length}`;
+    storiesCounter.innerHTML = `<u>0${index + 1}</u>/0${stories.length}`;
   }
 
   if (storiesPrev && storiesNext) {
