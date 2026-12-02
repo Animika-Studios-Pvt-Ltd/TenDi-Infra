@@ -2,18 +2,38 @@ document.addEventListener("DOMContentLoaded", () => {
   // 1. Mobile Navigation Toggle
   const menuToggle = document.getElementById("menuToggle");
   const headerNav = document.getElementById("headerNav");
+  const headerSection = document.querySelector(".header-section");
+
+  function closeMobileMenu() {
+    if (!headerNav || !menuToggle) return;
+    headerNav.classList.remove("is-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    headerNav.querySelectorAll(".header-dropdown.is-open").forEach((item) => {
+      item.classList.remove("is-open");
+    });
+  }
 
   if (menuToggle && headerNav) {
     menuToggle.addEventListener("click", () => {
       const isOpen = headerNav.classList.toggle("is-open");
       menuToggle.setAttribute("aria-expanded", String(isOpen));
+      if (!isOpen) {
+        closeMobileMenu();
+      }
     });
 
     headerNav.querySelectorAll(".header-dropdown > a").forEach((toggleLink) => {
       toggleLink.addEventListener("click", (e) => {
         if (window.innerWidth <= 991) {
           e.preventDefault();
-          toggleLink.parentElement.classList.toggle("is-open");
+          const parentDropdown = toggleLink.parentElement;
+          const wasOpen = parentDropdown.classList.contains("is-open");
+          headerNav.querySelectorAll(".header-dropdown.is-open").forEach((item) => {
+            item.classList.remove("is-open");
+          });
+          if (!wasOpen) {
+            parentDropdown.classList.add("is-open");
+          }
         }
       });
     });
@@ -23,10 +43,29 @@ document.addEventListener("DOMContentLoaded", () => {
         if (link.parentElement.classList.contains("header-dropdown") && window.innerWidth <= 991) {
           return;
         }
-        headerNav.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
+        closeMobileMenu();
       });
     });
+
+    document.addEventListener("click", (e) => {
+      if (
+        headerNav.classList.contains("is-open") &&
+        headerSection &&
+        !headerSection.contains(e.target)
+      ) {
+        closeMobileMenu();
+      }
+    });
+
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (headerNav.classList.contains("is-open")) {
+          closeMobileMenu();
+        }
+      },
+      { passive: true }
+    );
   }
 
   // 2. Verticals Carousel (2 pages of 4 cards)

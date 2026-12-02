@@ -419,11 +419,21 @@
       padding: 6px 0px;
   }
 
-  .header-dropdown.is-open .header-dropdown-menu {
+  .header-dropdown:hover .header-dropdown-menu {
+    display: none;
+  }
+
+  .header-dropdown:hover>a i {
+    transform: none;
+  }
+
+  .header-dropdown.is-open .header-dropdown-menu,
+  .header-dropdown.is-open:hover .header-dropdown-menu {
     display: flex;
   }
 
-  .header-dropdown.is-open>a i {
+  .header-dropdown.is-open>a i,
+  .header-dropdown.is-open:hover>a i {
     transform: rotate(180deg);
   }
 
