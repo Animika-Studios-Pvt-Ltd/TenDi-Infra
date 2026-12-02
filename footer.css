@@ -1,41 +1,44 @@
 /* -------------------------------- Footer Section -------------------------------- */
-.site-footer {
-  background-color: #1a2e59;
-  color: #ffffff;
+.footer-section {
+  background-color: #ffffff;
+  border-top: 2px solid #ea4f24;
+  padding-top: 4px;
 }
 
 .footer-main {
-  padding: 58px 0 48px;
+  background-color: #1b2e59;
+  color: #ffffff;
+  padding: 30px 0 40px;
 }
 
 .footer-row {
   row-gap: 32px;
+  align-items: flex-end;
 }
 
 .footer-brand-col img {
   display: block;
-  height: 38px;
   width: auto;
   max-width: 100%;
-  margin-bottom: 22px;
+  margin-bottom: 30px;
 }
 
 .footer-address-label {
-  font-size: 14px;
-  font-family: "PlusJakartaSans-Medium";
+  font-size: 18px;
+  font-family: "PlusJakartaSans-Light";
   color: rgba(255, 255, 255, 0.9);
   margin: 0 0 6px;
 }
 
 .footer-address-text {
-  font-size: 13px;
+  font-size: 18px;
   font-family: "PlusJakartaSans-Light";
-  color: rgba(255, 255, 255, 0.78);
+  color: rgba(255, 255, 255, 0.85);
   margin: 0;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
-.site-footer ul {
+.footer-section ul {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -44,15 +47,15 @@
   gap: 10px;
 }
 
-.site-footer ul li a {
-  font-size: 14px;
+.footer-section ul li a {
+  font-size: 18px;
   font-family: "PlusJakartaSans-Regular";
   color: rgba(255, 255, 255, 0.85);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
-.site-footer ul li a:hover {
+.footer-section ul li a:hover {
   color: #f17821;
 }
 
@@ -61,13 +64,14 @@
   align-items: center;
   justify-content: flex-end;
   gap: 14px;
+  margin-bottom: 100px;
 }
 
 .footer-social-wrap a {
-  width: 32px;
-  height: 32px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.85);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -83,13 +87,13 @@
 }
 
 .footer-social-wrap i {
-  font-size: 14px;
+  font-size: 18px;
   line-height: 1;
 }
 
 .footer-bottom {
-  background-color: #132244;
-  padding: 14px 0;
+  background-color: #24416d;
+  padding: 16px 0;
 }
 
 .footer-bottom-inner {
@@ -102,11 +106,24 @@
 
 .footer-bottom p {
   margin: 0;
-  color: rgba(255, 255, 255, 0.72);
+  font-size: 16px;
+  font-family: "PlusJakartaSans-Light";
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-bottom a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-bottom a:hover {
+  color: #f17821;
 }
 
 @media (max-width: 991.98px) {
   .footer-social-wrap {
     justify-content: flex-start;
+    margin-bottom: 0;
   }
 }
