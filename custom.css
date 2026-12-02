@@ -48,7 +48,7 @@ h2 {
 }
 
 p {
-  font-family: "PlusJakartaSans-Regular";
+  font-family: "PlusJakartaSans-Light";
   font-size: 20px;
   color: #212529;
 }
@@ -95,7 +95,7 @@ p {
 
 @media (max-width: 991px) {
   h2 {
-    font-size: 38px;
+    font-size: 34px;
   }
 
   p {
@@ -105,7 +105,7 @@ p {
 
 @media (max-width: 767px) {
   h2 {
-    font-size: 34px;
+    font-size: 30px;
   }
 
   p {
@@ -115,7 +115,7 @@ p {
 
 @media (max-width: 575px) {
   h2 {
-    font-size: 30px;
+    font-size: 28px;
   }
 
   p {
@@ -125,7 +125,7 @@ p {
 
 @media (max-width: 480px) {
   h2 {
-    font-size: 28px;
+    font-size: 26px;
   }
 
   p {
@@ -135,7 +135,7 @@ p {
 
 @media (max-width: 360px) {
   h2 {
-    font-size: 24px;
+    font-size: 22px;
   }
 
   p {
