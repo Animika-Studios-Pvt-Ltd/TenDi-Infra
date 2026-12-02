@@ -508,7 +508,12 @@ p {
 /* -------------------------------- 6. Services Section -------------------------------- */
 .services-section {
   background-color: #ffffff;
-  padding: 78px 0;
+  padding: 60px 0;
+}
+
+.services-section .container-fluid {
+  max-width: 85%;
+  margin: 0 auto;
 }
 
 .services-section .row {
@@ -522,8 +527,6 @@ p {
 
 .services-media img {
   display: block;
-  max-width: 390px;
-  width: 100%;
   height: auto;
 }
 
@@ -534,52 +537,52 @@ p {
 }
 
 .services-grid {
-  row-gap: 24px;
+  row-gap: 30px;
 }
 
 .service-item {
   display: flex;
   align-items: flex-start;
-  gap: 14px;
+  gap: 16px;
 }
 
 .service-icon-wrap {
-  width: 48px;
   flex-shrink: 0;
 }
 
 .service-icon-wrap img {
   display: block;
-  width: 44px;
   height: auto;
 }
 
 .services-section h3 {
-  font-size: 15px;
-  font-family: "PlusJakartaSans-SemiBold";
-  color: #1a2e59;
+  font-size: 24px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #000000;
   margin: 0 0 4px;
 }
 
 .service-item p {
+  color: #2c3444;
+  line-height: 1.45;
   margin: 0;
 }
 
 .services-cta-wrap {
-  margin-top: 28px;
+  margin-top: 32px;
 }
 
 .services-cta-wrap a {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 10px 28px;
-  font-size: 14px;
-  font-family: "PlusJakartaSans-Medium";
+  padding: 6px 30px;
+  font-size: 20px;
+  font-family: "PlusJakartaSans-Light";
   color: #ffffff;
   text-decoration: none;
-  background: linear-gradient(90deg, #ea4f24 0%, #f17821 40%, #1a2e59 100%);
-  clip-path: polygon(8% 0%, 92% 0%, 100% 50%, 92% 100%, 8% 100%, 0% 50%);
+  background: linear-gradient(90deg, #ea4f24 0%, #1a2e59 100%);
+  clip-path: polygon(10% 0%, 90% 0%, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
@@ -589,14 +592,8 @@ p {
   transform: translateX(3px);
 }
 
-@media (max-width: 767.98px) {
-  .services-section {
-    padding: 54px 0;
-  }
-
-  .services-media {
-    margin-bottom: 28px;
-  }
+.services-cta-wrap a i {
+  font-size: 18px;
 }
 
 /* -------------------------------- 7. The Ten Dimensions Section -------------------------------- */
