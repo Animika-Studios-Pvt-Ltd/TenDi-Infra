@@ -296,12 +296,6 @@ p {
 }
 
 @media (max-width: 767px) {
-  .hero-banner > img {
-    min-height: 440px;
-    object-fit: cover;
-    object-position: left bottom;
-  }
-
   .hero-overlay {
     padding-top: 70px;
   }
@@ -332,10 +326,6 @@ p {
 }
 
 @media (max-width: 575px) {
-  .hero-banner > img {
-    min-height: 400px;
-  }
-
   .hero-content {
     padding: 16px 18px;
   }
@@ -354,10 +344,6 @@ p {
 }
 
 @media (max-width: 480px) {
-  .hero-banner > img {
-    min-height: 360px;
-  }
-
   .hero-fluid {
     padding-left: 12px;
     padding-right: 12px;
@@ -381,10 +367,6 @@ p {
 }
 
 @media (max-width: 360px) {
-  .hero-banner > img {
-    min-height: 330px;
-  }
-
   .hero-content {
     padding: 12px 14px;
   }
