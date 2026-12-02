@@ -28,9 +28,11 @@ document.addEventListener("DOMContentLoaded", () => {
           e.preventDefault();
           const parentDropdown = toggleLink.parentElement;
           const wasOpen = parentDropdown.classList.contains("is-open");
-          headerNav.querySelectorAll(".header-dropdown.is-open").forEach((item) => {
-            item.classList.remove("is-open");
-          });
+          headerNav
+            .querySelectorAll(".header-dropdown.is-open")
+            .forEach((item) => {
+              item.classList.remove("is-open");
+            });
           if (!wasOpen) {
             parentDropdown.classList.add("is-open");
           }
@@ -40,7 +42,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     headerNav.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
-        if (link.parentElement.classList.contains("header-dropdown") && window.innerWidth <= 991) {
+        if (
+          link.parentElement.classList.contains("header-dropdown") &&
+          window.innerWidth <= 991
+        ) {
           return;
         }
         closeMobileMenu();
@@ -64,51 +69,47 @@ document.addEventListener("DOMContentLoaded", () => {
           closeMobileMenu();
         }
       },
-      { passive: true }
+      { passive: true },
     );
   }
 
-  // 2. Verticals Carousel (2 pages of 4 cards)
-  const verticalsSlides = [
-    [
-      {
-        img: "images/residential.webp",
-        title: "Residential",
-        text: "Homes, apartments and residential communities."
-      },
-      {
-        img: "images/commercial.webp",
-        title: "Commercial",
-        text: "Offices, business centres and commercial developments."
-      },
-      {
-        img: "images/industrial.webp",
-        title: "Industrial",
-        text: "Manufacturing facilities and industrial structures."
-      },
-      {
-        img: "images/institutional.webp",
-        title: "Institutional",
-        text: "Educational institutions, campuses and specialised facilities."
-      }
-    ],
-    [
-      {
-        img: "images/government.webp",
-        title: "Government",
-        text: "Government buildings and public-sector developments."
-      },
-      {
-        img: "images/public-infrastructure.webp",
-        title: "Public Infrastructure",
-        text: "Civil infrastructure and essential public facilities."
-      },
-      {
-        img: "images/sustainable-buildings.webp",
-        title: "Sustainable Buildings",
-        text: "Resource-efficient and environmentally conscious developments."
-      }
-    ]
+  // 2. Verticals Carousel (1 item at a time, responsive visible count)
+  const verticalsItems = [
+    {
+      img: "images/residential.webp",
+      title: "Residential",
+      text: "Homes, apartments and residential communities.",
+    },
+    {
+      img: "images/commercial.webp",
+      title: "Commercial",
+      text: "Offices, business centres and commercial developments.",
+    },
+    {
+      img: "images/industrial.webp",
+      title: "Industrial",
+      text: "Manufacturing facilities and industrial structures.",
+    },
+    {
+      img: "images/institutional.webp",
+      title: "Institutional",
+      text: "Educational institutions, campuses and specialised facilities.",
+    },
+    {
+      img: "images/government.webp",
+      title: "Government",
+      text: "Government buildings and public-sector developments.",
+    },
+    {
+      img: "images/public-infrastructure.webp",
+      title: "Public Infrastructure",
+      text: "Civil infrastructure and essential public facilities.",
+    },
+    {
+      img: "images/sustainable-buildings.webp",
+      title: "Sustainable Buildings",
+      text: "Resource-efficient and environmentally conscious developments.",
+    },
   ];
 
   let verticalsIndex = 0;
@@ -117,10 +118,21 @@ document.addEventListener("DOMContentLoaded", () => {
   const verticalsPrev = document.getElementById("verticalsPrev");
   const verticalsNext = document.getElementById("verticalsNext");
 
-  function renderVerticals(index) {
+  function getVerticalsPerView() {
+    if (window.innerWidth <= 575) return 1;
+    if (window.innerWidth <= 991) return 2;
+    if (window.innerWidth <= 1200) return 3;
+    return 4;
+  }
+
+  function renderVerticals(startIndex) {
     if (!verticalsTrack || !verticalsCounter) return;
-    const slide = verticalsSlides[index];
-    verticalsTrack.innerHTML = slide
+    const perView = getVerticalsPerView();
+    const visible = [];
+    for (let i = 0; i < perView; i++) {
+      visible.push(verticalsItems[(startIndex + i) % verticalsItems.length]);
+    }
+    verticalsTrack.innerHTML = visible
       .map(
         (item) => `
         <div class="col-lg-3 col-md-6 col-sm-6">
@@ -133,21 +145,24 @@ document.addEventListener("DOMContentLoaded", () => {
               <p>${item.text}</p>
             </div>
           </article>
-        </div>`
+        </div>`,
       )
       .join("");
-    verticalsCounter.innerHTML = `<u>0${index + 1}</u>/0${verticalsSlides.length}`;
+    verticalsCounter.innerHTML = `<u>0${startIndex + 1}</u>/0${verticalsItems.length}`;
   }
 
   if (verticalsPrev && verticalsNext) {
     verticalsPrev.addEventListener("click", () => {
-      verticalsIndex = (verticalsIndex - 1 + verticalsSlides.length) % verticalsSlides.length;
+      verticalsIndex =
+        (verticalsIndex - 1 + verticalsItems.length) % verticalsItems.length;
       renderVerticals(verticalsIndex);
     });
     verticalsNext.addEventListener("click", () => {
-      verticalsIndex = (verticalsIndex + 1) % verticalsSlides.length;
+      verticalsIndex = (verticalsIndex + 1) % verticalsItems.length;
       renderVerticals(verticalsIndex);
     });
+    window.addEventListener("resize", () => renderVerticals(verticalsIndex));
+    renderVerticals(verticalsIndex);
   }
 
   // 3. The Ten Dimensions Carousel (5 pairs = 10 dimensions)
@@ -158,15 +173,15 @@ document.addEventListener("DOMContentLoaded", () => {
         badgeClass: "dimension-badge-1",
         img: "images/engineering-expertise.webp",
         title: "Engineering Expertise",
-        desc: "Engineering-led thinking at the heart of every decision."
+        desc: "Engineering-led thinking at the heart of every decision.",
       },
       {
         num: "02",
         badgeClass: "dimension-badge-2",
         img: "images/domain-intelligence.webp",
         title: "Domain Intelligence",
-        desc: "Deep industry experience. Informed execution."
-      }
+        desc: "Deep industry experience. Informed execution.",
+      },
     ],
     [
       {
@@ -174,15 +189,15 @@ document.addEventListener("DOMContentLoaded", () => {
         badgeClass: "dimension-badge-3",
         img: "images/engineering-precision.webp",
         title: "Engineering Precision",
-        desc: "Structured SOPs that bring discipline to execution."
+        desc: "Structured SOPs that bring discipline to execution.",
       },
       {
         num: "04",
         badgeClass: "dimension-badge-4",
         img: "images/systematic-processes.webp",
         title: "Systematic Processes",
-        desc: "Structured SOPs that bring discipline to execution."
-      }
+        desc: "Structured SOPs that bring discipline to execution.",
+      },
     ],
     [
       {
@@ -190,15 +205,15 @@ document.addEventListener("DOMContentLoaded", () => {
         badgeClass: "dimension-badge-5",
         img: "images/technology-integration.webp",
         title: "Technology Integration",
-        desc: "ERP-enabled systems for smarter project management."
+        desc: "ERP-enabled systems for smarter project management.",
       },
       {
         num: "06",
         badgeClass: "dimension-badge-6",
         img: "images/advanced-methodologies.webp",
         title: "Advanced Methodologies",
-        desc: "Contemporary techniques for complex construction challenges."
-      }
+        desc: "Contemporary techniques for complex construction challenges.",
+      },
     ],
     [
       {
@@ -206,15 +221,15 @@ document.addEventListener("DOMContentLoaded", () => {
         badgeClass: "dimension-badge-7",
         img: "images/industry-standards.webp",
         title: "Industry Standards",
-        desc: "Built around recognised technical and construction benchmarks."
+        desc: "Built around recognised technical and construction benchmarks.",
       },
       {
         num: "08",
         badgeClass: "dimension-badge-8",
         img: "images/compliance-governance.webp",
         title: "Compliance & Governance",
-        desc: "Responsible adherence to statutory and regulatory requirements."
-      }
+        desc: "Responsible adherence to statutory and regulatory requirements.",
+      },
     ],
     [
       {
@@ -222,16 +237,16 @@ document.addEventListener("DOMContentLoaded", () => {
         badgeClass: "dimension-badge-9",
         img: "images/professional-management.webp",
         title: "Professional Management",
-        desc: "Clear accountability, coordination and control."
+        desc: "Clear accountability, coordination and control.",
       },
       {
         num: "10",
         badgeClass: "dimension-badge-10",
         img: "images/quality-assurance.webp",
         title: "Quality Assurance",
-        desc: "Quality embedded into every stage, not inspected in at the end."
-      }
-    ]
+        desc: "Quality embedded into every stage, not inspected in at the end.",
+      },
+    ],
   ];
 
   let dimensionsIndex = 0;
@@ -257,7 +272,7 @@ document.addEventListener("DOMContentLoaded", () => {
               </div>
             </div>
           </div>
-        </div>`
+        </div>`,
       )
       .join("");
     dimensionsCounter.innerHTML = `<u>0${index + 1}</u>/0${dimensionSlides.length}`;
@@ -265,7 +280,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (dimensionsPrev && dimensionsNext) {
     dimensionsPrev.addEventListener("click", () => {
-      dimensionsIndex = (dimensionsIndex - 1 + dimensionSlides.length) % dimensionSlides.length;
+      dimensionsIndex =
+        (dimensionsIndex - 1 + dimensionSlides.length) % dimensionSlides.length;
       renderDimensions(dimensionsIndex);
     });
     dimensionsNext.addEventListener("click", () => {
@@ -278,24 +294,24 @@ document.addEventListener("DOMContentLoaded", () => {
   const stories = [
     {
       img: "images/success-stories.webp",
-      text: "Delivering an iconic waterfront cultural pavilion with complex free-form shell geometry, post-tensioned spans, and architectural exposed concrete—completed ahead of schedule with zero safety incidents."
+      text: "Delivering an iconic waterfront cultural pavilion with complex free-form shell geometry, post-tensioned spans, and architectural exposed concrete—completed ahead of schedule with zero safety incidents.",
     },
     {
       img: "images/success-stories.webp",
-      text: "Constructing a 28-story Grade-A corporate headquarters featuring high-performance curtain walling, seismic damping systems, and LEED Platinum sustainability certification."
+      text: "Constructing a 28-story Grade-A corporate headquarters featuring high-performance curtain walling, seismic damping systems, and LEED Platinum sustainability certification.",
     },
     {
       img: "images/success-stories.webp",
-      text: "Executing a 450,000 sq. ft. automated manufacturing and logistics hub with super-flat industrial flooring and long-span structural steel trusses in record turnaround time."
+      text: "Executing a 450,000 sq. ft. automated manufacturing and logistics hub with super-flat industrial flooring and long-span structural steel trusses in record turnaround time.",
     },
     {
       img: "images/success-stories.webp",
-      text: "Delivering high-rise residential towers with precision post-tensioned slabs, integrated green podiums, and ahead-of-schedule handover."
+      text: "Delivering high-rise residential towers with precision post-tensioned slabs, integrated green podiums, and ahead-of-schedule handover.",
     },
     {
       img: "images/success-stories.webp",
-      text: "Building multi-disciplinary educational and civic campuses engineered for long-term durability, acoustic comfort, and energy efficiency."
-    }
+      text: "Building multi-disciplinary educational and civic campuses engineered for long-term durability, acoustic comfort, and energy efficiency.",
+    },
   ];
 
   let storyIndex = 0;
@@ -327,7 +343,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const testimonials = [
     "TenDi Infra demonstrated exceptional technical depth and schedule discipline throughout our commercial tower build. Their proactive engineering solutions saved both time and structural cost without compromising quality.",
     "Working with TenDi Infra on our institutional campus was seamless. Their transparent reporting, safety culture, and exposed concrete craftsmanship exceeded every expectation.",
-    "From statutory approvals to final turnkey handover, TenDi delivered our industrial facility on budget and ahead of our production launch timeline."
+    "From statutory approvals to final turnkey handover, TenDi delivered our industrial facility on budget and ahead of our production launch timeline.",
   ];
 
   let testimonialIndex = 0;
@@ -337,7 +353,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (testimonialsPrev && testimonialsNext && testimonialQuote) {
     testimonialsPrev.addEventListener("click", () => {
-      testimonialIndex = (testimonialIndex - 1 + testimonials.length) % testimonials.length;
+      testimonialIndex =
+        (testimonialIndex - 1 + testimonials.length) % testimonials.length;
       testimonialQuote.textContent = testimonials[testimonialIndex];
     });
     testimonialsNext.addEventListener("click", () => {

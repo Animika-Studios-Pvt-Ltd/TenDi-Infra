@@ -727,7 +727,7 @@ p {
 /* -------------------------------- 5. Verticals Section -------------------------------- */
 .verticals-section {
   background-color: #1a2e59;
-  padding: 30px 0;
+  padding: 40px 0;
   color: #ffffff;
 }
 
@@ -848,9 +848,182 @@ p {
   letter-spacing: 1px;
 }
 
-@media (max-width: 767.98px) {
+@media (max-width: 1440px) {
+  .verticals-carousel {
+    max-width: 960px;
+  }
+
+  .verticals-tagline {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1366px) {
+  .verticals-carousel {
+    max-width: 920px;
+  }
+
+  .verticals-description {
+    max-width: 68%;
+  }
+}
+
+@media (max-width: 1200px) {
+  .verticals-section {
+    padding: 35px 0;
+  }
+
+  .verticals-carousel {
+    max-width: 880px;
+    padding-top: 78px;
+  }
+
+  .verticals-tagline {
+    font-size: 20px;
+  }
+
+  .verticals-section article {
+    padding: 1px 18px 28px;
+  }
+
+  .verticals-grid>div {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .verticals-carousel {
+    max-width: 100%;
+  }
+
+  .verticals-description {
+    max-width: 75%;
+  }
+
+  .verticals-section article h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 991px) {
+  .verticals-section {
+    padding: 30px 0;
+  }
+
+  .verticals-description {
+    max-width: 85%;
+  }
+
+  .verticals-carousel {
+    padding-top: 74px;
+  }
+
+  .verticals-grid {
+    row-gap: 72px;
+  }
+
+  .verticals-grid>div {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .vertical-card-thumb {
+    width: 110px;
+    height: 120px;
+    margin: -58px auto 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .verticals-section {
+    padding: 25px 0;
+  }
+
+  .verticals-tagline {
+    font-size: 18px;
+  }
+
+  .verticals-description {
+    max-width: 95%;
+  }
+
   .verticals-controls {
     justify-content: center;
+    margin-top: 26px;
+  }
+}
+
+@media (max-width: 575px) {
+  .verticals-section {
+    padding: 20px 0;
+  }
+
+  .verticals-tagline {
+    font-size: 16px;
+  }
+
+  .verticals-description {
+    max-width: 100%;
+  }
+
+  .verticals-carousel {
+    padding-top: 66px;
+  }
+
+  .verticals-grid {
+    row-gap: 64px;
+  }
+
+  .verticals-section article {
+    padding: 1px 16px 24px;
+  }
+
+  .verticals-grid>div {
+    flex: 0 0 80%;
+    max-width: 70%;
+  }
+}
+
+@media (max-width: 480px) {
+  .verticals-section {
+    padding: 15px 0;
+  }
+
+  .vertical-card-thumb {
+    width: 104px;
+    height: 114px;
+    margin: -52px auto 14px;
+  }
+
+  .verticals-section article h3 {
+    font-size: 17px;
+  }
+
+  .verticals-controls span {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .verticals-section {
+    padding: 10px 0;
+  }
+
+  .verticals-tagline {
+    font-size: 15px;
+  }
+
+  .vertical-card-thumb {
+    width: 96px;
+    height: 106px;
+    margin: -48px auto 12px;
+  }
+
+  .verticals-controls button {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
   }
 }
 
