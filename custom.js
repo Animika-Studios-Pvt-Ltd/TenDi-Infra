@@ -9,8 +9,20 @@ document.addEventListener("DOMContentLoaded", () => {
       menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
 
+    headerNav.querySelectorAll(".header-dropdown > a").forEach((toggleLink) => {
+      toggleLink.addEventListener("click", (e) => {
+        if (window.innerWidth <= 991) {
+          e.preventDefault();
+          toggleLink.parentElement.classList.toggle("is-open");
+        }
+      });
+    });
+
     headerNav.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
+        if (link.parentElement.classList.contains("header-dropdown") && window.innerWidth <= 991) {
+          return;
+        }
         headerNav.classList.remove("is-open");
         menuToggle.setAttribute("aria-expanded", "false");
       });
