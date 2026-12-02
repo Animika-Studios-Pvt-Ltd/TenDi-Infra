@@ -1,23 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TenDi Infra — A Higher Dimension of Engineering</title>
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-    crossorigin="anonymous"
-  />
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-  />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
   <link rel="stylesheet" href="custom.css" />
 </head>
-<body>
 
+<body>
   <!-- Header Section -->
   <header class="site-header">
     <div class="container-fluid header-fluid">
@@ -26,13 +21,8 @@
           <img src="images/tendi-logo.webp" alt="TenDi Logo" />
         </a>
 
-        <button
-          type="button"
-          class="header-menu-toggle"
-          id="menuToggle"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-        >
+        <button type="button" class="header-menu-toggle" id="menuToggle" aria-label="Toggle navigation"
+          aria-expanded="false">
           <span></span>
           <span></span>
           <span></span>
@@ -40,8 +30,30 @@
 
         <nav class="header-nav" id="headerNav" aria-label="Primary Navigation">
           <ul>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">Projects</a></li>
+            <li>
+              <a href="index.html" aria-label="Home"><i class="bi bi-house"></i></a>
+            </li>
+            <li class="header-dropdown">
+              <a href="#">About Us <i class="fa-solid fa-chevron-down"></i></a>
+              <ul class="header-dropdown-menu">
+                <li><a href="#">Overview</a></li>
+                <li><a href="#">Management</a></li>
+                <li>
+                  <a href="vision-mission.html">Vision, Mission, Values</a>
+                </li>
+                <li><a href="#">Tendi Principle (brand identity)</a></li>
+              </ul>
+            </li>
+            <li class="header-dropdown">
+              <a href="#">Projects <i class="fa-solid fa-chevron-down"></i></a>
+              <ul class="header-dropdown-menu">
+                <li><a href="#">Residential</a></li>
+                <li><a href="#">Commercial</a></li>
+                <li><a href="#">Industrial</a></li>
+                <li><a href="#">Institutional</a></li>
+                <li><a href="#">Public Infrastructure</a></li>
+              </ul>
+            </li>
             <li><a href="#">Services</a></li>
             <li><a href="#">Quality</a></li>
             <li><a href="#">Clients</a></li>
@@ -92,7 +104,9 @@
             <div>
               <h2>Intro</h2>
               <p>
-                Founded by Venugopala Reddy and Sheshagiri.G.V.S, Tendi brings together 35&ndash;40 years of domain experience and over 100 years of collective professional expertise.
+                Founded by Venugopala Reddy and Sheshagiri.G.V.S, Tendi brings
+                together 35&ndash;40 years of domain experience and over 100
+                years of collective professional expertise.
               </p>
               <a href="#">
                 <span>Learn More</span>
@@ -112,7 +126,10 @@
             <div class="advantage-content">
               <h2>Tendi Advantage</h2>
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Quis ipsum suspendisse ultrices gravida. Risus commodo viverra
+                maecenas accumsan lacus vel facilisis.
               </p>
               <a href="#">
                 <span>Learn More</span>
@@ -179,11 +196,14 @@
     <!-- Verticals Section -->
     <section class="verticals-section">
       <div class="container">
-          <h2>Verticals</h2>
-          <p class="verticals-tagline">Different Sectors. Diverse Structures. One Standard.</p>
-          <p class="verticals-description">
-            Tendi brings its engineering and construction capabilities to a wide spectrum of development requirements across South India.
-          </p>
+        <h2>Verticals</h2>
+        <p class="verticals-tagline">
+          Different Sectors. Diverse Structures. One Standard.
+        </p>
+        <p class="verticals-description">
+          Tendi brings its engineering and construction capabilities to a wide
+          spectrum of development requirements across South India.
+        </p>
 
         <div class="verticals-carousel" id="verticalsCarousel">
           <div class="row verticals-grid" id="verticalsTrack">
@@ -205,7 +225,9 @@
                 </div>
                 <div>
                   <h3>Commercial</h3>
-                  <p>Offices, business centres and commercial developments.</p>
+                  <p>
+                    Offices, business centres and commercial developments.
+                  </p>
                 </div>
               </article>
             </div>
@@ -227,15 +249,22 @@
                 </div>
                 <div>
                   <h3>Institutional</h3>
-                  <p>Educational institutions, campuses and specialised facilities.</p>
+                  <p>
+                    Educational institutions, campuses and specialised
+                    facilities.
+                  </p>
                 </div>
               </article>
             </div>
           </div>
 
           <div class="verticals-controls">
-            <button type="button" id="verticalsPrev" aria-label="Previous verticals"><i class="fa-sharp fa-solid fa-arrow-left"></i></button>
-            <button type="button" id="verticalsNext" aria-label="Next verticals"><i class="fa-sharp fa-solid fa-arrow-right"></i></button>
+            <button type="button" id="verticalsPrev" aria-label="Previous verticals">
+              <i class="fa-sharp fa-solid fa-arrow-left"></i>
+            </button>
+            <button type="button" id="verticalsNext" aria-label="Next verticals">
+              <i class="fa-sharp fa-solid fa-arrow-right"></i>
+            </button>
             <span id="verticalsCounter"><u>01</u>/02</span>
           </div>
         </div>
@@ -273,7 +302,10 @@
                     </div>
                     <div>
                       <h3>Design</h3>
-                      <p>Architectural, structural and engineering coordination.</p>
+                      <p>
+                        Architectural, structural and engineering
+                        coordination.
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -306,7 +338,10 @@
                     </div>
                     <div>
                       <h3>Turnkey Construction</h3>
-                      <p>Integrated planning, coordination and project execution.</p>
+                      <p>
+                        Integrated planning, coordination and project
+                        execution.
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -331,7 +366,10 @@
             <div>
               <h2>The Ten Dimensions</h2>
               <p>
-                Construction excellence isn't one thing. It's ten things working exceptionally well together. At Tendi, our approach is built on ten essential dimensions that bring rigour, intelligence and consistency to every project.
+                Construction excellence isn't one thing. It's ten things
+                working exceptionally well together. At Tendi, our approach is
+                built on ten essential dimensions that bring rigour,
+                intelligence and consistency to every project.
               </p>
 
               <div class="row" id="dimensionsTrack">
@@ -342,7 +380,10 @@
                       <div>
                         <span class="dimension-badge dimension-badge-1">01</span>
                         <h3>Engineering Expertise</h3>
-                        <p>Engineering-led thinking at the heart of every decision.</p>
+                        <p>
+                          Engineering-led thinking at the heart of every
+                          decision.
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -362,8 +403,12 @@
               </div>
 
               <div class="dimensions-controls">
-                <button type="button" id="dimensionsPrev" aria-label="Previous dimensions"><i class="fa-sharp fa-solid fa-arrow-left"></i></button>
-                <button type="button" id="dimensionsNext" aria-label="Next dimensions"><i class="fa-sharp fa-solid fa-arrow-right"></i></button>
+                <button type="button" id="dimensionsPrev" aria-label="Previous dimensions">
+                  <i class="fa-sharp fa-solid fa-arrow-left"></i>
+                </button>
+                <button type="button" id="dimensionsNext" aria-label="Next dimensions">
+                  <i class="fa-sharp fa-solid fa-arrow-right"></i>
+                </button>
                 <span id="dimensionsCounter"><u>01</u>/05</span>
               </div>
             </div>
@@ -390,15 +435,22 @@
             <div class="stories-content">
               <h2>Success Stories</h2>
               <p id="storyText">
-                Delivering an iconic waterfront cultural pavilion with complex free-form shell geometry, post-tensioned spans, and architectural exposed concrete—completed ahead of schedule with zero safety incidents.
+                Delivering an iconic waterfront cultural pavilion with complex
+                free-form shell geometry, post-tensioned spans, and
+                architectural exposed concrete—completed ahead of schedule
+                with zero safety incidents.
               </p>
               <a href="#">
                 <span>Learn More</span>
                 <i class="fa-sharp fa-solid fa-arrow-right"></i>
               </a>
               <div class="stories-controls">
-                <button type="button" id="storiesPrev" aria-label="Previous story"><i class="fa-sharp fa-solid fa-arrow-left"></i></button>
-                <button type="button" id="storiesNext" aria-label="Next story"><i class="fa-sharp fa-solid fa-arrow-right"></i></button>
+                <button type="button" id="storiesPrev" aria-label="Previous story">
+                  <i class="fa-sharp fa-solid fa-arrow-left"></i>
+                </button>
+                <button type="button" id="storiesNext" aria-label="Next story">
+                  <i class="fa-sharp fa-solid fa-arrow-right"></i>
+                </button>
                 <span id="storiesCounter"><u>01</u>/05</span>
               </div>
             </div>
@@ -423,11 +475,18 @@
                 <h2>Testimonials</h2>
               </div>
               <p id="testimonialQuote">
-                TenDi Infra demonstrated exceptional technical depth and schedule discipline throughout our commercial tower build. Their proactive engineering solutions saved both time and structural cost without compromising quality.
+                TenDi Infra demonstrated exceptional technical depth and
+                schedule discipline throughout our commercial tower build.
+                Their proactive engineering solutions saved both time and
+                structural cost without compromising quality.
               </p>
               <div class="testimonials-controls">
-                <button type="button" id="testimonialsPrev" aria-label="Previous testimonial"><i class="fa-sharp fa-solid fa-arrow-left"></i></button>
-                <button type="button" id="testimonialsNext" aria-label="Next testimonial"><i class="fa-sharp fa-solid fa-arrow-right"></i></button>
+                <button type="button" id="testimonialsPrev" aria-label="Previous testimonial">
+                  <i class="fa-sharp fa-solid fa-arrow-left"></i>
+                </button>
+                <button type="button" id="testimonialsNext" aria-label="Next testimonial">
+                  <i class="fa-sharp fa-solid fa-arrow-right"></i>
+                </button>
               </div>
             </div>
           </div>
@@ -517,17 +576,19 @@
       <div class="container">
         <div class="footer-bottom-inner">
           <p>&copy; 2026 Tendi Infra. All Rights Reserved.</p>
-          <p>Powered By : <a href="https://lumos.in" target="_blank" rel="noopener noreferrer">LUMOS.in</a></p>
+          <p>
+            Powered By :
+            <a href="https://lumos.in" target="_blank" rel="noopener noreferrer">LUMOS.in</a>
+          </p>
         </div>
       </div>
     </div>
   </footer>
 
-  <script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-    crossorigin="anonymous"
-  ></script>
+    crossorigin="anonymous"></script>
   <script src="custom.js"></script>
 </body>
+
 </html>
