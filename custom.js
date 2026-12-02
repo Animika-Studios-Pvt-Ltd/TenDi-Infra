@@ -274,9 +274,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 5. Testimonials Carousel
   const testimonials = [
-    "\"TenDi Infra demonstrated exceptional technical depth and schedule discipline throughout our commercial tower build. Their proactive engineering solutions saved both time and structural cost without compromising quality.\"",
-    "\"Working with TenDi Infra on our institutional campus was seamless. Their transparent reporting, safety culture, and exposed concrete craftsmanship exceeded every expectation.\"",
-    "\"From statutory approvals to final turnkey handover, TenDi delivered our industrial facility on budget and ahead of our production launch timeline.\""
+    "TenDi Infra demonstrated exceptional technical depth and schedule discipline throughout our commercial tower build. Their proactive engineering solutions saved both time and structural cost without compromising quality.",
+    "Working with TenDi Infra on our institutional campus was seamless. Their transparent reporting, safety culture, and exposed concrete craftsmanship exceeded every expectation.",
+    "From statutory approvals to final turnkey handover, TenDi delivered our industrial facility on budget and ahead of our production launch timeline."
   ];
 
   let testimonialIndex = 0;
