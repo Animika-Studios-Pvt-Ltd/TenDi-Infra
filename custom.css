@@ -768,7 +768,7 @@ p {
 }
 
 .verticals-section article {
-  background: linear-gradient(150deg, rgba(105, 165, 225, 0.36) 0%, rgba(26, 46, 89, 0) 75%);
+  background: linear-gradient(180deg, rgba(105, 165, 225, 0.36) 0%, rgba(26, 46, 89, 0) 80%);
   padding: 1px 24px 34px;
   text-align: center;
   height: 100%;
@@ -776,7 +776,7 @@ p {
 }
 
 .verticals-section .col-lg-3:nth-child(even) article {
-  background: linear-gradient(330deg, rgba(105, 165, 225, 0.36) 0%, rgba(26, 46, 89, 0) 75%);
+  background: linear-gradient(0deg, rgba(105, 165, 225, 0.36) 0%, rgba(26, 46, 89, 0) 80%);
 }
 
 .verticals-section article:hover {
@@ -796,7 +796,6 @@ p {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
 }
 
 .verticals-section article h3 {
@@ -828,7 +827,7 @@ p {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1;
   cursor: pointer;
   border: 1px solid rgba(255, 255, 255, 0.75);
