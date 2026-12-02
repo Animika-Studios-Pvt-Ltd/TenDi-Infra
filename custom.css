@@ -135,22 +135,167 @@ p {
   white-space: nowrap;
 }
 
-@media (max-width: 991.98px) {
-  .hero-content {
-    padding-left: 0;
-    margin-left: 0;
-    background: rgba(255, 255, 255, 0.8);
-    padding: 22px;
-    border-radius: 8px;
+@media (max-width: 1800px) {
+  .hero-banner h1 span:first-child {
+    font-size: 56px;
   }
 
   .hero-banner h1 span:last-child {
-    font-size: 46px;
-    margin-left: 0;
+    font-size: 112px;
+  }
+
+  .hero-banner p {
+    font-size: 30px;
   }
 }
 
-@media (max-width: 767.98px) {
+@media (max-width: 1700px) {
+  .hero-banner h1 span:first-child {
+    font-size: 52px;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 104px;
+  }
+
+  .hero-banner p {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 1600px) {
+  .hero-banner h1 span:first-child {
+    font-size: 48px;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 96px;
+  }
+
+  .hero-banner p {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 1500px) {
+  .hero-banner h1 span:first-child {
+    font-size: 44px;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 88px;
+  }
+
+  .hero-banner p {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 1440px) {
+  .hero-content {
+    margin-left: -20px;
+  }
+
+  .hero-banner h1 span:first-child {
+    font-size: 42px;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 82px;
+  }
+
+  .hero-banner p {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1360px) {
+  .hero-content {
+    margin-left: -12px;
+  }
+
+  .hero-banner h1 span:first-child {
+    font-size: 38px;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 74px;
+  }
+
+  .hero-banner p {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .hero-overlay {
+    padding-bottom: 60px;
+  }
+
+  .hero-content {
+    margin-left: 0;
+  }
+
+  .hero-banner h1 span:first-child {
+    font-size: 34px;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 64px;
+    margin-left: -4px;
+  }
+
+  .hero-banner p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-banner h1 span:first-child {
+    font-size: 30px;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 56px;
+    margin-left: -3px;
+  }
+
+  .hero-banner p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 991px) {
+  .hero-overlay {
+    padding-top: 60px;
+    padding-bottom: 0;
+  }
+
+  .hero-content {
+    padding-left: 0;
+    margin-left: -16px;
+    padding: 20px 24px;
+    border-radius: 8px;
+  }
+
+  .hero-banner h1 span:first-child {
+    font-size: 28px;
+    white-space: normal;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 50px;
+    margin-left: 0;
+    white-space: normal;
+  }
+
+  .hero-banner p {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 767px) {
   .hero-banner > img {
     min-height: 440px;
     object-fit: cover;
@@ -161,20 +306,99 @@ p {
     padding-top: 70px;
   }
 
+  .hero-fluid {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .hero-content {
+    margin-left: auto;
+    text-align: right;
+    padding: 18px 20px;
+  }
+
   .hero-banner h1 span:first-child {
     font-size: 26px;
-    white-space: normal;
   }
 
   .hero-banner h1 span:last-child {
-    font-size: 48px;
-    white-space: normal;
-    margin-left: 0;
+    font-size: 44px;
+    padding-bottom: 6px;
   }
 
   .hero-banner p {
     font-size: 15px;
-    white-space: normal;
+  }
+}
+
+@media (max-width: 575px) {
+  .hero-banner > img {
+    min-height: 400px;
+  }
+
+  .hero-content {
+    padding: 16px 18px;
+  }
+
+  .hero-banner h1 span:first-child {
+    font-size: 22px;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 38px;
+  }
+
+  .hero-banner p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-banner > img {
+    min-height: 360px;
+  }
+
+  .hero-fluid {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .hero-content {
+    padding: 14px 16px;
+  }
+
+  .hero-banner h1 span:first-child {
+    font-size: 20px;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 34px;
+  }
+
+  .hero-banner p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-banner > img {
+    min-height: 330px;
+  }
+
+  .hero-content {
+    padding: 12px 14px;
+  }
+
+  .hero-banner h1 span:first-child {
+    font-size: 18px;
+  }
+
+  .hero-banner h1 span:last-child {
+    font-size: 30px;
+  }
+
+  .hero-banner p {
+    font-size: 12px;
   }
 }
 
