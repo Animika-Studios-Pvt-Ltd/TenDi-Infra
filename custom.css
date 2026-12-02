@@ -481,7 +481,7 @@ p {
   font-size: 12px;
   line-height: 1;
   cursor: pointer;
-  border: 1px solid rgba(255, 255, 255, 0.75);
+  border: 2px solid rgba(255, 255, 255, 0.75);
   color: #ffffff;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
@@ -625,9 +625,9 @@ p {
 
 .dimension-badge {
   display: inline-block;
-  width: 15%;
-  margin: 0 auto;
-  padding: 0;
+  width: 56px;
+  margin: 0 0 10px;
+  padding: 2px 0;
   text-align: center;
   font-size: 28px;
   font-family: "PlusJakartaSans-Medium";
@@ -680,7 +680,7 @@ p {
 
 .dimension-body {
   display: flex;
-  align-items: flex-start;
+  align-items: flex-end;
   gap: 16px;
 }
 
@@ -721,7 +721,7 @@ p {
   font-size: 14px;
   line-height: 1;
   cursor: pointer;
-  border: 1px solid #1a2e59;
+  border: 2px solid #1a2e59;
   color: #1a2e59;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
@@ -754,7 +754,6 @@ p {
 
 
 @media (max-width: 767.98px) {
-
   .dimensions-controls {
     justify-content: center;
   }
@@ -810,7 +809,7 @@ p {
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  border: 1px solid #1a2e59;
+  border: 2px solid #1a2e59;
   font-size: 12px;
   line-height: 1;
   transition: border-color 0.2s ease, transform 0.2s ease;
@@ -839,7 +838,7 @@ p {
   font-size: 17px;
   line-height: 1;
   cursor: pointer;
-  border: 1px solid rgba(26, 46, 89, 0.35);
+  border: 2px solid rgba(26, 46, 89, 0.35);
   color: #1a2e59;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
@@ -937,7 +936,7 @@ p {
   font-size: 17px;
   line-height: 1;
   cursor: pointer;
-  border: 1px solid rgba(26, 46, 89, 0.35);
+  border: 2px solid rgba(26, 46, 89, 0.35);
   color: #1a2e59;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }

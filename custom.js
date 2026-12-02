@@ -197,10 +197,10 @@ document.addEventListener("DOMContentLoaded", () => {
         (item) => `
         <div class="col-sm-6">
           <div class="dimension-card">
-            <span class="dimension-badge ${item.badgeClass}">${item.num}</span>
             <div class="dimension-body">
               <img src="${item.img}" alt="${item.title}" />
               <div>
+                <span class="dimension-badge ${item.badgeClass}">${item.num}</span>
                 <h3>${item.title}</h3>
                 <p>${item.desc}</p>
               </div>
