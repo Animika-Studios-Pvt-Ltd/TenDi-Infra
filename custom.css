@@ -944,12 +944,12 @@ p {
 /* -------------------------------- 10. Clients Section -------------------------------- */
 .clients-section {
   background-color: #ffffff;
-  padding: 66px 0 74px;
+  padding: 60px 0;
 }
 
 .clients-header {
   text-align: center;
-  margin-bottom: 34px;
+  margin-bottom: 30px;
 }
 
 .clients-section h2 {
@@ -965,7 +965,7 @@ p {
 .client-logo-box {
   background-color: #eff1f5;
   border-radius: 8px;
-  height: 92px;
+  height: 150px;
   width: 100%;
   transition: background-color 0.2s ease, box-shadow 0.2s ease;
 }
