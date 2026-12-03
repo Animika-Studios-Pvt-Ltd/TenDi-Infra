@@ -1062,27 +1062,27 @@ p {
   width: 60%;
 }
 
+.services-section .services-heading-mobile {
+  display: none;
+}
+
 .services-section h2 {
   display: inline-block;
   line-height: 1.2;
-  margin: 0 0 28px;
+  margin: 0 0 40px;
 }
 
 .services-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 28px 4%;
+  gap: 28px 3%;
 }
 
 .service-item {
   width: 48%;
   display: flex;
   align-items: flex-start;
-  gap: 16px;
-}
-
-.service-item-full {
-  width: 100%;
+  gap: 10px;
 }
 
 .service-icon-wrap {
@@ -1110,6 +1110,10 @@ p {
   margin-top: 32px;
 }
 
+.services-section .services-cta-mobile {
+  display: none;
+}
+
 .services-cta-wrap a {
   display: inline-flex;
   align-items: center;
@@ -1132,6 +1136,281 @@ p {
 
 .services-cta-wrap a i {
   font-size: 18px;
+}
+
+@media (max-width: 1440px) {
+  .services-section {
+    padding: 30px 0;
+  }
+
+  .services-section .container-fluid {
+    max-width: 92%;
+  }
+
+  .services-grid {
+  gap: 15px 1%;
+}
+
+  .services-section h3 {
+    font-size: 22px;
+    margin-bottom: 0px;
+  }
+
+  .service-icon-wrap img {
+    max-width: 90px;
+  }
+}
+
+@media (max-width: 1366px) {
+  .services-section .container-fluid {
+    max-width: 94%;
+  }
+
+  .services-section h3 {
+    font-size: 20px;
+  }
+
+  .service-icon-wrap img {
+    max-width: 80px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .services-section {
+    padding: 25px 0 15px;
+  }
+
+    .services-section .container-fluid {
+    max-width: 96%;
+  }
+  .services-section .services-heading-mobile {
+  display: none;
+}
+
+.services-section h2 {
+    margin-bottom: 20px;
+  }
+
+  .services-section .services-heading-mobile {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 0 0 10px;
+  }
+
+  .services-content h2 {
+    display: none;
+  }
+
+  .services-media {
+    width: 37%;
+  }
+
+  .services-content {
+    width: 62%;
+  }
+
+  .services-grid {
+    gap: 10px 1%;
+  }
+
+  .services-section h3 {
+    font-size: 19px;
+  }
+
+  .services-cta-wrap {
+  margin-top: 20px;
+}
+
+  .services-cta-wrap a {
+    font-size: 18px;
+    padding: 6px 26px;
+  }
+
+  .services-cta-wrap a i {
+    font-size: 16px;
+  }
+
+  .service-icon-wrap img {
+    max-width: 70px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .services-section h2 {
+    margin-bottom: 20px;
+  }
+
+  .services-section h3 {
+    font-size: 18px;
+  }
+
+  .service-icon-wrap img {
+    max-width: 60px;
+  }
+}
+
+@media (max-width: 991px) {
+    .services-section {
+    padding: 20px 0 15px;
+  }
+
+  .services-content .services-cta-wrap {
+    display: none;
+  }
+
+  .services-section .services-cta-mobile {
+    display: block;
+    text-align: center;
+    margin-top: 0px;
+  }
+
+  .services-layout {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .services-media {
+    width: 45%;
+  }
+
+  .services-media img {
+    max-width: 100%;
+  }
+
+  .services-content {
+    width: 55%;
+  }
+
+  .services-grid {
+    gap: 15px 0;
+  }
+
+  .service-item {
+    width: 100%;
+  }
+
+  .services-cta-wrap {
+    margin-top: 20px;
+  }
+
+  .services-cta-wrap a {
+    font-size: 17px;
+  }
+
+  .service-icon-wrap img {
+    max-width: 60px;
+  }
+}
+
+@media (max-width: 850px) {
+    .services-layout {
+    gap: 4px;
+  }
+
+    .service-icon-wrap img {
+    max-width: 55px;
+  }
+
+}
+
+@media (max-width: 767px) {
+  .services-section {
+    padding: 20px 0;
+  }
+
+  .services-section .container-fluid {
+    max-width: 100%;
+  }
+
+  .services-layout {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .services-media {
+    width: 100%;
+  }
+
+  .services-media img {
+    max-width: 340px;
+  }
+
+  .services-content {
+    width: 100%;
+  }
+
+  .services-section h3 {
+    font-size: 17px;
+  }
+
+  .services-cta-wrap a {
+    font-size: 16px;
+  }
+
+  .services-cta-wrap a i {
+    font-size: 14px;
+  }
+
+  .service-icon-wrap img {
+    max-width: 38px;
+  }
+}
+
+@media (max-width: 575px) {
+  .service-item {
+    width: 100%;
+  }
+
+  .services-grid {
+    gap: 20px 0;
+  }
+
+  .services-media img {
+    max-width: 280px;
+  }
+
+  .services-cta-wrap {
+    margin-top: 24px;
+  }
+
+  .service-icon-wrap img {
+    max-width: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-section {
+    padding: 28px 0;
+  }
+
+  .service-icon-wrap img {
+    max-width: 38px;
+  }
+
+  .services-section h3 {
+    font-size: 16px;
+  }
+
+  .services-cta-wrap a {
+    font-size: 15px;
+    padding: 6px 22px;
+  }
+}
+
+@media (max-width: 360px) {
+  .services-media img {
+    max-width: 240px;
+  }
+
+  .services-cta-wrap a {
+    font-size: 14px;
+  }
+
+  .service-icon-wrap img {
+    max-width: 34px;
+  }
 }
 
 /* -------------------------------- 7. The Ten Dimensions Section -------------------------------- */
