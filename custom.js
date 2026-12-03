@@ -250,18 +250,35 @@ document.addEventListener("DOMContentLoaded", () => {
   ];
 
   let dimensionsIndex = 0;
+  const dimensionItems = dimensionSlides.flat();
   const dimensionsTrack = document.getElementById("dimensionsTrack");
   const dimensionsCounter = document.getElementById("dimensionsCounter");
   const dimensionsPrev = document.getElementById("dimensionsPrev");
   const dimensionsNext = document.getElementById("dimensionsNext");
 
+  function isSingleDimensionView() {
+    return window.innerWidth <= 1200;
+  }
+
+  function getDimensionsTotal() {
+    return isSingleDimensionView() ? dimensionItems.length : dimensionSlides.length;
+  }
+
   function renderDimensions(index) {
     if (!dimensionsTrack || !dimensionsCounter) return;
-    const pair = dimensionSlides[index];
-    dimensionsTrack.innerHTML = pair
+    const single = isSingleDimensionView();
+    const total = getDimensionsTotal();
+    const safeIndex = ((index % total) + total) % total;
+    dimensionsIndex = safeIndex;
+    const items = single ? [dimensionItems[safeIndex]] : dimensionSlides[safeIndex];
+    const colClass = single ? "col-12" : "col-sm-6";
+    const numStr = safeIndex + 1 < 10 ? `0${safeIndex + 1}` : `${safeIndex + 1}`;
+    const totalStr = total < 10 ? `0${total}` : `${total}`;
+
+    dimensionsTrack.innerHTML = items
       .map(
         (item) => `
-        <div class="col-sm-6">
+        <div class="${colClass}">
           <div class="dimension-card">
             <div class="dimension-body">
               <img src="${item.img}" alt="${item.title}" />
@@ -272,22 +289,25 @@ document.addEventListener("DOMContentLoaded", () => {
               </div>
             </div>
           </div>
-        </div>`,
+        </div>`
       )
       .join("");
-    dimensionsCounter.innerHTML = `<u>0${index + 1}</u>/0${dimensionSlides.length}`;
+    dimensionsCounter.innerHTML = `<u>${numStr}</u>/${totalStr}`;
   }
 
   if (dimensionsPrev && dimensionsNext) {
     dimensionsPrev.addEventListener("click", () => {
-      dimensionsIndex =
-        (dimensionsIndex - 1 + dimensionSlides.length) % dimensionSlides.length;
+      const total = getDimensionsTotal();
+      dimensionsIndex = (dimensionsIndex - 1 + total) % total;
       renderDimensions(dimensionsIndex);
     });
     dimensionsNext.addEventListener("click", () => {
-      dimensionsIndex = (dimensionsIndex + 1) % dimensionSlides.length;
+      const total = getDimensionsTotal();
+      dimensionsIndex = (dimensionsIndex + 1) % total;
       renderDimensions(dimensionsIndex);
     });
+    window.addEventListener("resize", () => renderDimensions(dimensionsIndex));
+    renderDimensions(dimensionsIndex);
   }
 
   // 4. Success Stories Carousel
