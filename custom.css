@@ -1482,6 +1482,7 @@ p {
 .dimensions-section {
   background-color: #f2f4f7;
   overflow: visible;
+  padding: 20px 0;
 }
 
 .dimensions-section .row {
@@ -1627,13 +1628,21 @@ p {
   justify-content: center;
 }
 
-.dimensions-decagon img {
+.dimensions-image {
+  position: relative;
   display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  margin: -75px 0;
+  z-index: 2;
 }
 
+@media (max-width: 991px) {
+  .dimensions-image {
+    max-width: 340px;
+    margin: 28px auto 0;
+    transform: none;
+  }
+}
 
 @media (max-width: 767.98px) {
   .dimensions-controls {
@@ -1731,6 +1740,15 @@ p {
   margin-left: 6px;
   color: #1a2e59;
   letter-spacing: 1px;
+}
+
+@media (max-width: 991px) {
+  .dimensions-decagon {
+    width: 300px;
+    height: auto;
+    margin: 28px auto 0;
+    transform: none;
+  }
 }
 
 @media (max-width: 767.98px) {
