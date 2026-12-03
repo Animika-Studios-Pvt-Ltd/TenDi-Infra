@@ -1640,8 +1640,7 @@ p {
 .dimensions-image {
   position: relative;
   display: block;
-  width: 100%;
-  max-width: 100%;
+  width: 600px;
   height: auto;
   margin: -65px 0;
   z-index: 2;
