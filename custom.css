@@ -1030,26 +1030,36 @@ p {
 /* -------------------------------- 6. Services Section -------------------------------- */
 .services-section {
   background-color: #ffffff;
-  padding: 60px 0;
+  padding: 40px 0;
 }
 
 .services-section .container-fluid {
-  max-width: 85%;
+  max-width: 90%;
   margin: 0 auto;
 }
 
-.services-section .row {
+.services-layout {
+  display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: 0;
 }
 
 .services-media {
+  width: 40%;
+  flex-shrink: 0;
   display: flex;
   justify-content: center;
 }
 
 .services-media img {
   display: block;
+  max-width: 100%;
   height: auto;
+}
+
+.services-content {
+  width: 60%;
 }
 
 .services-section h2 {
@@ -1059,13 +1069,20 @@ p {
 }
 
 .services-grid {
-  row-gap: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 4%;
 }
 
 .service-item {
+  width: 48%;
   display: flex;
   align-items: flex-start;
   gap: 16px;
+}
+
+.service-item-full {
+  width: 100%;
 }
 
 .service-icon-wrap {
