@@ -1445,17 +1445,48 @@ p {
 }
 
 .services-cta-wrap a {
+  position: relative;
+  z-index: 1;
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 4px 30px;
+  padding: 6px 32px;
   font-size: 20px;
   font-family: "PlusJakartaSans-Light";
-  color: #ffffff;
+  color: #1a2e59;
   text-decoration: none;
+  background: transparent;
+  clip-path: polygon(10% 0%, 90% 0%, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
+  transition: color 0.8s ease, transform 0.2s ease;
+}
+
+.services-cta-wrap a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
   background: linear-gradient(90deg, #ea4f24 0%, #1a2e59 100%);
   clip-path: polygon(10% 0%, 90% 0%, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
-  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.services-cta-wrap a::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  z-index: -1;
+  background: linear-gradient(90deg, #ea4f24 0%, #1a2e59 50%, #ffffff 50%, #ffffff 100%);
+  background-size: 200% 100%;
+  background-position: 100% 0;
+  clip-path: polygon(10% 0%, 90% 0%, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
+  transition: background-position 0.8s ease;
+}
+
+.services-cta-wrap a:hover {
+  color: #ffffff;
+}
+
+.services-cta-wrap a:hover::after {
+  background-position: 0 0;
 }
 
 .services-cta-wrap a:hover {
