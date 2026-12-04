@@ -169,82 +169,82 @@ document.addEventListener("DOMContentLoaded", () => {
   const dimensionSlides = [
     [
       {
-        num: "01",
+        num: "1D",
         badgeClass: "dimension-badge-1",
         img: "images/engineering-expertise.webp",
-        title: "Engineering Expertise",
-        desc: "Engineering-led thinking at the heart of every decision.",
+        title: "Environment, Health and Safety",
+        desc: "Ensuring a safe, hygenic, organised and hazard-free environment through SOPs, continuous monitoring and improvement.",
       },
       {
-        num: "02",
+        num: "2D",
         badgeClass: "dimension-badge-2",
         img: "images/domain-intelligence.webp",
-        title: "Domain Intelligence",
-        desc: "Deep industry experience. Informed execution.",
+        title: "People-Centric Approach",
+        desc: "People-First approach across stakeholders/projects, fostering mutual respect, trust, transparency, and empowerment.",
       },
     ],
     [
       {
-        num: "03",
+        num: "3D",
         badgeClass: "dimension-badge-3",
         img: "images/engineering-precision.webp",
-        title: "Engineering Precision",
-        desc: "Structured SOPs that bring discipline to execution.",
+        title: "Engineering Approach",
+        desc: "Project Management frame work 5 process groups and 10 Knowledge areas.",
       },
       {
-        num: "04",
+        num: "4D",
         badgeClass: "dimension-badge-4",
         img: "images/systematic-processes.webp",
-        title: "Systematic Processes",
-        desc: "Structured SOPs that bring discipline to execution.",
+        title: "Process and Technology Driven approach",
+        desc: "ERP enabled processes to enhance efficiency, ensure transparency, optimise resources and deliver projects on time.",
       },
     ],
     [
       {
-        num: "05",
+        num: "5D",
         badgeClass: "dimension-badge-5",
         img: "images/technology-integration.webp",
-        title: "Technology Integration",
-        desc: "ERP-enabled systems for smarter project management.",
+        title: "Do Right First Time",
+        desc: "Eliminate scope for errors through quality control processes, and accuracy in every step.",
       },
       {
-        num: "06",
+        num: "6D",
         badgeClass: "dimension-badge-6",
         img: "images/advanced-methodologies.webp",
-        title: "Advanced Methodologies",
-        desc: "Contemporary techniques for complex construction challenges.",
+        title: "Value for Money",
+        desc: "Maximising value through intelligent processes and Management of resources.",
       },
     ],
     [
       {
-        num: "07",
+        num: "7D",
         badgeClass: "dimension-badge-7",
         img: "images/industry-standards.webp",
-        title: "Industry Standards",
-        desc: "Built around recognised technical and construction benchmarks.",
+        title: "Sustainability",
+        desc: "Integrating environmental responsibility, resource conservation and sustainable construction practices.",
       },
       {
-        num: "08",
+        num: "8D",
         badgeClass: "dimension-badge-8",
         img: "images/compliance-governance.webp",
-        title: "Compliance & Governance",
-        desc: "Responsible adherence to statutory and regulatory requirements.",
+        title: "Lifecycle Cost & Facility Management",
+        desc: "Efficient operations & maintenance, optimal asset performance to enhance comfort, extend asset life and preserve long-term value.",
       },
     ],
     [
       {
-        num: "09",
+        num: "9D",
         badgeClass: "dimension-badge-9",
         img: "images/professional-management.webp",
-        title: "Professional Management",
-        desc: "Clear accountability, coordination and control.",
+        title: "Lean & Productivity Management",
+        desc: "Optimising resources and streamlining construction processes to enhance productivity, reduce costs and maximise project value.",
       },
       {
-        num: "10",
+        num: "10D",
         badgeClass: "dimension-badge-10",
         img: "images/quality-assurance.webp",
-        title: "Quality Assurance",
-        desc: "Quality embedded into every stage, not inspected in at the end.",
+        title: "Industrialised & Smart Construction",
+        desc: "Embracing pre-fabrication, modular construction, automation and advanced technologies to enhance speed, quality, and productivity.",
       },
     ],
   ];
@@ -257,7 +257,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const dimensionsNext = document.getElementById("dimensionsNext");
 
   function isSingleDimensionView() {
-    return window.innerWidth <= 1200;
+    return true;
   }
 
   function getDimensionsTotal() {
