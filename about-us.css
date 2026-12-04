@@ -913,20 +913,20 @@
 /* Services Strip */
 .about-services-section {
   background-color: #f4ebe4;
-  padding: 50px 0;
+  padding: 40px 0;
   text-align: center;
 }
 
 .about-services-section h2 {
   display: inline-block;
-  margin: 0 0 32px;
+  margin: 0 0 30px;
 }
 
 .about-services-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 15px;
-  margin-bottom: 32px;
+  margin-bottom: 30px;
 }
 
 .about-service-item img {
@@ -984,23 +984,120 @@
   background-position: 0 0;
 }
 
-@media (max-width: 991px) {
+@media (max-width: 1440px) {
+  .about-services-section {
+    padding: 35px 0;
+  }
+
   .about-services-grid {
-    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 25px;
+  }
+
+  .about-service-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 0;
+  }
+
+  .about-service-item h3 {
+    font-size: 22px;
+  }
+
+  .about-services-btn {
+    font-size: 19px;
+    padding: 6px 30px;
+  }
+}
+
+@media (max-width: 1366px) {
+  .about-services-section {
+    padding: 30px 0;
+  }
+
+  .about-services-grid {
+    gap: 8px;
+  }
+
+  .about-service-item img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .about-service-item h3 {
+    font-size: 21px;
+  }
+}
+
+
+@media (max-width: 1200px) {
+  .about-services-section {
+    padding: 25px 0;
+  }
+
+  .about-services-section h2 {
+    margin-bottom: 25px;
+  }
+
+  .about-service-item img {
+    width: 80px;
+    height: 80px;
   }
 
   .about-service-item h3 {
     font-size: 20px;
   }
+
+  .about-services-btn {
+    font-size: 18px;
+    padding: 5px 28px;
+  }
+}
+
+@media (max-width: 991px) {
+  .about-services-section {
+    padding: 20px 0;
+  }
+
+  .about-services-section h2 {
+    margin-bottom: 20px;
+  }
+
+  .about-services-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 16px;
+  }
+
+  .about-service-item img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .about-service-item h3 {
+    font-size: 20px;
+  }
+
+  .about-services-btn {
+    font-size: 18px;
+    padding: 5px 28px;
+  }
 }
 
 @media (max-width: 767px) {
   .about-services-section {
-    padding: 40px 0;
+    padding: 18px 0;
   }
 
   .about-services-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 20px 16px;
+    margin-bottom: 28px;
+  }
+
+  .about-service-item img {
+    width: 60px;
+    height: 60px;
   }
 
   .about-service-item h3 {
@@ -1013,9 +1110,50 @@
   }
 }
 
+@media (max-width: 575px) {
+  .about-services-section {
+    padding: 15px 0;
+  }
+
+  .about-service-item img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .about-service-item h3 {
+    font-size: 17px;
+  }
+
+  .about-services-btn {
+    font-size: 16px;
+    padding: 5px 24px;
+  }
+}
+
 @media (max-width: 480px) {
-  .about-services-grid {
-    grid-template-columns: 1fr;
+  .about-services-section {
+    padding: 10px 0;
+  }
+
+  .about-service-item img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .about-service-item h3 {
+    font-size: 16px;
+  }
+
+  .about-services-btn {
+    font-size: 15px;
+    padding: 4px 22px;
+  }
+}
+
+@media (max-width: 360px) {
+  .about-services-btn {
+    font-size: 14px;
+    padding: 4px 20px;
   }
 }
 
