@@ -40,7 +40,7 @@ body {
 
 h2 {
   font-family: "PlusJakartaSans-Light";
-  font-size: 60px;
+  font-size: 56px;
   background: linear-gradient(90deg, #ea4f24 0%, #ea4f24 12%, #1a2e59 75%, #1a2e59 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -49,23 +49,23 @@ h2 {
 
 p {
   font-family: "PlusJakartaSans-Light";
-  font-size: 20px;
+  font-size: 19px;
   color: #212529;
 }
 
 @media (max-width: 1440px) {
   h2 {
-    font-size: 54px;
+    font-size: 52px;
   }
 
   p {
-    font-size: 19px;
+    font-size: 18px;
   }
 }
 
 @media (max-width: 1366px) {
   h2 {
-    font-size: 50px;
+    font-size: 48px;
   }
 
   p {
@@ -75,7 +75,7 @@ p {
 
 @media (max-width: 1200px) {
   h2 {
-    font-size: 46px;
+    font-size: 44px;
   }
 
   p {
@@ -85,17 +85,17 @@ p {
 
 @media (max-width: 1024px) {
   h2 {
-    font-size: 42px;
+    font-size: 40px;
   }
 
   p {
-    font-size: 16px;
+    font-size: 17px;
   }
 }
 
 @media (max-width: 991px) {
   h2 {
-    font-size: 34px;
+    font-size: 38px;
   }
 
   p {
@@ -105,17 +105,17 @@ p {
 
 @media (max-width: 767px) {
   h2 {
-    font-size: 30px;
+    font-size: 34px;
   }
 
   p {
-    font-size: 15px;
+    font-size: 16px;
   }
 }
 
 @media (max-width: 575px) {
   h2 {
-    font-size: 28px;
+    font-size: 30px;
   }
 
   p {
@@ -135,7 +135,7 @@ p {
 
 @media (max-width: 360px) {
   h2 {
-    font-size: 22px;
+    font-size: 24px;
   }
 
   p {
