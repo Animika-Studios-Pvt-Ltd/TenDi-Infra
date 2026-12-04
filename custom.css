@@ -2579,8 +2579,7 @@ p {
 
 /* -------------------------------- 10. Clients Section -------------------------------- */
 .clients-section {
-  background-color: #ffffff;
-  padding: 60px 0;
+  padding: 40px 0 60px;
 }
 
 .clients-header {
@@ -2600,7 +2599,7 @@ p {
 
 .client-logo-box {
   background-color: #eff1f5;
-  border-radius: 8px;
+  border-radius: 12px;
   height: 150px;
   width: 100%;
   transition: background-color 0.2s ease, box-shadow 0.2s ease;
@@ -2609,4 +2608,106 @@ p {
 .client-logo-box:hover {
   background-color: #e6eaf1;
   box-shadow: 0 4px 14px rgba(26, 46, 89, 0.06);
+}
+
+@media (max-width: 1440px) {
+  .clients-section {
+    padding: 30px 0 50px;
+  }
+
+  .client-logo-box {
+    height: 140px;
+  }
+}
+
+@media (max-width: 1366px) {
+  .clients-section {
+    padding: 30px 0 45px;
+  }
+
+  .client-logo-box {
+    height: 130px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .clients-section {
+    padding: 25px 0 40px;
+  }
+
+  .clients-header {
+    margin-bottom: 26px;
+  }
+
+  .client-logo-box {
+    height: 110px;
+  }
+}
+
+@media (max-width: 991px) {
+  .clients-section {
+    padding: 20px 0 35px;
+  }
+
+  .clients-header {
+    margin-bottom: 24px;
+  }
+
+  .client-logo-box {
+    height: 90px;
+    border-radius: 10px;
+  }
+}
+
+@media (max-width: 767px) {
+  .clients-section {
+    padding: 20px 0 30px;
+  }
+
+  .clients-grid {
+    row-gap: 16px;
+  }
+
+  .client-logo-box {
+    height: 96px;
+  }
+}
+
+@media (max-width: 575px) {
+  .clients-section {
+    padding: 20px 0 25px;
+  }
+
+  .clients-header {
+    margin-bottom: 20px;
+  }
+
+  .client-logo-box {
+    height: 88px;
+  }
+}
+
+@media (max-width: 480px) {
+  .clients-section {
+    padding: 15px 0 20px;
+  }
+
+  .clients-grid {
+    row-gap: 14px;
+  }
+
+  .client-logo-box {
+    height: 80px;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .clients-section {
+    padding: 20px 0 20px;
+  }
+
+  .client-logo-box {
+    height: 72px;
+  }
 }
