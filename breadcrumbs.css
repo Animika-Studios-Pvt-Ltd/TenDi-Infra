@@ -1,0 +1,19 @@
+/* -------------------------------- Breadcrumbs Styles -------------------------------- */
+.breadcrumb {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0px;
+  color: #ffffff;
+  font-size: 16px;
+  font-family: "PlusJakartaSans-Light";
+}
+
+.breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}

@@ -1,6 +1,7 @@
 @import url("header.css");
 @import url("hero.css");
 @import url("footer.css");
+@import url("breadcrumbs.css");
 
 /* -------------------------------- Fonts: PlusJakartaSans (300, 400, 500, 600) -------------------------------- */
 @font-face {
@@ -3068,4 +3069,16 @@ p {
   .clients-section {
     padding: 10px 0 20px;
   }
+}
+
+/* -------------------------------- Inner Page Banner -------------------------------- */
+.inner-banner {
+  position: relative;
+  overflow: hidden;
+}
+
+.inner-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
