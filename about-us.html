@@ -291,61 +291,79 @@
     <section class="about-projects-section">
       <div class="container">
         <h2>Projects</h2>
-        <div class="row about-projects-grid">
-          <div class="col-lg-3 col-sm-6">
-            <article>
-              <div class="about-project-thumb">
-                <img src="images/residential.webp" alt="Residential Projects" />
-              </div>
-              <h3>Residential</h3>
-              <p>Homes, apartments and residential communities.</p>
-            </article>
+        <div class="about-projects-carousel" id="verticalsCarousel">
+          <div class="row about-projects-grid" id="verticalsTrack">
+            <div class="col-lg-3 col-md-6 col-sm-6">
+              <article>
+                <div class="about-projects-card-thumb">
+                  <img src="images/residential.webp" alt="Residential" />
+                </div>
+                <div>
+                  <h3>Residential</h3>
+                  <p>Homes, apartments and residential communities.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-6">
+              <article>
+                <div class="about-projects-card-thumb">
+                  <img src="images/commercial.webp" alt="Commercial" />
+                </div>
+                <div>
+                  <h3>Commercial</h3>
+                  <p>
+                    Offices, business centres and commercial developments.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-6">
+              <article>
+                <div class="about-projects-card-thumb">
+                  <img src="images/industrial.webp" alt="Industrial" />
+                </div>
+                <div>
+                  <h3>Industrial</h3>
+                  <p>Manufacturing facilities and industrial structures.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-6">
+              <article>
+                <div class="about-projects-card-thumb">
+                  <img src="images/institutional.webp" alt="Institutional" />
+                </div>
+                <div>
+                  <h3>Institutional</h3>
+                  <p>
+                    Educational institutions, campuses and specialised
+                    facilities.
+                  </p>
+                </div>
+              </article>
+            </div>
           </div>
-          <div class="col-lg-3 col-sm-6">
-            <article>
-              <div class="about-project-thumb">
-                <img src="images/commercial.webp" alt="Commercial Projects" />
-              </div>
-              <h3>Commercial</h3>
-              <p>Offices, business centres and commercial developments.</p>
-            </article>
-          </div>
-          <div class="col-lg-3 col-sm-6">
-            <article>
-              <div class="about-project-thumb">
-                <img src="images/industrial.webp" alt="Industrial Projects" />
-              </div>
-              <h3>Industrial</h3>
-              <p>Manufacturing facilities and industrial structures.</p>
-            </article>
-          </div>
-          <div class="col-lg-3 col-sm-6">
-            <article>
-              <div class="about-project-thumb">
-                <img src="images/institutional.webp" alt="Institutional Projects" />
-              </div>
-              <h3>Institutional</h3>
-              <p>Educational institutions, campuses and specialised facilities.</p>
-            </article>
+
+          <div class="about-projects-controls">
+            <button type="button" id="verticalsPrev" aria-label="Previous verticals">
+              <i class="fa-sharp fa-solid fa-arrow-left"></i>
+            </button>
+            <button type="button" id="verticalsNext" aria-label="Next verticals">
+              <i class="fa-sharp fa-solid fa-arrow-right"></i>
+            </button>
+            <span id="verticalsCounter"><u>01</u>/02</span>
           </div>
         </div>
-        <div class="about-projects-footer">
-          <a href="projects.html" class="about-projects-btn">
+
+        <div class="about-projects-cta-wrap">
+          <a href="projects.html">
             <span>Learn More</span>
-            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            <i class="fa-sharp fa-solid fa-arrow-right"></i>
           </a>
-          <div class="about-projects-controls">
-            <button type="button" aria-label="Previous projects">
-              <i class="fa-sharp fa-solid fa-arrow-left" aria-hidden="true"></i>
-            </button>
-            <button type="button" aria-label="Next projects">
-              <i class="fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
-            </button>
-            <span><u>01</u>/02</span>
-          </div>
         </div>
       </div>
     </section>
+
 
     <!-- Quality Section -->
     <section class="about-quality-section">

@@ -551,7 +551,7 @@
   background-color: #1b2e59;
   border-radius: 10px;
   padding: 30px 30px;
-  color: #ffffff;
+  color: #1a2e59;
   text-align: center;
 }
 
@@ -977,7 +977,7 @@
 }
 
 .about-services-btn:hover {
-  color: #ffffff;
+  color: #1a2e59;
 }
 
 .about-services-btn:hover::after {
@@ -1160,23 +1160,24 @@
 /* Projects Strip */
 .about-projects-section {
   padding: 40px 0;
+  color: #1a2e59;
   text-align: center;
 }
 
 .about-projects-section h2 {
   display: inline-block;
-  margin: 0 0 24px;
+  margin: 0 0 36px;
+}
+
+.about-projects-carousel {
+  margin: 0 auto;
+  padding-top: 50px;
 }
 
 .about-projects-grid {
-  padding-top: 65px;
+  --bs-gutter-x: 0;
   row-gap: 64px;
   justify-content: center;
-}
-
-.about-projects-grid>[class*="col-"] {
-  padding-left: 0;
-  padding-right: 0;
 }
 
 .about-projects-section article {
@@ -1195,27 +1196,26 @@
   transform: translateY(-4px);
 }
 
-.about-project-thumb {
+.about-projects-card-thumb {
   width: 116px;
   height: 130px;
-  margin: -65px auto 14px;
+  margin: -65px auto 10px;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
 }
 
-.about-project-thumb img {
+.about-projects-card-thumb img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
 }
 
 .about-projects-section article h3 {
   font-size: 24px;
   font-family: "PlusJakartaSans-Regular";
   color: #1a2e59;
-  margin: 0 0 6px;
+  margin: 0 0 4px;
 }
 
 .about-projects-section article p {
@@ -1224,19 +1224,12 @@
   line-height: 1.45;
 }
 
-.about-projects-footer {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 24px;
-  margin-top: 50px;
-  flex-wrap: wrap;
-}
-
 .about-projects-controls {
   display: flex;
   align-items: center;
   gap: 10px;
+  justify-content: flex-end;
+  margin-top: 32px;
 }
 
 .about-projects-controls button {
@@ -1247,18 +1240,17 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1;
   cursor: pointer;
   border: 1px solid #1a2e59;
   color: #1a2e59;
-  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .about-projects-controls button:hover {
   background-color: #ea4f24;
   border-color: #ea4f24;
-  color: #ffffff;
 }
 
 .about-projects-controls span {
@@ -1269,7 +1261,12 @@
   letter-spacing: 1px;
 }
 
-.about-projects-btn {
+.about-projects-cta-wrap {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.about-projects-cta-wrap a {
   position: relative;
   z-index: 1;
   display: inline-flex;
@@ -1285,7 +1282,7 @@
   transition: color 0.8s ease, transform 0.2s ease;
 }
 
-.about-projects-btn::before {
+.about-projects-cta-wrap a::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -1294,7 +1291,7 @@
   clip-path: polygon(10% 0%, 90% 0%, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
 }
 
-.about-projects-btn::after {
+.about-projects-cta-wrap a::after {
   content: "";
   position: absolute;
   inset: 2px;
@@ -1306,57 +1303,192 @@
   transition: background-position 0.8s ease;
 }
 
-.about-projects-btn:hover {
-  color: #ffffff;
+.about-projects-cta-wrap a:hover {
+  color: #1a2e59;
 }
 
-.about-projects-btn:hover::after {
+.about-projects-cta-wrap a:hover::after {
   background-position: 0 0;
 }
 
-@media (max-width: 991px) {
-  .about-project-thumb {
-    width: 104px;
-    height: 118px;
-    margin: -59px auto 12px;
+@media (max-width: 1440px) {
+  .about-projects-carousel {
+    max-width: 960px;
+  }
+}
+
+@media (max-width: 1366px) {
+  .about-projects-carousel {
+    max-width: 920px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .about-projects-section {
+    padding: 35px 0;
+  }
+
+  .about-projects-carousel {
+    max-width: 880px;
+    padding-top: 78px;
+  }
+
+  .about-projects-section article {
+    padding: 1px 18px 28px;
+  }
+
+  .about-projects-grid>div {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+
+  .about-projects-cta-wrap a {
+    font-size: 19px;
+    padding: 6px 30px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .about-projects-carousel {
+    max-width: 100%;
   }
 
   .about-projects-section article h3 {
-    font-size: 21px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 991px) {
+  .about-projects-section {
+    padding: 30px 0;
+  }
+
+  .about-projects-carousel {
+    padding-top: 74px;
+  }
+
+  .about-projects-grid {
+    row-gap: 72px;
+  }
+
+  .about-projects-grid>div {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .about-projects-card-thumb {
+    width: 110px;
+    height: 120px;
+    margin: -58px auto 16px;
+  }
+
+  .about-projects-cta-wrap {
+    margin-top: 28px;
+  }
+
+  .about-projects-cta-wrap a {
+    font-size: 18px;
+    padding: 5px 28px;
   }
 }
 
 @media (max-width: 767px) {
   .about-projects-section {
-    padding: 40px 0;
+    padding: 25px 0;
+  }
+
+  .about-projects-controls {
+    justify-content: center;
+    margin-top: 26px;
+  }
+
+  .about-projects-cta-wrap {
+    margin-top: 24px;
+  }
+
+  .about-projects-cta-wrap a {
+    font-size: 17px;
+    padding: 5px 26px;
+  }
+}
+
+@media (max-width: 575px) {
+  .about-projects-section {
+    padding: 20px 0;
+  }
+
+  .about-projects-carousel {
+    padding-top: 66px;
   }
 
   .about-projects-grid {
-    padding-top: 56px;
-    row-gap: 72px;
+    row-gap: 64px;
+  }
+
+  .about-projects-section article {
+    padding: 1px 16px 24px;
+  }
+
+  .about-projects-grid>div {
+    flex: 0 0 80%;
+    max-width: 70%;
+  }
+
+  .about-projects-cta-wrap a {
+    font-size: 16px;
+    padding: 5px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-projects-section {
+    padding: 15px 0;
+  }
+
+  .about-projects-card-thumb {
+    width: 104px;
+    height: 114px;
+    margin: -52px auto 14px;
   }
 
   .about-projects-section article h3 {
-    font-size: 20px;
-  }
-
-  .about-projects-btn {
     font-size: 17px;
-    padding: 5px 26px;
   }
 
   .about-projects-controls span {
     font-size: 16px;
   }
-}
 
-@media (max-width: 480px) {
-  .about-projects-section article h3 {
-    font-size: 18px;
+  .about-projects-cta-wrap {
+    margin-top: 20px;
   }
 
-  .about-projects-section article p {
+  .about-projects-cta-wrap a {
+    font-size: 15px;
+    padding: 4px 22px;
+  }
+}
+
+@media (max-width: 360px) {
+  .about-projects-section {
+    padding: 10px 0;
+  }
+
+  .about-projects-card-thumb {
+    width: 96px;
+    height: 106px;
+    margin: -48px auto 12px;
+  }
+
+  .about-projects-controls button {
+    width: 28px;
+    height: 28px;
     font-size: 14px;
+  }
+
+  .about-projects-cta-wrap a {
+    font-size: 14px;
+    padding: 4px 20px;
   }
 }
 
@@ -1428,7 +1560,7 @@
 }
 
 .about-quality-btn:hover {
-  color: #ffffff;
+  color: #1a2e59;
 }
 
 .about-quality-btn:hover::after {
@@ -1469,3 +1601,4 @@
     font-size: 18px;
   }
 }
+
