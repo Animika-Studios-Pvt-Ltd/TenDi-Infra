@@ -1810,9 +1810,9 @@ p {
   }
 
   .dimensions-controls button {
-    width: 28px;
-    height: 28px;
-    font-size: 13px;
+    width: 24px;
+    height: 24px;
+    font-size: 11px;
   }
 
   .dimensions-controls span {
@@ -1850,10 +1850,10 @@ p {
 
 @media (max-width: 991px) {
   .dimensions-section {
-    padding: 15px 0;
-
+    padding: 15px 0 25px;
+    margin: 15px 0 0;
   }
-
+  
   .dimensions-section h2 {
     margin-bottom: 0;
   }
@@ -1896,9 +1896,9 @@ p {
   }
 
   .dimensions-controls button {
-    width: 28px;
-    height: 28px;
-    font-size: 13px;
+    width: 24px;
+    height: 24px;
+    font-size: 11px;
   }
 
   .dimensions-controls span {
@@ -1909,6 +1909,7 @@ p {
 @media (max-width: 767px) {
   .dimensions-section {
     padding: 15px 0;
+    margin: 0;
   }
 
   .dimensions-layout {
@@ -1921,9 +1922,9 @@ p {
   }
 
   .dimensions-controls button {
-    width: 26px;
-    height: 26px;
-    font-size: 12px;
+    width: 22px;
+    height: 22px;
+    font-size: 10px;
   }
 
   .dimensions-controls span {
@@ -2014,9 +2015,9 @@ p {
   }
 
   .dimensions-controls button {
-    width: 22px;
-    height: 22px;
-    font-size: 11px;
+    width: 20px;
+    height: 20px;
+    font-size: 9px;
   }
 
   .dimensions-controls span {
@@ -2026,9 +2027,9 @@ p {
 
 @media (max-width: 360px) {
   .dimensions-controls button {
-    width: 20px;
-    height: 20px;
-    font-size: 10px;
+    width: 18px;
+    height: 18px;
+    font-size: 9px;
   }
 
   .dimensions-controls span {
@@ -2066,6 +2067,10 @@ p {
   display: block;
   width: 90%;
   height: auto;
+}
+
+.stories-section .stories-heading-tablet {
+  display: none;
 }
 
 .stories-section h2 {
@@ -2143,6 +2148,215 @@ p {
   margin-left: 6px;
   color: #1a2e59;
   letter-spacing: 1px;
+}
+
+@media (max-width: 1440px) {
+  .stories-section {
+    padding: 50px 0;
+  }
+
+  .stories-media img {
+    width: 94%;
+  }
+}
+
+@media (max-width: 1366px) {
+  .stories-section {
+    padding: 45px 0;
+  }
+
+  .stories-section a {
+    font-size: 19px;
+  }
+
+  .stories-controls {
+    margin-top: 22px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .stories-section {
+    padding: 40px 0;
+  }
+
+  .stories-media img {
+    width: 100%;
+  }
+
+  .stories-section .stories-heading-tablet {
+  display: none;
+}
+
+.stories-section h2 {
+    margin-bottom: 10px;
+  }
+
+  .stories-section a {
+    font-size: 18px;
+  }
+
+  .stories-section a i {
+    font-size: 15px;
+  }
+
+  .stories-controls button {
+    width: 28px;
+    height: 28px;
+    font-size: 13px;
+  }
+
+  .stories-controls span {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .stories-section {
+    padding: 35px 0;
+  }
+
+  .stories-section a {
+    font-size: 17px;
+  }
+
+  .stories-section a i {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 991px) {
+  .stories-section {
+    padding: 30px 0;
+  }
+
+  .stories-section .stories-heading-tablet {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 20px;
+  }
+
+  .stories-content h2 {
+    display: none;
+  }
+
+  .stories-controls {
+    margin-top: 10px;
+  }
+
+  .stories-controls span {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 767px) {
+  .stories-section {
+    padding: 25px 0;
+  }
+
+  .stories-section .stories-heading-tablet {
+    display: none;
+  }
+
+  .stories-content h2 {
+    display: inline-block;
+  }
+
+  .stories-section .row {
+    flex-direction: column-reverse;
+  }
+
+  .stories-media {
+    margin-top: 20px;
+  }
+
+  .stories-media img {
+    width: 75%;
+    margin: 0 auto;
+  }
+
+  .stories-section a {
+    font-size: 16px;
+  }
+
+  .stories-section a i {
+    font-size: 13px;
+  }
+
+  .stories-controls {
+    margin-top: 10px;
+  }
+
+  .stories-controls button {
+    width: 18px;
+    height: 18px;
+    font-size: 9px;
+  }
+
+  .stories-controls span {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 575px) {
+  .stories-section {
+    padding: 20px 0;
+  }
+
+  .stories-media {
+    margin-top: 15px;
+  }
+
+  .stories-media img {
+    width: 70%;
+  }
+}
+
+@media (max-width: 480px) {
+  .stories-section {
+    padding: 18px 0;
+  }
+
+  .stories-section a {
+    font-size: 15px;
+  }
+
+  .stories-section a i {
+    font-size: 12px;
+  }
+
+    .stories-media {
+    margin-top: 10px;
+  }
+
+  .stories-controls button {
+    width: 20px;
+    height: 20px;
+    font-size: 9px;
+  }
+
+  .stories-controls span {
+    font-size: 15px;
+  }
+
+    .stories-media img {
+    width: 85%;
+  }
+}
+
+@media (max-width: 360px) {
+  .stories-section {
+    padding: 24px 0;
+  }
+
+  .stories-controls button {
+    width: 18px;
+    height: 18px;
+    font-size: 9px;
+  }
+
+  .stories-controls span {
+    font-size: 14px;
+  }
 }
 
 /* -------------------------------- 9. Testimonials Section -------------------------------- */
