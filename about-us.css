@@ -547,7 +547,7 @@
   padding: 20px 0;
 }
 
-.about-values-box {
+.about-values-section .container {
   background-color: #1b2e59;
   border-radius: 10px;
   padding: 30px 30px;
@@ -555,7 +555,7 @@
   text-align: center;
 }
 
-.about-values-box h2 {
+.about-values-section .container h2 {
   display: inline-block;
   margin: 0 0 25px;
   background: none;
@@ -563,12 +563,12 @@
   color: #56a8e8;
 }
 
-.about-value-item {
-  padding: 12px;
+.about-values-section .row {
+  row-gap: 32px;
 }
 
 .about-value-item img {
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .about-value-item h3 {
@@ -583,15 +583,62 @@
   color: rgba(255, 255, 255, 1);
   margin: 0;
   line-height: 1.5;
+  width: 70%;
+  margin: 0 auto;
 }
 
-@media (max-width: 991px) {
-  .about-values-box {
-    padding: 32px 24px;
+@media (max-width: 1440px) {
+  .about-values-section {
+    padding: 10px 0;
   }
 
-  .about-values-box h2 {
-    font-size: 34px;
+  .about-values-section .container {
+    padding: 25px 25px;
+  }
+
+  .about-value-item img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 4px;
+  }
+
+  .about-value-item h3 {
+    font-size: 26px;
+  }
+
+  .about-value-item p {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 1366px) {
+  .about-value-item img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .about-value-item h3 {
+    font-size: 26px;
+  }
+
+  .about-value-item p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .about-values-section .container {
+    padding: 20px 25px;
+  }
+
+  .about-values-section .container h2 {
+    margin-bottom: 20px;
+  }
+
+  .about-value-item img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 0;
   }
 
   .about-value-item h3 {
@@ -600,17 +647,37 @@
 
   .about-value-item p {
     font-size: 17px;
+    width: 80%;
+  }
+}
+
+@media (max-width: 991px) {
+  .about-values-section .container {
+    padding: 20px 0px;
+  }
+
+  .about-value-item img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .about-value-item h3 {
+    font-size: 21px;
+  }
+
+  .about-value-item p {
+    font-size: 17px;
   }
 }
 
 @media (max-width: 767px) {
-  .about-values-box {
-    padding: 28px 18px;
+  .about-values-section .container {
+    padding: 24px 18px;
   }
 
-  .about-values-box h2 {
-    font-size: 30px;
-    margin-bottom: 24px;
+  .about-value-item img {
+    width: 55px;
+    height: 55px;
   }
 
   .about-value-item h3 {
@@ -622,9 +689,39 @@
   }
 }
 
+@media (max-width: 575px) {
+  .about-values-section .container {
+    padding: 22px 16px;
+    width: 90%;
+  }
+
+  .about-values-section .row {
+    row-gap: 20px;
+  }
+
+  .about-value-item img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .about-value-item h3 {
+    font-size: 19px;
+  }
+
+  .about-value-item p {
+    font-size: 14px;
+  }
+}
+
 @media (max-width: 480px) {
-  .about-values-box h2 {
-    font-size: 26px;
+  .about-values-section .container {
+    padding: 20px 12px;
+    width: 95%;
+  }
+
+  .about-value-item img {
+    width: 50px;
+    height: 50px;
   }
 
   .about-value-item h3 {
@@ -633,6 +730,25 @@
 
   .about-value-item p {
     font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .about-values-section .container {
+    padding: 15px 12px;
+  }
+
+  .about-value-item img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .about-value-item h3 {
+    font-size: 17px;
+  }
+
+  .about-value-item p {
+    font-size: 13px;
   }
 }
 
