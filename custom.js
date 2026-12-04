@@ -382,4 +382,40 @@ document.addEventListener("DOMContentLoaded", () => {
       testimonialQuote.textContent = testimonials[testimonialIndex];
     });
   }
+
+  // 6. Clients Auto-Scroll Carousel (active when > 4 items)
+  const clientsTrack = document.getElementById("clientsTrack");
+
+  if (clientsTrack) {
+    const clientItems = Array.from(clientsTrack.children).map((el) => el.outerHTML);
+    let clientsIndex = 0;
+
+    function getClientsPerView() {
+      if (window.innerWidth <= 480) return 1;
+      if (window.innerWidth <= 767) return 2;
+      if (window.innerWidth <= 991) return 3;
+      return 4;
+    }
+
+    function renderClients() {
+      const perView = Math.min(getClientsPerView(), clientItems.length);
+      const visible = [];
+      for (let i = 0; i < perView; i++) {
+        visible.push(clientItems[(clientsIndex + i) % clientItems.length]);
+      }
+      clientsTrack.innerHTML = visible.join("");
+    }
+
+    if (clientItems.length > 4) {
+      renderClients();
+      setInterval(() => {
+        clientsIndex = (clientsIndex + 1) % clientItems.length;
+        renderClients();
+      }, 2500);
+      window.addEventListener("resize", renderClients);
+    } else {
+      window.addEventListener("resize", renderClients);
+      renderClients();
+    }
+  }
 });

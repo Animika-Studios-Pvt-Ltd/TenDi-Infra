@@ -2579,7 +2579,8 @@ p {
 
 /* -------------------------------- 10. Clients Section -------------------------------- */
 .clients-section {
-  padding: 40px 0 60px;
+  background-color: #ffffff;
+  padding: 60px 0;
 }
 
 .clients-header {
@@ -2593,69 +2594,53 @@ p {
   margin: 0;
 }
 
-.clients-grid {
-  row-gap: 20px;
-}
-
-.client-logo-box {
-  background-color: #eff1f5;
+.clients-section .row img {
+  display: block;
+  width: 90%;
+  height: auto;
   border-radius: 12px;
-  height: 150px;
-  width: 100%;
-  transition: background-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.client-logo-box:hover {
-  background-color: #e6eaf1;
-  box-shadow: 0 4px 14px rgba(26, 46, 89, 0.06);
 }
 
 @media (max-width: 1440px) {
   .clients-section {
-    padding: 30px 0 50px;
-  }
-
-  .client-logo-box {
-    height: 140px;
+    padding: 54px 0;
   }
 }
 
 @media (max-width: 1366px) {
   .clients-section {
-    padding: 30px 0 45px;
-  }
-
-  .client-logo-box {
-    height: 130px;
+    padding: 50px 0;
   }
 }
 
 @media (max-width: 1200px) {
   .clients-section {
-    padding: 25px 0 40px;
+    padding: 46px 0;
   }
 
   .clients-header {
     margin-bottom: 26px;
   }
+}
 
-  .client-logo-box {
-    height: 110px;
+@media (max-width: 1024px) {
+  .clients-section {
+    padding: 42px 0;
   }
 }
 
 @media (max-width: 991px) {
   .clients-section {
-    padding: 20px 0 35px;
+    padding: 40px 0;
   }
 
   .clients-header {
     margin-bottom: 24px;
   }
 
-  .client-logo-box {
-    height: 90px;
-    border-radius: 10px;
+  .clients-section .row>div {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
   }
 }
 
@@ -2664,12 +2649,9 @@ p {
     padding: 20px 0 30px;
   }
 
-  .clients-grid {
-    row-gap: 16px;
-  }
-
-  .client-logo-box {
-    height: 96px;
+  .clients-section .row>div {
+    flex: 0 0 50%;
+    max-width: 50%;
   }
 }
 
@@ -2681,33 +2663,35 @@ p {
   .clients-header {
     margin-bottom: 20px;
   }
-
-  .client-logo-box {
-    height: 88px;
-  }
 }
 
 @media (max-width: 480px) {
   .clients-section {
-    padding: 15px 0 20px;
+    padding: 15px 0 25px;
   }
 
-  .clients-grid {
-    row-gap: 14px;
+  .clients-header {
+    margin-bottom: 15px;
   }
 
-  .client-logo-box {
-    height: 80px;
+  .clients-section .row {
+    justify-content: center;
+  }
+
+  .clients-section .row>div {
+    flex: 0 0 80%;
+    max-width: 80%;
+  }
+
+  .clients-section .row img {
+    width: 80%;
+    margin: 0 auto;
     border-radius: 8px;
   }
 }
 
 @media (max-width: 360px) {
   .clients-section {
-    padding: 20px 0 20px;
-  }
-
-  .client-logo-box {
-    height: 72px;
+    padding: 10px 0 20px;
   }
 }
