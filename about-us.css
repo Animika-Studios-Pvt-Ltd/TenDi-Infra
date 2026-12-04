@@ -1,10 +1,10 @@
-﻿/* -------------------------------- About Us Page -------------------------------- */
+/* -------------------------------- About Us Page -------------------------------- */
 /* Overview */
 .about-overview-section {
   padding: 60px 0 20px;
 }
 
-.about-overview-media img {
+.about-overview-section img {
   display: block;
   width: 100%;
   height: auto;
@@ -35,11 +35,12 @@
 .about-overview-content p {
   line-height: 1.65;
   margin: 0 0 14px;
+  margin-bottom: 4px;
 }
 
 .about-overview-pill {
   width: 85%;
-  margin: 36px auto 0;
+  margin: 35px auto 0;
   padding: 15px 20px;
   border-radius: 15px;
   background: linear-gradient(90deg, #ea4f24 0%, #1a2e59 100%);
@@ -47,6 +48,140 @@
   text-align: center;
   font-size: 24px;
   font-family: "PlusJakartaSans-Regular";
+}
+
+@media (max-width: 1440px) {
+  .about-overview-section {
+    padding: 45px 0 20px;
+  }
+}
+
+@media (max-width: 1366px) {
+  .about-overview-section {
+    padding: 40px 0 20px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .about-overview-section {
+    padding: 35px 0 20px;
+  }
+
+  .about-overview-subtitle {
+    font-size: 22px;
+  }
+
+  .about-overview-pill {
+    width: 92%;
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 991px) {
+  .about-overview-section {
+    padding: 25px 0 20px;
+  }
+
+  .about-overview-section .row {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .about-overview-section img {
+    width: 80%;
+  }
+
+  .about-overview-subtitle {
+    font-size: 20px;
+  }
+
+  .about-overview-subtitle span {
+    padding-left: 24%;
+  }
+
+  .about-overview-pill {
+    width: 100%;
+    font-size: 18px;
+    margin-top: 25px;
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-overview-section {
+    padding: 20px 0 20px;
+  }
+
+  .about-overview-section img {
+    width: 75%;
+  }
+
+  .about-overview-subtitle {
+    font-size: 18px;
+  }
+
+  .about-overview-subtitle span {
+    padding-left: 0;
+  }
+
+  .about-overview-pill {
+    font-size: 16px;
+    padding: 8px 16px;
+    margin-top: 20px;
+  }
+}
+
+
+@media (max-width: 575px) {
+  .about-overview-section {
+    padding: 10px 0 15px;
+  }
+
+  .about-overview-section img {
+    width: 70%;
+  }
+
+  .about-overview-content h2 {
+    margin-bottom: 6px;
+  }
+
+  .about-overview-subtitle {
+    font-size: 16px;
+  }
+
+  .about-overview-pill {
+    font-size: 15px;
+    padding: 7px 14px;
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-overview-subtitle {
+    font-size: 15px;
+  }
+
+  .about-overview-section img {
+    width: 75%;
+  }
+
+  .about-overview-pill {
+    font-size: 14px;
+    padding: 6px 12px;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .about-overview-subtitle {
+    font-size: 14px;
+  }
+
+  .about-overview-pill {
+    font-size: 14px;
+    margin-top: 10px;
+    padding: 5px 10px;
+  }
 }
 
 /* Management */
@@ -101,6 +236,80 @@
   max-width: 620px;
 }
 
+@media (max-width: 1200px) {
+  .about-management-avatar {
+    width: 190px;
+    height: 190px;
+  }
+
+  .about-management-info h3 {
+    font-size: 24px;
+  }
+
+  .about-management-info p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 991px) {
+  .about-management-section {
+    padding: 52px 0;
+  }
+
+  .about-management-avatar {
+    width: 165px;
+    height: 165px;
+  }
+
+  .about-management-info h3 {
+    font-size: 22px;
+  }
+
+  .about-management-role {
+    font-size: 16px;
+  }
+
+  .about-management-info p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-management-section {
+    padding: 40px 0;
+  }
+
+  .about-management-card {
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .about-management-avatar {
+    width: 140px;
+    height: 140px;
+  }
+
+  .about-management-info h3 {
+    font-size: 20px;
+  }
+
+  .about-management-role {
+    font-size: 15px;
+  }
+
+  .about-management-info p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-management-avatar {
+    width: 120px;
+    height: 120px;
+  }
+}
+
 /* Vision, Mission */
 .about-vision-mission-section {
   padding: 30px 0;
@@ -121,6 +330,28 @@
 .about-vision-mission-card p {
   line-height: 1.6;
   margin: 0;
+}
+
+@media (max-width: 991px) {
+  .about-vision-mission-card-head h2 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-vision-mission-section {
+    padding: 40px 0;
+  }
+
+  .about-vision-mission-card-head h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-vision-mission-card-head h2 {
+    font-size: 24px;
+  }
 }
 
 /* Values */
@@ -166,6 +397,57 @@
   line-height: 1.5;
 }
 
+@media (max-width: 991px) {
+  .about-values-box {
+    padding: 32px 24px;
+  }
+
+  .about-values-box h2 {
+    font-size: 34px;
+  }
+
+  .about-value-item h3 {
+    font-size: 24px;
+  }
+
+  .about-value-item p {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-values-box {
+    padding: 28px 18px;
+  }
+
+  .about-values-box h2 {
+    font-size: 30px;
+    margin-bottom: 24px;
+  }
+
+  .about-value-item h3 {
+    font-size: 20px;
+  }
+
+  .about-value-item p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-values-box h2 {
+    font-size: 26px;
+  }
+
+  .about-value-item h3 {
+    font-size: 18px;
+  }
+
+  .about-value-item p {
+    font-size: 14px;
+  }
+}
+
 /* Principle Section */
 .about-principle-section {
   padding: 40px 0;
@@ -191,6 +473,28 @@
   font-size: 24px;
   font-family: "PlusJakartaSans-Light";
   margin: 0;
+}
+
+@media (max-width: 991px) {
+  .about-principle-item h3 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-principle-section {
+    padding: 40px 0;
+  }
+
+  .about-principle-item h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-principle-item h3 {
+    font-size: 16px;
+  }
 }
 
 /* Services Strip */
@@ -265,6 +569,41 @@
 
 .about-services-btn:hover::after {
   background-position: 0 0;
+}
+
+@media (max-width: 991px) {
+  .about-services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-service-item h3 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-services-section {
+    padding: 40px 0;
+  }
+
+  .about-services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-service-item h3 {
+    font-size: 18px;
+  }
+
+  .about-services-btn {
+    font-size: 17px;
+    padding: 5px 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-services-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Projects Strip */
@@ -424,6 +763,52 @@
   background-position: 0 0;
 }
 
+@media (max-width: 991px) {
+  .about-project-thumb {
+    width: 104px;
+    height: 118px;
+    margin: -59px auto 12px;
+  }
+
+  .about-projects-section article h3 {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-projects-section {
+    padding: 40px 0;
+  }
+
+  .about-projects-grid {
+    padding-top: 56px;
+    row-gap: 72px;
+  }
+
+  .about-projects-section article h3 {
+    font-size: 20px;
+  }
+
+  .about-projects-btn {
+    font-size: 17px;
+    padding: 5px 26px;
+  }
+
+  .about-projects-controls span {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-projects-section article h3 {
+    font-size: 18px;
+  }
+
+  .about-projects-section article p {
+    font-size: 14px;
+  }
+}
+
 /* Quality Strip */
 .about-quality-section {
   background-color: #d8eaf6;
@@ -497,4 +882,39 @@
 
 .about-quality-btn:hover::after {
   background-position: 0 0;
+}
+
+@media (max-width: 991px) {
+  .about-quality-item span {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-quality-section {
+    padding: 40px 0;
+  }
+
+  .about-quality-section h2 {
+    margin: 0 0 32px;
+  }
+
+  .about-quality-item {
+    justify-content: flex-start;
+  }
+
+  .about-quality-item span {
+    font-size: 20px;
+  }
+
+  .about-quality-btn {
+    font-size: 17px;
+    padding: 5px 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-quality-item span {
+    font-size: 18px;
+  }
 }
