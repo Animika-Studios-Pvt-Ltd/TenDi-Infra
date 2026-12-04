@@ -40,7 +40,7 @@ body {
 }
 
 h2 {
-  font-family: "PlusJakartaSans-Light";
+  font-family: "PlusJakartaSans-Regular";
   font-size: 56px;
   background: linear-gradient(90deg, #ea4f24 0%, #ea4f24 12%, #1a2e59 75%, #1a2e59 100%);
   -webkit-background-clip: text;
