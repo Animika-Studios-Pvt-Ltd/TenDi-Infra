@@ -236,7 +236,59 @@
   max-width: 620px;
 }
 
+@media (max-width: 1440px) {
+  .about-management-section {
+    padding: 35px 0 50px;
+  }
+
+  .about-management-avatar {
+    width: 200px;
+    height: 200px;
+  }
+
+  .about-management-info p {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 1366px) {
+  .about-management-section {
+    padding: 30px 0 40px;
+  }
+
+  .about-management-card {
+    margin-bottom: 40px;
+    gap: 35px;
+  }
+
+  .about-management-avatar {
+    width: 195px;
+    height: 195px;
+  }
+
+  .about-management-info h3 {
+    font-size: 25px;
+  }
+
+  .about-management-info p {
+    font-size: 18px;
+  }
+}
+
 @media (max-width: 1200px) {
+  .about-management-section {
+    padding: 25px 0 35px;
+  }
+
+  .about-management-section h2 {
+    margin-bottom: 30px;
+  }
+
+  .about-management-card {
+    margin-bottom: 30px;
+    gap: 30px;
+  }
+
   .about-management-avatar {
     width: 190px;
     height: 190px;
@@ -253,7 +305,7 @@
 
 @media (max-width: 991px) {
   .about-management-section {
-    padding: 52px 0;
+    padding: 20px 0 30px;
   }
 
   .about-management-avatar {
@@ -267,6 +319,7 @@
 
   .about-management-role {
     font-size: 16px;
+    margin-bottom: 2px;
   }
 
   .about-management-info p {
@@ -276,18 +329,21 @@
 
 @media (max-width: 767px) {
   .about-management-section {
-    padding: 40px 0;
+    padding: 20px 0 25px;
+  }
+
+  .about-management-section h2 {
+    margin: 0 0 24px;
   }
 
   .about-management-card {
-    flex-direction: column;
-    gap: 16px;
+    gap: 20px;
     margin-bottom: 28px;
   }
 
   .about-management-avatar {
-    width: 140px;
-    height: 140px;
+    width: 130px;
+    height: 130px;
   }
 
   .about-management-info h3 {
@@ -296,17 +352,85 @@
 
   .about-management-role {
     font-size: 15px;
+    margin-bottom: 2px;
   }
 
   .about-management-info p {
     font-size: 15px;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 575px) {
+  .about-management-section {
+    padding: 15px 0 20px;
+  }
+
+  .about-management-card {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .about-management-section h2 {
+    display: block;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .about-management-avatar {
+    width: 120px;
+    height: 120px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .about-management-info h3 {
+    font-size: 18px;
+  }
+
+  .about-management-role {
+    font-size: 14px;
+  }
+
+  .about-management-info p {
+    font-size: 14px;
+    line-height: 1.6;
   }
 }
 
 @media (max-width: 480px) {
+  .about-management-section {
+    padding: 15px 0 20px;
+  }
+
+  .about-management-section h2 {
+    margin-bottom: 15px;
+  }
+
   .about-management-avatar {
-    width: 120px;
-    height: 120px;
+    width: 110px;
+    height: 110px;
+  }
+
+  .about-management-info h3 {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 360px) {
+  .about-management-avatar {
+    width: 96px;
+    height: 96px;
+  }
+
+  .about-management-info h3 {
+    font-size: 18px;
+  }
+
+  .about-management-info p {
+    font-size: 13px;
   }
 }
 
