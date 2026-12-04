@@ -1364,8 +1364,21 @@ p {
 }
 
 .services-section .container-fluid {
-  max-width: 90%;
-  margin: 0 auto;
+  max-width: 100%;
+  padding-left: 5%;
+  padding-right: max(12px, calc((100vw - 1320px) / 2 + 12px));
+}
+
+@media (max-width: 1399.98px) {
+  .services-section .container-fluid {
+    padding-right: max(12px, calc((100vw - 1140px) / 2 + 12px));
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .services-section .container-fluid {
+    padding-right: max(12px, calc((100vw - 960px) / 2 + 12px));
+  }
 }
 
 .services-layout {
