@@ -754,7 +754,7 @@
 
 /* Principle Section */
 .about-principle-section {
-  padding: 40px 0;
+  padding: 30px 0 60px;
   text-align: center;
 }
 
@@ -765,7 +765,7 @@
 
 .about-principle-section p {
   width: 55%;
-  margin: 0 auto 32px;
+  margin: 0 auto 30px;
   line-height: 1.6;
 }
 
@@ -779,15 +779,73 @@
   margin: 0;
 }
 
-@media (max-width: 991px) {
+@media (max-width: 1440px) {
+  .about-principle-section {
+    padding: 30px 0 50px;
+  }
+
+  .about-principle-section p {
+    width: 60%;
+  }
+
   .about-principle-item h3 {
-    font-size: 20px;
+    font-size: 23px;
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 1366px) {
   .about-principle-section {
-    padding: 40px 0;
+    padding: 25px 0 40px;
+  }
+
+  .about-principle-section p {
+    width: 65%;
+  }
+
+  .about-principle-item h3 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .about-principle-section {
+    padding: 20px 0 30px;
+  }
+
+  .about-principle-section p {
+    width: 80%;
+    margin: 0 auto 25px;
+  }
+
+  .about-principle-item img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 0px;
+  }
+
+  .about-principle-item h3 {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 991px) {
+  .about-principle-section {
+    padding: 20px 0 30px;
+  }
+
+  .about-principle-section h2 {
+    margin-bottom: 6px;
+  }
+
+  .about-principle-section p {
+    width: 85%;
+    margin: 0 auto 20px;
+  }
+
+  .about-principle-item img {
+    width: 100px;
+    height: 100px;
   }
 
   .about-principle-item h3 {
@@ -795,7 +853,58 @@
   }
 }
 
+@media (max-width: 767px) {
+  .about-principle-section {
+    padding: 15px 0 25px;
+  }
+
+  .about-principle-section p {
+    width: 100%;
+    margin: 0 auto 10px;
+  }
+
+  .about-principle-section .row {
+    row-gap: 15px;
+  }
+
+  .about-principle-item img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .about-principle-item h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 575px) {
+  .about-principle-section {
+    padding: 15px 0 20px;
+  }
+
+  .about-principle-section p {
+    margin: 0 auto 10px;
+  }
+
+  .about-principle-item img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .about-principle-item h3 {
+    font-size: 17px;
+  }
+}
+
 @media (max-width: 480px) {
+  .about-principle-section {
+    padding: 10px 0 15px;
+  }
+
+  .about-principle-section p {
+    margin: 0 auto 10px;
+  }
+
   .about-principle-item h3 {
     font-size: 16px;
   }
