@@ -799,11 +799,18 @@ p {
   margin: 0 0 10px;
 }
 
-.competence-header p {
+.competence-tagline {
+  display: block;
   margin: 0;
   font-size: 32px;
   font-family: "PlusJakartaSans-Regular";
   color: #1a2e59;
+}
+
+.competence-header p {
+  margin: 10px auto 0;
+  width: 90%;
+  line-height: 1.65;
 }
 
 .competence-grid {
@@ -854,8 +861,13 @@ p {
     margin-bottom: 44px;
   }
 
-  .competence-header p {
+  .competence-tagline {
     font-size: 28px;
+  }
+
+  .competence-header p {
+    margin: 4px auto 0;
+    width: 100%;
   }
 
   .competence-section h3 {
@@ -884,7 +896,7 @@ p {
     margin-bottom: 40px;
   }
 
-  .competence-header p {
+  .competence-tagline {
     font-size: 26px;
   }
 
@@ -906,7 +918,7 @@ p {
     margin-bottom: 40px;
   }
 
-  .competence-header p {
+  .competence-tagline {
     font-size: 24px;
   }
 
@@ -928,7 +940,7 @@ p {
     margin-bottom: 32px;
   }
 
-  .competence-header p {
+  .competence-tagline {
     font-size: 22px;
   }
 
@@ -950,7 +962,7 @@ p {
     margin-bottom: 34px;
   }
 
-  .competence-header p {
+  .competence-tagline {
     font-size: 20px;
   }
 
@@ -980,7 +992,7 @@ p {
     margin-bottom: 28px;
   }
 
-  .competence-header p {
+  .competence-tagline {
     font-size: 18px;
   }
 
@@ -1006,7 +1018,7 @@ p {
     margin-bottom: 4px;
   }
 
-  .competence-header p {
+  .competence-tagline {
     font-size: 16px;
   }
 
@@ -1032,7 +1044,7 @@ p {
     margin-bottom: 20px;
   }
 
-  .competence-header p {
+  .competence-tagline {
     font-size: 15px;
   }
 }
@@ -1046,7 +1058,7 @@ p {
     margin-bottom: 16px;
   }
 
-  .competence-header p {
+  .competence-tagline {
     font-size: 14px;
   }
 
