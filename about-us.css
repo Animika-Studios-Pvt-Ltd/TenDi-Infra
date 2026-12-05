@@ -1251,6 +1251,7 @@
 .about-projects-controls button:hover {
   background-color: #ea4f24;
   border-color: #ea4f24;
+  color: white;
 }
 
 .about-projects-controls span {
