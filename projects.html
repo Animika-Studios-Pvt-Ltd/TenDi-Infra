@@ -62,11 +62,194 @@
 
   <main>
     <section class="inner-banner">
-      <img src="images/top.webp" alt="TenDi Infra Banner" class="w-100" />
+      <img src="images/top.webp" alt="TenDi Infra Banner" />
+      <div class="breadcrumb">
+        <div class="container">
+          <a href="index.html">Home</a> > <span>Projects</span>
+        </div>
+      </div>
     </section>
-    <section class="py-5">
+
+    <!-- Projects Section -->
+    <section class="verticals-section">
       <div class="container">
-        <h1>Projects</h1>
+        <h2>Verticals</h2>
+        <p class="verticals-tagline">
+          Different Sectors. Diverse Structures. One Standard.
+        </p>
+        <p class="verticals-description">
+          Tendi brings its engineering and construction capabilities to a wide
+          spectrum of development requirements across South India.
+        </p>
+
+        <div class="verticals-carousel" id="verticalsCarousel">
+          <div class="row verticals-grid" id="verticalsTrack">
+            <div class="col-lg-3 col-md-6 col-sm-6">
+              <article>
+                <div class="vertical-card-thumb">
+                  <img src="images/residential.webp" alt="Residential" />
+                </div>
+                <div>
+                  <h3>Residential</h3>
+                  <p>Homes, apartments and residential communities.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-6">
+              <article>
+                <div class="vertical-card-thumb">
+                  <img src="images/commercial.webp" alt="Commercial" />
+                </div>
+                <div>
+                  <h3>Commercial</h3>
+                  <p>
+                    Offices, business centres and commercial developments.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-6">
+              <article>
+                <div class="vertical-card-thumb">
+                  <img src="images/industrial.webp" alt="Industrial" />
+                </div>
+                <div>
+                  <h3>Industrial</h3>
+                  <p>Manufacturing facilities and industrial structures.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-6">
+              <article>
+                <div class="vertical-card-thumb">
+                  <img src="images/institutional.webp" alt="Institutional" />
+                </div>
+                <div>
+                  <h3>Institutional</h3>
+                  <p>
+                    Educational institutions, campuses and specialised
+                    facilities.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="verticals-controls">
+            <button type="button" id="verticalsPrev" aria-label="Previous verticals">
+              <i class="fa-sharp fa-solid fa-arrow-left"></i>
+            </button>
+            <button type="button" id="verticalsNext" aria-label="Next verticals">
+              <i class="fa-sharp fa-solid fa-arrow-right"></i>
+            </button>
+            <span id="verticalsCounter"><u>01</u>/02</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="about-services-section my-2">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="about-services-grid">
+          <div class="about-service-item">
+            <img src="images/legal-statutory.webp" alt="Legal &amp; Statutory" />
+            <h3>Legal &amp; Statutory</h3>
+          </div>
+          <div class="about-service-item">
+            <img src="images/design.webp" alt="Design" />
+            <h3>Design</h3>
+          </div>
+          <div class="about-service-item">
+            <img src="images/estimation.webp" alt="Estimation" />
+            <h3>Estimation</h3>
+          </div>
+          <div class="about-service-item">
+            <img src="images/survey.webp" alt="Survey" />
+            <h3>Survey</h3>
+          </div>
+          <div class="about-service-item">
+            <img src="images/turnkey-construction.webp" alt="Turnkey Construction" />
+            <h3>Turnkey Construction</h3>
+          </div>
+        </div>
+        <a href="services.html" class="about-services-btn">
+          <span>Learn More</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-4 col-lg-3 col-md-4 col-12">
+            <img src="images/testimonial.webp" alt="Client portrait" id="testimonialAvatar"
+              class="testimonial-avatar" />
+          </div>
+          <div class="col-xl-8 col-lg-9 col-md-8 col-12">
+            <div>
+              <div class="testimonial-heading-row">
+                <img src="images/testimonials.webp" alt="Quote icon" />
+                <h2>Testimonials</h2>
+              </div>
+              <p id="testimonialQuote">
+                TenDi Infra demonstrated exceptional technical depth and
+                schedule discipline throughout our commercial tower build.
+                Their proactive engineering solutions saved both time and
+                structural cost without compromising quality.
+              </p>
+              <div class="testimonials-controls">
+                <button type="button" id="testimonialsPrev" aria-label="Previous testimonial">
+                  <i class="fa-sharp fa-solid fa-arrow-left"></i>
+                </button>
+                <button type="button" id="testimonialsNext" aria-label="Next testimonial">
+                  <i class="fa-sharp fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section class="stories-section">
+      <div class="container">
+        <h2 class="stories-heading-tablet">Success Stories</h2>
+        <div class="row">
+          <div class="col-xl-6 col-lg-5 col-md-5">
+            <div class="stories-media">
+              <img src="images/success-stories.webp" alt="Landmark curved pavilion project" id="storyImage" />
+            </div>
+          </div>
+          <div class="col-xl-6 col-lg-7 col-md-7">
+            <div class="stories-content">
+              <h2>Success Stories</h2>
+              <p id="storyText">
+                Delivering an iconic waterfront cultural pavilion with complex
+                free-form shell geometry, post-tensioned spans, and
+                architectural exposed concrete—completed ahead of schedule
+                with zero safety incidents.
+              </p>
+              <a href="#">
+                <span>Learn More</span>
+                <i class="fa-sharp fa-solid fa-arrow-right"></i>
+              </a>
+              <div class="stories-controls">
+                <button type="button" id="storiesPrev" aria-label="Previous story">
+                  <i class="fa-sharp fa-solid fa-arrow-left"></i>
+                </button>
+                <button type="button" id="storiesNext" aria-label="Next story">
+                  <i class="fa-sharp fa-solid fa-arrow-right"></i>
+                </button>
+                <span id="storiesCounter"><u>01</u>/05</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -147,5 +330,3 @@
 </body>
 
 </html>
-
-
