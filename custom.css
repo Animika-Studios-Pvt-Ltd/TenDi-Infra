@@ -1008,7 +1008,7 @@ p {
   }
 
   .competence-header {
-    margin-bottom: 0px;
+    margin-bottom: 15px;
   }
 
   .competence-section h2 {
@@ -1020,12 +1020,22 @@ p {
   }
 
   .competence-grid {
-    row-gap: 10px;
+    row-gap: 16px;
+  }
+
+  .competence-icon-wrap {
+    height: auto;
+    margin-bottom: 8px;
   }
 
   .competence-icon-wrap img {
-    max-height: 80px;
-    margin-bottom: -30px;
+    max-height: 64px;
+    margin-bottom: 0;
+  }
+
+  .competence-section h3 {
+    min-height: auto;
+    margin: 0 0 6px;
   }
 
   .competence-section h3 {
@@ -1036,6 +1046,10 @@ p {
 @media (max-width: 480px) {
   .competence-section {
     padding: 15px 0;
+  }
+
+  .competence-header {
+    margin-bottom: 10px;
   }
 
   .competence-tagline {
