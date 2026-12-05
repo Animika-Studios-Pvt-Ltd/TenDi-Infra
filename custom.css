@@ -50,7 +50,8 @@ h2 {
   -webkit-text-fill-color: transparent;
 }
 
-p, li {
+p,
+li {
   font-family: "PlusJakartaSans-Light";
   font-size: 19px;
   color: #212529;
@@ -61,7 +62,8 @@ p, li {
     font-size: 52px;
   }
 
-  p {
+  p,
+  li {
     font-size: 18px;
   }
 }
@@ -71,7 +73,8 @@ p, li {
     font-size: 48px;
   }
 
-  p {
+  p,
+  li {
     font-size: 18px;
   }
 }
@@ -81,7 +84,8 @@ p, li {
     font-size: 44px;
   }
 
-  p {
+  p,
+  li {
     font-size: 17px;
   }
 }
@@ -91,7 +95,8 @@ p, li {
     font-size: 40px;
   }
 
-  p {
+  p,
+  li {
     font-size: 17px;
   }
 }
@@ -101,7 +106,8 @@ p, li {
     font-size: 38px;
   }
 
-  p {
+  p,
+  li {
     font-size: 16px;
   }
 }
@@ -111,7 +117,8 @@ p, li {
     font-size: 34px;
   }
 
-  p {
+  p,
+  li {
     font-size: 16px;
   }
 }
@@ -121,7 +128,8 @@ p, li {
     font-size: 30px;
   }
 
-  p {
+  p,
+  li {
     font-size: 15px;
   }
 }
@@ -131,7 +139,8 @@ p, li {
     font-size: 26px;
   }
 
-  p {
+  p,
+  li {
     font-size: 14px;
   }
 }
@@ -141,7 +150,8 @@ p, li {
     font-size: 24px;
   }
 
-  p {
+  p,
+  li {
     font-size: 14px;
   }
 }
@@ -1491,13 +1501,13 @@ p, li {
 
 @media (max-width: 1399.98px) {
   .services-section .container-fluid {
-    padding-right: max(12px, calc((100vw - 1140px) / 2 + 12px));
+    padding-right: 3%;
   }
 }
 
 @media (max-width: 1199.98px) {
   .services-section .container-fluid {
-    padding-right: max(12px, calc((100vw - 960px) / 2 + 12px));
+    padding-right: 24px;
   }
 }
 
@@ -1565,6 +1575,7 @@ p, li {
 .service-icon-wrap img {
   display: block;
   height: auto;
+  object-fit: contain;
 }
 
 .service-list {
@@ -1672,11 +1683,16 @@ p, li {
 
   .services-section h3 {
     font-size: 22px;
-    margin-bottom: 0px;
+    margin-bottom: 8px;
   }
 
   .service-icon-wrap img {
-    max-width: 90px;
+    max-width: 150px;
+  }
+
+  .services-cta-wrap a {
+    font-size: 20px;
+    padding: 6px 32px;
   }
 }
 
@@ -1690,7 +1706,12 @@ p, li {
   }
 
   .service-icon-wrap img {
-    max-width: 80px;
+    max-width: 140px;
+  }
+
+  .services-cta-wrap a {
+    font-size: 19px;
+    padding: 6px 30px;
   }
 }
 
@@ -1723,11 +1744,11 @@ p, li {
   }
 
   .services-media {
-    width: 37%;
+    width: 32%;
   }
 
   .services-content {
-    width: 62%;
+    width: 68%;
   }
 
   .services-section h3 {
@@ -1748,7 +1769,22 @@ p, li {
   }
 
   .service-icon-wrap img {
-    max-width: 70px;
+    max-width: 130px;
+  }
+
+  .services-content .services-cta-wrap {
+    display: none;
+  }
+
+  .services-section .services-cta-mobile {
+    display: block;
+    text-align: center;
+    margin-top: 0px;
+  }
+
+  .services-cta-wrap a {
+    font-size: 19px;
+    padding: 6px 30px;
   }
 }
 
@@ -1762,7 +1798,7 @@ p, li {
   }
 
   .service-icon-wrap img {
-    max-width: 60px;
+    max-width: 100px;
   }
 
   .services-cta-wrap {
@@ -1840,6 +1876,11 @@ p, li {
   .services-cta-wrap a i {
     font-size: 17px;
   }
+
+  .services-cta-wrap a {
+    font-size: 18px;
+    padding: 5px 28px;
+  }
 }
 
 @media (max-width: 850px) {
@@ -1898,6 +1939,11 @@ p, li {
   .service-icon-wrap img {
     max-width: 50px;
   }
+
+  .services-cta-wrap a {
+    font-size: 17px;
+    padding: 5px 26px;
+  }
 }
 
 @media (max-width: 575px) {
@@ -1937,6 +1983,11 @@ p, li {
   .service-icon-wrap img {
     max-width: 50px;
   }
+
+  .services-cta-wrap a {
+    font-size: 16px;
+    padding: 5px 24px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -1964,6 +2015,11 @@ p, li {
   .service-icon-wrap img {
     max-width: 40px;
   }
+
+  .services-cta-wrap a {
+    font-size: 15px;
+    padding: 4px 22px;
+  }
 }
 
 @media (max-width: 360px) {
@@ -1982,6 +2038,11 @@ p, li {
 
   .service-icon-wrap img {
     max-width: 40px;
+  }
+
+  .services-cta-wrap a {
+    font-size: 14px;
+    padding: 4px 20px;
   }
 }
 
