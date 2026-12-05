@@ -977,7 +977,7 @@
 }
 
 .about-services-btn:hover {
-  color: #1a2e59;
+  color: white;
 }
 
 .about-services-btn:hover::after {
@@ -1305,7 +1305,7 @@
 }
 
 .about-projects-cta-wrap a:hover {
-  color: #1a2e59;
+  color: white;
 }
 
 .about-projects-cta-wrap a:hover::after {
