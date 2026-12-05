@@ -922,15 +922,20 @@
   margin: 0 0 30px;
 }
 
-.about-services-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 15px;
-  margin-bottom: 30px;
+.about-services-section .row {
+  margin-bottom: 36px;
+}
+
+.about-service-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
 }
 
 .about-service-item img {
-  margin-bottom: 10px;
+  height: auto;
+  object-fit: contain;
 }
 
 .about-service-item h3 {
@@ -985,18 +990,17 @@
 }
 
 @media (max-width: 1440px) {
+  .about-services-section .row {
+    margin-bottom: 34px;
+  }
+
   .about-services-section {
     padding: 35px 0;
   }
 
-  .about-services-grid {
-    gap: 10px;
-    margin-bottom: 25px;
-  }
-
   .about-service-item img {
-    width: 100px;
-    height: 100px;
+    width: 180px;
+    height: 160px;
     object-fit: contain;
     margin-bottom: 0;
   }
@@ -1012,17 +1016,17 @@
 }
 
 @media (max-width: 1366px) {
+  .about-services-section .row {
+    margin-bottom: 32px;
+  }
+
   .about-services-section {
     padding: 30px 0;
   }
 
-  .about-services-grid {
-    gap: 8px;
-  }
-
   .about-service-item img {
-    width: 90px;
-    height: 90px;
+    width: 160px;
+    height: 160px;
   }
 
   .about-service-item h3 {
@@ -1032,6 +1036,10 @@
 
 
 @media (max-width: 1200px) {
+  .about-services-section .row {
+    margin-bottom: 30px;
+  }
+
   .about-services-section {
     padding: 25px 0;
   }
@@ -1041,8 +1049,13 @@
   }
 
   .about-service-item img {
-    width: 80px;
-    height: 80px;
+    width: 150px;
+    height: 150px;
+  }
+
+  .about-service-item {
+    flex-direction: column;
+    gap: 12px;
   }
 
   .about-service-item h3 {
@@ -1056,6 +1069,10 @@
 }
 
 @media (max-width: 991px) {
+  .about-services-section .row {
+    margin-bottom: 28px;
+  }
+
   .about-services-section {
     padding: 20px 0;
   }
@@ -1064,14 +1081,14 @@
     margin-bottom: 20px;
   }
 
-  .about-services-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px 16px;
+  .about-service-item img {
+    width: 120px;
+    height: 120px;
   }
 
-  .about-service-item img {
-    width: 70px;
-    height: 70px;
+  .about-service-item {
+    flex-direction: column;
+    gap: 0px;
   }
 
   .about-service-item h3 {
@@ -1085,20 +1102,14 @@
 }
 
 @media (max-width: 767px) {
+  .about-services-section .row {
+    margin-bottom: 24px;
+  }
+
   .about-services-section {
     padding: 18px 0;
   }
 
-  .about-services-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px 16px;
-    margin-bottom: 28px;
-  }
-
-  .about-service-item img {
-    width: 60px;
-    height: 60px;
-  }
 
   .about-service-item h3 {
     font-size: 18px;
@@ -1115,10 +1126,15 @@
     padding: 15px 0;
   }
 
-  .about-service-item img {
-    width: 60px;
-    height: 60px;
+  .about-services-section h2 {
+    margin-bottom: 15px;
   }
+
+  .about-services-section .row {
+    margin-bottom: 15px;
+    row-gap: 15px;
+  }
+
 
   .about-service-item h3 {
     font-size: 17px;
@@ -1131,13 +1147,12 @@
 }
 
 @media (max-width: 480px) {
-  .about-services-section {
-    padding: 10px 0;
+  .about-services-section .row {
+    margin-bottom: 20px;
   }
 
-  .about-service-item img {
-    width: 50px;
-    height: 50px;
+  .about-services-section {
+    padding: 10px 0;
   }
 
   .about-service-item h3 {
@@ -1151,6 +1166,10 @@
 }
 
 @media (max-width: 360px) {
+  .about-services-section .row {
+    margin-bottom: 16px;
+  }
+
   .about-services-btn {
     font-size: 14px;
     padding: 4px 20px;
