@@ -50,7 +50,7 @@ h2 {
   -webkit-text-fill-color: transparent;
 }
 
-p {
+p, li {
   font-family: "PlusJakartaSans-Light";
   font-size: 19px;
   color: #212529;
@@ -1535,12 +1535,6 @@ p {
   margin: 0 0 40px;
 }
 
-.services-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 28px 3%;
-}
-
 .service-item {
   width: 48%;
   display: flex;
@@ -1561,7 +1555,42 @@ p {
   font-size: 24px;
   font-family: "PlusJakartaSans-Medium";
   color: #000000;
-  margin: 0 0 4px;
+  margin: 0 0 12px;
+}
+
+.service-card .service-icon-wrap {
+  margin-bottom: 14px;
+}
+
+.service-icon-wrap img {
+  display: block;
+  height: auto;
+}
+
+.service-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.service-list li {
+  position: relative;
+  padding-left: 16px;
+  line-height: 1.5;
+}
+
+.service-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #ea4f24;
 }
 
 .service-item p {
@@ -1570,7 +1599,7 @@ p {
 }
 
 .services-cta-wrap {
-  margin-top: 32px;
+  margin-top: 20px;
 }
 
 .services-section .services-cta-mobile {
@@ -1641,10 +1670,6 @@ p {
     max-width: 92%;
   }
 
-  .services-grid {
-    gap: 15px 1%;
-  }
-
   .services-section h3 {
     font-size: 22px;
     margin-bottom: 0px;
@@ -1703,10 +1728,6 @@ p {
 
   .services-content {
     width: 62%;
-  }
-
-  .services-grid {
-    gap: 10px 1%;
   }
 
   .services-section h3 {
@@ -1789,10 +1810,6 @@ p {
 
   .services-content {
     width: 55%;
-  }
-
-  .services-grid {
-    gap: 15px 0;
   }
 
   .service-item {
@@ -1898,10 +1915,6 @@ p {
 
   .service-item {
     width: 100%;
-  }
-
-  .services-grid {
-    gap: 10px 0;
   }
 
   .services-media img {
