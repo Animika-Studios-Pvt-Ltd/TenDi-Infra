@@ -569,3 +569,9 @@
     font-size: 14px;
   }
 }
+
+.header-dropdown>a i,
+.header-dropdown:hover .header-dropdown-menu,
+.header-dropdown.is-open .header-dropdown-menu {
+  display: none !important;
+}
