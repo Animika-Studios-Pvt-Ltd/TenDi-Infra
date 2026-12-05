@@ -1,0 +1,96 @@
+/* -------------------------------- Career Page -------------------------------- */
+.career-page-section {
+  background-color: #ffffff;
+  padding: 40px;
+}
+
+.career-page-section h2 {
+  display: inline-block;
+  margin: 0 0 10px;
+}
+
+.career-subtitle {
+  font-size: 22px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #1a2e59;
+  margin: 0 0 12px;
+}
+
+.career-lead {
+  max-width: 720px;
+  line-height: 1.65;
+  margin: 0 0 20px;
+}
+
+.career-page-section .row {
+  row-gap: 24px;
+}
+
+.career-card {
+  background-color: #f8f9fb;
+  border-radius: 8px;
+  padding: 28px 24px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.career-card h3 {
+  font-size: 21px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #1a2e59;
+  margin: 0 0 6px;
+}
+
+.career-meta {
+  font-size: 16px;
+  font-family: "PlusJakartaSans-Regular";
+  color: #ea4f24;
+  margin: 0;
+}
+
+.career-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 15px;
+}
+
+.career-apply-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #1a2e59;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.career-apply-link:hover {
+  color: #ea4f24;
+}
+
+@media (max-width: 991px) {
+  .career-page-section {
+    padding: 44px 0 56px;
+  }
+
+  .career-subtitle {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .career-page-section {
+    padding: 36px 0 48px;
+  }
+
+  .career-subtitle {
+    font-size: 18px;
+  }
+
+  .career-card h3 {
+    font-size: 19px;
+  }
+}
