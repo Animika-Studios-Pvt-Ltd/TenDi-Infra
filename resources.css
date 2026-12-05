@@ -1,0 +1,81 @@
+/* -------------------------------- Resources Page -------------------------------- */
+.resources-page-section {
+  background-color: #ffffff;
+  padding: 56px 0 72px;
+}
+
+.resources-page-section h2 {
+  display: inline-block;
+  margin: 0 0 12px;
+}
+
+.resources-lead {
+  max-width: 720px;
+  line-height: 1.65;
+  margin: 0 0 36px;
+}
+
+.resources-page-section .row {
+  row-gap: 24px;
+}
+
+.resource-card {
+  background-color: #f8f9fb;
+  border-radius: 8px;
+  padding: 28px 24px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.resource-tag {
+  display: inline-block;
+  font-family: "PlusJakartaSans-Medium";
+  color: #ea4f24;
+  margin-bottom: 8px;
+}
+
+.resource-card h3 {
+  font-size: 21px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #1a2e59;
+  margin: 0 0 10px;
+}
+
+.resource-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 20px;
+}
+
+.resource-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #1a2e59;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.resource-link:hover {
+  color: #ea4f24;
+}
+
+@media (max-width: 991px) {
+  .resources-page-section {
+    padding: 44px 0 56px;
+  }
+}
+
+@media (max-width: 767px) {
+  .resources-page-section {
+    padding: 36px 0 48px;
+  }
+
+  .resource-card h3 {
+    font-size: 19px;
+  }
+}
