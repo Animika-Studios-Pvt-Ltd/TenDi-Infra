@@ -1,0 +1,85 @@
+/* -------------------------------- Sitemap Page -------------------------------- */
+.sitemap-page-section {
+  background-color: #ffffff;
+  padding: 56px 0 72px;
+}
+
+.sitemap-page-section h2 {
+  display: inline-block;
+  margin: 0 0 32px;
+}
+
+.sitemap-group {
+  background-color: #f8f9fb;
+  border-radius: 8px;
+  padding: 28px 24px;
+  height: 100%;
+}
+
+.sitemap-group h3 {
+  font-size: 22px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #1a2e59;
+  margin: 0 0 16px;
+}
+
+.sitemap-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sitemap-list li {
+  position: relative;
+  padding-left: 16px;
+}
+
+.sitemap-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #ea4f24;
+}
+
+.sitemap-list li a {
+  font-size: 17px;
+  font-family: "PlusJakartaSans-Regular";
+  color: #212529;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.sitemap-list li a:hover {
+  color: #ea4f24;
+}
+
+@media (max-width: 991px) {
+  .sitemap-page-section {
+    padding: 44px 0 56px;
+  }
+
+  .sitemap-page-section .row {
+    row-gap: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .sitemap-page-section {
+    padding: 36px 0 48px;
+  }
+
+  .sitemap-group h3 {
+    font-size: 20px;
+  }
+
+  .sitemap-list li a {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,89 @@
+/* -------------------------------- Legal Pages -------------------------------- */
+.legal-page-section {
+  background-color: #ffffff;
+  padding: 56px 0 72px;
+}
+
+.legal-page-section h2 {
+  display: inline-block;
+  margin: 0 0 12px;
+}
+
+.legal-updated {
+  font-family: "PlusJakartaSans-Regular";
+  color: #ea4f24;
+  margin: 0 0 32px;
+}
+
+.legal-block {
+  margin-bottom: 28px;
+}
+
+.legal-block:last-child {
+  margin-bottom: 0;
+}
+
+.legal-block h3 {
+  font-size: 22px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #1a2e59;
+  margin: 0 0 10px;
+}
+
+.legal-block p {
+  line-height: 1.7;
+  margin: 0 0 12px;
+}
+
+.legal-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.legal-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 17px;
+  font-family: "PlusJakartaSans-Light";
+  color: #212529;
+  line-height: 1.6;
+}
+
+.legal-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #ea4f24;
+}
+
+@media (max-width: 991px) {
+  .legal-page-section {
+    padding: 44px 0 56px;
+  }
+
+  .legal-block h3 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .legal-page-section {
+    padding: 36px 0 48px;
+  }
+
+  .legal-block h3 {
+    font-size: 18px;
+  }
+
+  .legal-list li {
+    font-size: 15px;
+  }
+}
