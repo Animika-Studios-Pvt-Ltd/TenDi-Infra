@@ -419,3 +419,33 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 });
+
+// AOS (Animate On Scroll) Initialization
+(function () {
+  const animations = [
+    "fade-up",
+    "fade-right",
+    "zoom-in",
+    "slide-up",
+    "flip-up",
+    "fade-left",
+    "zoom-in-up",
+  ];
+  const sections = document.querySelectorAll("main > section:not(.hero-banner):not(.inner-banner):not(.advantage-section)");
+  sections.forEach((sec, index) => {
+    if (!sec.hasAttribute("data-aos")) {
+      sec.setAttribute("data-aos", animations[index % animations.length]);
+    }
+  });
+
+  if (typeof AOS !== "undefined") {
+    AOS.init({
+      duration: 700,
+      easing: "ease-out-cubic",
+      once: false,
+      mirror: true,
+      offset: 80,
+    });
+    window.addEventListener("load", () => AOS.refresh());
+  }
+})();

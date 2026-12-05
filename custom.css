@@ -43,7 +43,7 @@
 /* -------------------------------- Global Styles -------------------------------- */
 html,
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
   box-sizing: border-box;
 }
 
@@ -3319,5 +3319,25 @@ li {
 @media (max-width: 360px) {
   .inner-banner img {
     min-height: 130px;
+  }
+}
+
+/* -------------------------------- Scroll Reveal Animations -------------------------------- */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-section {
+    opacity: 1;
+    transform: none;
+    transition: none;
   }
 }
