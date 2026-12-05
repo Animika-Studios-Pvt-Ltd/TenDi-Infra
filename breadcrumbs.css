@@ -17,3 +17,44 @@
 .breadcrumb a:hover {
   text-decoration: underline;
 }
+
+@media (max-width: 1200px) {
+  .breadcrumb {
+    bottom: 0px;
+  }
+}
+
+@media (max-width: 991px) {
+  .breadcrumb {
+    bottom: 0px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 767px) {
+  .breadcrumb {
+    bottom: 0px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 575px) {
+  .breadcrumb {
+    bottom: 0px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .breadcrumb {
+    bottom: 0px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .breadcrumb {
+    bottom: 0px;
+    font-size: 11px;
+  }
+}

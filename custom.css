@@ -3173,4 +3173,37 @@ p {
   display: block;
   width: 100%;
   height: auto;
+  min-height: 220px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (max-width: 991px) {
+  .inner-banner img {
+    min-height: 180px;
+  }
+}
+
+@media (max-width: 767px) {
+  .inner-banner img {
+    min-height: 165px;
+  }
+}
+
+@media (max-width: 575px) {
+  .inner-banner img {
+    min-height: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .inner-banner img {
+    min-height: 140px;
+  }
+}
+
+@media (max-width: 360px) {
+  .inner-banner img {
+    min-height: 130px;
+  }
 }
