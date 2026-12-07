@@ -42,7 +42,7 @@
   background-color: #ffffff;
   border: 1px solid #e2e6ed;
   border-radius: 10px;
-  padding: 28px 26px;
+  padding: 15px 20px;
 }
 
 .contact-form-card h3 {
@@ -65,6 +65,10 @@
 .contact-form-card .form-control:focus {
   border-color: #1a2e59;
   box-shadow: none;
+}
+
+.cf-turnstile {
+  margin-bottom: 14px;
 }
 
 .contact-submit-btn {
