@@ -19,7 +19,7 @@
 
 .services-group-title {
   font-size: 24px;
-  font-family: "PlusJakartaSans-Regular";
+  font-family: "PlusJakartaSans-Medium";
   color: #ea4f24;
   margin: 0 0 18px;
 }
@@ -32,7 +32,7 @@
 .services-chevron-list {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 0;
 }
 
 .services-chevron-row {
@@ -50,20 +50,39 @@
 .services-chevron-photo img {
   display: block;
   width: 100%;
+  height: 88px;
   object-fit: cover;
 }
 
 .services-chevron-card {
+  position: relative;
+  z-index: 1;
   width: 58%;
-  margin-left: 4px;
-  padding: 14px 28px 14px 44px;
-  background: linear-gradient(90deg, #f8f9fb 0%, #ffffff 100%);
-  border-top: 1px solid #eef0f4;
-  border-bottom: 1px solid #eef0f4;
+  margin-left: 6px;
+  padding: 14px 28px 14px 48px;
+  background: transparent;
   clip-path: polygon(4% 0%, 100% 0%, 100% 100%, 4% 100%, 0% 50%);
   display: flex;
   align-items: center;
   gap: 18px;
+}
+
+.services-chevron-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(90deg, #d8dce3 0%, rgba(216, 220, 227, 0) 90%);
+  clip-path: polygon(4% 0%, 100% 0%, 100% 100%, 4% 100%, 0% 50%);
+}
+
+.services-chevron-card::after {
+  content: "";
+  position: absolute;
+  inset: 1px 0 1px 1px;
+  z-index: -1;
+  background: #ffffff;
+  clip-path: polygon(4% 0%, 100% 0%, 100% 100%, 4% 100%, 0% 50%);
 }
 
 .services-chevron-card img {
@@ -71,7 +90,7 @@
 }
 
 .services-chevron-card h3 {
-  font-size: 22px;
+  font-size: 28px;
   font-family: "PlusJakartaSans-Regular";
   color: #1a2e59;
   margin: 0;
