@@ -1,0 +1,80 @@
+/* -------------------------------- Locations Page -------------------------------- */
+.locations-page-section {
+  background-color: #ffffff;
+  padding: 56px 0 72px;
+}
+
+.locations-page-section h2 {
+  display: inline-block;
+  margin: 0 0 12px;
+}
+
+.locations-lead {
+  max-width: 720px;
+  line-height: 1.65;
+  margin: 0 0 36px;
+}
+
+.locations-page-section .row {
+  row-gap: 24px;
+}
+
+.location-office-card {
+  background-color: #f8f9fb;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.location-office-card img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.location-office-body {
+  padding: 10px 20px;
+}
+
+.location-office-tag {
+  display: inline-block;
+  font-size: 16px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #ea4f24;
+  margin-bottom: 6px;
+}
+
+.location-office-body h3 {
+  font-size: 22px;
+  font-family: "PlusJakartaSans-Medium";
+  color: #1a2e59;
+  margin: 0 0 10px;
+}
+
+.location-office-body p {
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+@media (max-width: 991px) {
+  .locations-page-section {
+    padding: 44px 0 56px;
+  }
+}
+
+@media (max-width: 767px) {
+  .locations-page-section {
+    padding: 36px 0 48px;
+  }
+
+  .location-office-card img {
+    height: 170px;
+  }
+
+  .location-office-body h3 {
+    font-size: 20px;
+  }
+}
