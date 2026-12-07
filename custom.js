@@ -449,3 +449,50 @@ document.addEventListener("DOMContentLoaded", () => {
     window.addEventListener("load", () => AOS.refresh());
   }
 })();
+
+// Contact Us Form -> Google Sheets Submission
+(function () {
+  const form = document.getElementById("contactForm");
+  const statusEl = document.getElementById("contactFormStatus");
+  if (!form) return;
+
+  const WEB_APP_URL =
+    "https://script.google.com/macros/s/AKfycbxItk4iRfYBdtDyfUv_eqAp3rbrfKL14MKUrpx2-7xw9pxG7iZe9veG5t9aZ3JywtdF2g/exec";
+
+  form.addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const turnstileInput = form.querySelector('input[name="cf-turnstile-response"]');
+    if (turnstileInput && !turnstileInput.value) {
+      if (statusEl) statusEl.textContent = "Please complete the CAPTCHA verification.";
+      return;
+    }
+
+    const submitBtn = form.querySelector('button[type="submit"]');
+    if (submitBtn) submitBtn.disabled = true;
+    if (statusEl) statusEl.textContent = "Submitting...";
+
+    const payload = {
+      name: form.name.value.trim(),
+      email: form.email.value.trim(),
+      mobile: form.mobile.value.trim(),
+      projectType: form.projectType.value.trim(),
+      message: form.querySelector("textarea")?.value.trim() || "",
+    };
+
+    try {
+      await fetch(WEB_APP_URL, {
+        method: "POST",
+        mode: "no-cors",
+        body: JSON.stringify(payload),
+      });
+      form.reset();
+      if (typeof turnstile !== "undefined") turnstile.reset();
+      if (statusEl) statusEl.textContent = "Thank you! Your message has been submitted.";
+    } catch (err) {
+      if (statusEl) statusEl.textContent = "Something went wrong. Please try again.";
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
+  });
+})();

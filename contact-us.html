@@ -105,16 +105,28 @@
           <div class="col-lg-6">
             <div class="contact-form-card">
               <h3>Ask Us Anything!</h3>
-              <form action="#" method="post">
-                <input type="text" class="form-control" placeholder="Name*" required />
-                <input type="email" class="form-control" placeholder="E-mail ID*" required />
-                <input type="text" class="form-control" placeholder="Project Type*" required />
+              <form id="contactForm" action="#" method="post">
+                <input type="text" class="form-control" name="name" placeholder="Name*" required />
+                <input type="email" class="form-control" name="email" placeholder="E-mail ID*" required />
+                <input
+                  type="tel"
+                  class="form-control"
+                  name="mobile"
+                  placeholder="Mobile Number*"
+                  pattern="[6-9][0-9]{9}"
+                  maxlength="10"
+                  inputmode="numeric"
+                  title="Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9"
+                  required
+                />
+                <input type="text" class="form-control" name="projectType" placeholder="Project Type*" required />
                 <textarea class="form-control" rows="4" placeholder="Message"></textarea>
                 <div class="cf-turnstile" data-sitekey="0x4AAAAAAGjx4w5eyeLVS4O7"></div>
                 <button type="submit" class="contact-submit-btn">
                   <span>Submit</span>
                   <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                 </button>
+                <p id="contactFormStatus" class="contact-form-status" aria-live="polite"></p>
               </form>
             </div>
           </div>
