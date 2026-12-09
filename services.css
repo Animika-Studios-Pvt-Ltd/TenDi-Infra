@@ -32,7 +32,7 @@
 .services-chevron-list {
   display: flex;
   flex-direction: column;
-  gap: 0;
+  gap: 14px;
 }
 
 .services-chevron-row {
@@ -50,7 +50,6 @@
 .services-chevron-photo img {
   display: block;
   width: 100%;
-  height: 88px;
   object-fit: cover;
 }
 
@@ -122,7 +121,7 @@
 }
 
 .services-chevron-row-reverse .services-chevron-photo img {
-  height: 92px;
+
 }
 
 .services-sublist {
