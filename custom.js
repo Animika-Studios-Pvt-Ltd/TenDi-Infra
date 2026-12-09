@@ -496,3 +496,43 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 })();
+
+// Location Card -> Google Map Switcher (Contact Us & Locations pages)
+(function () {
+  const mapFrame = document.getElementById("locationMapFrame");
+  const mapWrap = mapFrame ? mapFrame.closest(".contact-map-wrap") : null;
+  const cards = document.querySelectorAll(".contact-location-card[data-map], .location-office-card[data-map]");
+  if (!mapFrame || !mapWrap || !cards.length) return;
+
+  const container = mapWrap.parentElement;
+
+  function placeMapForViewport(activeCard) {
+    if (window.innerWidth <= 767 && activeCard) {
+      const col = activeCard.closest('[class*="col-"]');
+      if (col) {
+        col.after(mapWrap);
+        return;
+      }
+    }
+    if (container) container.appendChild(mapWrap);
+  }
+
+  const initialActive = document.querySelector(".contact-location-card.is-active, .location-office-card.is-active");
+  placeMapForViewport(initialActive);
+
+  cards.forEach((card) => {
+    card.addEventListener("click", () => {
+      const mapUrl = card.getAttribute("data-map");
+      if (!mapUrl) return;
+      cards.forEach((c) => c.classList.remove("is-active"));
+      card.classList.add("is-active");
+      mapFrame.src = mapUrl;
+      placeMapForViewport(card);
+    });
+  });
+
+  window.addEventListener("resize", () => {
+    const currentActive = document.querySelector(".contact-location-card.is-active, .location-office-card.is-active");
+    placeMapForViewport(currentActive);
+  });
+})();
