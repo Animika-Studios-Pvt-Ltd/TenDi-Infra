@@ -32,7 +32,7 @@
 .services-chevron-list {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
 }
 
 .services-chevron-row {
@@ -57,10 +57,10 @@
   position: relative;
   z-index: 1;
   width: 58%;
-  margin-left: 6px;
-  padding: 14px 28px 14px 48px;
+  margin-left: 0px;
+  padding: 14px 28px 14px 52px;
   background: transparent;
-  clip-path: polygon(4% 0%, 100% 0%, 100% 100%, 4% 100%, 0% 50%);
+  clip-path: polygon(6% 0%, 100% 0%, 100% 100%, 6% 100%, 0% 50%);
   display: flex;
   align-items: center;
   gap: 18px;
@@ -72,16 +72,16 @@
   inset: 0;
   z-index: -2;
   background: linear-gradient(90deg, #d8dce3 0%, rgba(216, 220, 227, 0) 90%);
-  clip-path: polygon(4% 0%, 100% 0%, 100% 100%, 4% 100%, 0% 50%);
+  clip-path: polygon(6% 0%, 100% 0%, 100% 100%, 6% 100%, 0% 50%);
 }
 
 .services-chevron-card::after {
   content: "";
   position: absolute;
-  inset: 1px 0 1px 1px;
+  inset: 1px 0 1px 1.5px;
   z-index: -1;
   background: #ffffff;
-  clip-path: polygon(4% 0%, 100% 0%, 100% 100%, 4% 100%, 0% 50%);
+  clip-path: polygon(6% 0%, 100% 0%, 100% 100%, 6% 100%, 0% 50%);
 }
 
 .services-chevron-card img {
@@ -98,30 +98,39 @@
 /* Reversed Rows (Construction Services) */
 .services-chevron-row-reverse {
   align-items: flex-start;
-  margin-bottom: 18px;
+  margin-bottom: 28px;
 }
 
 .services-chevron-row-reverse .services-chevron-left {
   width: 58%;
-  padding-right: 12px;
+  padding-right: 0;
 }
 
 .services-chevron-row-reverse .services-chevron-card {
   width: 100%;
   margin-left: 0;
   padding: 14px 40px 14px 20px;
-  background: linear-gradient(90deg, #ffffff 0%, #f8f9fb 100%);
+  clip-path: polygon(0% 0%, 96% 0%, 100% 50%, 96% 100%, 0% 100%);
+}
+
+.services-chevron-row-reverse .services-chevron-card::before {
+  background: linear-gradient(270deg, #d8dce3 0%, rgba(216, 220, 227, 0) 90%);
+  clip-path: polygon(0% 0%, 96% 0%, 100% 50%, 96% 100%, 0% 100%);
+}
+
+.services-chevron-row-reverse .services-chevron-card::after {
+  inset: 1px 1px 1px 0;
   clip-path: polygon(0% 0%, 96% 0%, 100% 50%, 96% 100%, 0% 100%);
 }
 
 .services-chevron-row-reverse .services-chevron-photo {
   width: 42%;
-  margin-left: 4px;
+  margin-left: 0px;
   clip-path: polygon(8% 0%, 100% 0%, 100% 100%, 8% 100%, 0% 50%);
 }
 
 .services-chevron-row-reverse .services-chevron-photo img {
-
+  height: 100px;
 }
 
 .services-sublist {
@@ -129,7 +138,7 @@
   margin: 14px 0 0 20px;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 6px 24px;
 }
 
