@@ -1529,13 +1529,19 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 20px;
+}
+
+.about-quality-item img {
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .about-quality-item span {
   font-size: 28px;
   font-family: "PlusJakartaSans-Medium";
   color: #1a2e59;
+  text-align: left;
 }
 
 .about-quality-cta {
@@ -1597,7 +1603,7 @@
   }
 
   .about-quality-item {
-    gap: 10px;
+    gap: 20px;
   }
 
   .about-quality-item img {
@@ -1607,7 +1613,7 @@
   }
 
   .about-quality-item span {
-    font-size: 26px;
+    font-size: 25px;
   }
 }
 
@@ -1626,7 +1632,7 @@
   }
 
   .about-quality-item span {
-    font-size: 25px;
+    font-size: 24px;
   }
 
   .about-quality-cta {
@@ -1644,7 +1650,7 @@
   }
 
   .about-quality-item {
-    gap: 6px;
+    gap: 15px;
   }
 
   .about-quality-item img {
@@ -1683,6 +1689,7 @@
 
   .about-quality-item span {
     font-size: 21px;
+    text-align: center;
   }
 
   .about-quality-btn {
