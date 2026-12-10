@@ -6,7 +6,7 @@
 
 .services-page-section h2 {
   display: inline-block;
-  margin: 0 0 28px;
+  margin: 0 0 30px;
 }
 
 .services-group {
@@ -50,8 +50,8 @@
 .services-chevron-photo img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
 }
 
 .services-chevron-card {
@@ -162,6 +162,10 @@
 }
 
 @media (max-width: 1440px) {
+  .services-page-section h2 {
+    margin-bottom: 24px;
+  }
+
   .services-group-title {
     font-size: 23px;
   }
@@ -190,6 +194,10 @@
 }
 
 @media (max-width: 1200px) {
+  .services-page-section h2 {
+    margin-bottom: 20px;
+  }
+
   .services-group-title {
     font-size: 21px;
   }
@@ -216,6 +224,10 @@
 }
 
 @media (max-width: 991px) {
+  .services-page-section h2 {
+    margin-bottom: 18px;
+  }
+
   .services-group-title {
     font-size: 20px;
   }
@@ -229,9 +241,24 @@
     padding-left: 0;
   }
 
+  .services-chevron-photo,
+  .services-chevron-card,
+  .services-chevron-row-reverse .services-chevron-left,
+  .services-chevron-row-reverse .services-chevron-photo {
+    width: 50%;
+  }
+
+  .services-chevron-row-reverse .services-chevron-card {
+    width: 100%;
+  }
+
   .services-chevron-card {
     padding: 12px 18px 12px 36px;
     gap: 14px;
+  }
+
+  .services-chevron-card img {
+    width: 45px;
   }
 
   .services-chevron-card h3 {
@@ -240,6 +267,10 @@
 }
 
 @media (max-width: 767px) {
+  .services-page-section h2 {
+    margin-bottom: 16px;
+  }
+
   .services-group-title {
     font-size: 19px;
   }
@@ -276,9 +307,13 @@
 
   .services-chevron-card,
   .services-chevron-row-reverse .services-chevron-card {
-    padding: 14px 16px;
+    padding: 10px 16px;
     justify-content: center;
     text-align: center;
+  }
+
+  .services-chevron-card img {
+    width: 50px;
   }
 
   .services-sublist {
@@ -288,6 +323,10 @@
 }
 
 @media (max-width: 575px) {
+  .services-page-section h2 {
+    margin-bottom: 14px;
+  }
+
   .services-group {
     margin-bottom: 28px;
   }
@@ -307,9 +346,17 @@
   .services-chevron-card h3 {
     font-size: 17px;
   }
+
+  .services-chevron-card img {
+    width: 45px;
+  }
 }
 
 @media (max-width: 480px) {
+  .services-page-section h2 {
+    margin-bottom: 12px;
+  }
+
   .services-page-section {
     padding: 15px 0;
   }
