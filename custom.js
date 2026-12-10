@@ -261,7 +261,9 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function getDimensionsTotal() {
-    return isSingleDimensionView() ? dimensionItems.length : dimensionSlides.length;
+    return isSingleDimensionView()
+      ? dimensionItems.length
+      : dimensionSlides.length;
   }
 
   function renderDimensions(index) {
@@ -270,9 +272,12 @@ document.addEventListener("DOMContentLoaded", () => {
     const total = getDimensionsTotal();
     const safeIndex = ((index % total) + total) % total;
     dimensionsIndex = safeIndex;
-    const items = single ? [dimensionItems[safeIndex]] : dimensionSlides[safeIndex];
+    const items = single
+      ? [dimensionItems[safeIndex]]
+      : dimensionSlides[safeIndex];
     const colClass = single ? "col-12" : "col-sm-6";
-    const numStr = safeIndex + 1 < 10 ? `0${safeIndex + 1}` : `${safeIndex + 1}`;
+    const numStr =
+      safeIndex + 1 < 10 ? `0${safeIndex + 1}` : `${safeIndex + 1}`;
     const totalStr = total < 10 ? `0${total}` : `${total}`;
 
     dimensionsTrack.innerHTML = items
@@ -289,7 +294,7 @@ document.addEventListener("DOMContentLoaded", () => {
               </div>
             </div>
           </div>
-        </div>`
+        </div>`,
       )
       .join("");
     dimensionsCounter.innerHTML = `<u>${numStr}</u>/${totalStr}`;
@@ -361,8 +366,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 5. Testimonials Carousel
   const testimonials = [
-    "TenDi Infra demonstrated exceptional technical depth and schedule discipline throughout our commercial tower build. Their proactive engineering solutions saved both time and structural cost without compromising quality.",
-    "Working with TenDi Infra on our institutional campus was seamless. Their transparent reporting, safety culture, and exposed concrete craftsmanship exceeded every expectation.",
+    "Tendi Infra Pvt. Ltd. demonstrated exceptional technical depth and schedule discipline throughout our commercial tower build. Their proactive engineering solutions saved both time and structural cost without compromising quality.",
+    "Working with Tendi Infra Pvt. Ltd. on our institutional campus was seamless. Their transparent reporting, safety culture, and exposed concrete craftsmanship exceeded every expectation.",
     "From statutory approvals to final turnkey handover, TenDi delivered our industrial facility on budget and ahead of our production launch timeline.",
   ];
 
@@ -387,7 +392,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const clientsTrack = document.getElementById("clientsTrack");
 
   if (clientsTrack) {
-    const clientItems = Array.from(clientsTrack.children).map((el) => el.outerHTML);
+    const clientItems = Array.from(clientsTrack.children).map(
+      (el) => el.outerHTML,
+    );
     let clientsIndex = 0;
 
     function getClientsPerView() {
@@ -431,7 +438,9 @@ document.addEventListener("DOMContentLoaded", () => {
     "fade-left",
     "zoom-in-up",
   ];
-  const sections = document.querySelectorAll("main > section:not(.hero-banner):not(.inner-banner):not(.advantage-section)");
+  const sections = document.querySelectorAll(
+    "main > section:not(.hero-banner):not(.inner-banner):not(.advantage-section)",
+  );
   sections.forEach((sec, index) => {
     if (!sec.hasAttribute("data-aos")) {
       sec.setAttribute("data-aos", animations[index % animations.length]);
@@ -462,9 +471,12 @@ document.addEventListener("DOMContentLoaded", () => {
   form.addEventListener("submit", async function (e) {
     e.preventDefault();
 
-    const turnstileInput = form.querySelector('input[name="cf-turnstile-response"]');
+    const turnstileInput = form.querySelector(
+      'input[name="cf-turnstile-response"]',
+    );
     if (turnstileInput && !turnstileInput.value) {
-      if (statusEl) statusEl.textContent = "Please complete the CAPTCHA verification.";
+      if (statusEl)
+        statusEl.textContent = "Please complete the CAPTCHA verification.";
       return;
     }
 
@@ -488,9 +500,11 @@ document.addEventListener("DOMContentLoaded", () => {
       });
       form.reset();
       if (typeof turnstile !== "undefined") turnstile.reset();
-      if (statusEl) statusEl.textContent = "Thank you! Your message has been submitted.";
+      if (statusEl)
+        statusEl.textContent = "Thank you! Your message has been submitted.";
     } catch (err) {
-      if (statusEl) statusEl.textContent = "Something went wrong. Please try again.";
+      if (statusEl)
+        statusEl.textContent = "Something went wrong. Please try again.";
     } finally {
       if (submitBtn) submitBtn.disabled = false;
     }
@@ -501,7 +515,9 @@ document.addEventListener("DOMContentLoaded", () => {
 (function () {
   const mapFrame = document.getElementById("locationMapFrame");
   const mapWrap = mapFrame ? mapFrame.closest(".contact-map-wrap") : null;
-  const cards = document.querySelectorAll(".contact-location-card[data-map], .location-office-card[data-map]");
+  const cards = document.querySelectorAll(
+    ".contact-location-card[data-map], .location-office-card[data-map]",
+  );
   if (!mapFrame || !mapWrap || !cards.length) return;
 
   const container = mapWrap.parentElement;
@@ -517,7 +533,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (container) container.appendChild(mapWrap);
   }
 
-  const initialActive = document.querySelector(".contact-location-card.is-active, .location-office-card.is-active");
+  const initialActive = document.querySelector(
+    ".contact-location-card.is-active, .location-office-card.is-active",
+  );
   placeMapForViewport(initialActive);
 
   cards.forEach((card) => {
@@ -532,7 +550,9 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   window.addEventListener("resize", () => {
-    const currentActive = document.querySelector(".contact-location-card.is-active, .location-office-card.is-active");
+    const currentActive = document.querySelector(
+      ".contact-location-card.is-active, .location-office-card.is-active",
+    );
     placeMapForViewport(currentActive);
   });
 })();
