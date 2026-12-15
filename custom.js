@@ -22,27 +22,33 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
 
-    headerNav.querySelectorAll(".header-dropdown > a").forEach((toggleLink) => {
-      toggleLink.addEventListener("click", (e) => {
-        if (window.innerWidth <= 991) {
-          e.preventDefault();
-          const parentDropdown = toggleLink.parentElement;
-          const wasOpen = parentDropdown.classList.contains("is-open");
-          headerNav
-            .querySelectorAll(".header-dropdown.is-open")
-            .forEach((item) => {
-              item.classList.remove("is-open");
-            });
-          if (!wasOpen) {
-            parentDropdown.classList.add("is-open");
+    // Set to true to enable the mobile Projects dropdown submenu
+    const enableMobileDropdown = false;
+
+    if (enableMobileDropdown) {
+      headerNav.querySelectorAll(".header-dropdown > a").forEach((toggleLink) => {
+        toggleLink.addEventListener("click", (e) => {
+          if (window.innerWidth <= 991) {
+            e.preventDefault();
+            const parentDropdown = toggleLink.parentElement;
+            const wasOpen = parentDropdown.classList.contains("is-open");
+            headerNav
+              .querySelectorAll(".header-dropdown.is-open")
+              .forEach((item) => {
+                item.classList.remove("is-open");
+              });
+            if (!wasOpen) {
+              parentDropdown.classList.add("is-open");
+            }
           }
-        }
+        });
       });
-    });
+    }
 
     headerNav.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
         if (
+          enableMobileDropdown &&
           link.parentElement.classList.contains("header-dropdown") &&
           window.innerWidth <= 991
         ) {
