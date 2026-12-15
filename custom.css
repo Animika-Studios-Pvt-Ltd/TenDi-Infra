@@ -846,7 +846,8 @@ li {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 90px;
+  min-height: 90px;
+  height: auto;
   margin-bottom: 0px;
 }
 
@@ -1038,13 +1039,17 @@ li {
     font-size: 16px;
   }
 
+  .competence-header p {
+    text-align: left;
+  }
+
   .competence-grid {
     row-gap: 16px;
   }
 
   .competence-icon-wrap {
     height: auto;
-    margin-bottom: 8px;
+    margin-bottom: 0px;
   }
 
   .competence-icon-wrap img {
@@ -1076,12 +1081,12 @@ li {
   }
 
   .competence-grid {
-    row-gap: 0px;
+    row-gap: 10px;
   }
 
   .competence-icon-wrap img {
     max-height: 70px;
-    margin-bottom: -40px;
+    margin-bottom: 0;
   }
 }
 
