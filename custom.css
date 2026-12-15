@@ -170,10 +170,28 @@ li {
   overflow: hidden;
 }
 
-.hero-banner>img {
+.hero-banner>img,
+.hero-banner .carousel-item img {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.hero-banner .carousel-indicators {
+  z-index: 3;
+}
+
+.hero-banner .carousel-indicators [data-bs-target] {
+  background-color: #1a2e59;
+  opacity: 0.45;
+  height: 4px;
+  border-radius: 2px;
+  transition: opacity 0.3s ease, background-color 0.3s ease;
+}
+
+.hero-banner .carousel-indicators .active {
+  background-color: #ea4f24;
+  opacity: 1;
 }
 
 .hero-overlay {

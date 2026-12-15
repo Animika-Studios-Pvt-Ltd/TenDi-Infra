@@ -61,17 +61,51 @@
   <main>
     <!-- Hero Banner Section -->
     <section class="hero-banner">
-      <img src="images/banner-1.webp" alt="Modern architectural building and engineering blueprints" />
-      <div class="hero-overlay">
-        <div class="container-fluid hero-fluid">
-          <div class="row hero-row">
-            <div class="col-lg-5 offset-lg-7 col-md-5 offset-md-7">
-              <div class="hero-content">
-                <h1>
-                  <span>A Higher Dimension of</span>
-                  <span>Engineering</span>
-                </h1>
-                <p>Precision by Principle. Excellence by Design.</p>
+      <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <picture>
+              <source media="(max-width: 767px)" srcset="images/banner-1-small.webp" />
+              <img src="images/banner-1.webp" class="d-block w-100" alt="Modern architectural building and engineering blueprints" />
+            </picture>
+            <div class="hero-overlay">
+              <div class="container-fluid hero-fluid">
+                <div class="row hero-row">
+                  <div class="col-lg-5 offset-lg-7 col-md-5 offset-md-7">
+                    <div class="hero-content">
+                      <h1>
+                        <span>A Higher Dimension of</span>
+                        <span>Engineering</span>
+                      </h1>
+                      <p>Precision by Principle. Excellence by Design.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <picture>
+              <source media="(max-width: 767px)" srcset="images/banner-2-small.webp" />
+              <img src="images/banner-2.webp" class="d-block w-100" alt="TenDi Infra engineering and construction excellence" />
+            </picture>
+            <div class="hero-overlay">
+              <div class="container-fluid hero-fluid">
+                <div class="row hero-row">
+                  <div class="col-lg-5 offset-lg-7 col-md-5 offset-md-7">
+                    <div class="hero-content">
+                      <h1>
+                        <span>Building Tomorrow with</span>
+                        <span>Integrity</span>
+                      </h1>
+                      <p>Integrated Expertise. End-to-End Project Delivery.</p>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

@@ -1,4 +1,14 @@
 document.addEventListener("DOMContentLoaded", () => {
+  // 0. Hero Banner Carousel (4s auto-scroll)
+  const heroCarouselEl = document.getElementById("heroCarousel");
+  if (heroCarouselEl && typeof bootstrap !== "undefined" && bootstrap.Carousel) {
+    new bootstrap.Carousel(heroCarouselEl, {
+      interval: 4000,
+      ride: "carousel",
+      pause: "hover",
+    });
+  }
+
   // 1. Mobile Navigation Toggle
   const menuToggle = document.getElementById("menuToggle");
   const headerNav = document.getElementById("headerNav");
