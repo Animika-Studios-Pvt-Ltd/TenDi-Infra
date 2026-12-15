@@ -1,7 +1,7 @@
 /* -------------------------------- Career Page -------------------------------- */
 .career-page-section {
   background-color: #ffffff;
-  padding: 40px;
+  padding: 40px 0;
 }
 
 .career-page-section h2 {
@@ -73,24 +73,74 @@
 
 @media (max-width: 991px) {
   .career-page-section {
-    padding: 44px 0 56px;
+    padding: 30px 0px;
+  }
+
+  .career-page-section .row {
+    row-gap: 20px;
   }
 
   .career-subtitle {
     font-size: 20px;
   }
+
+  .career-lead {
+    margin-bottom: 18px;
+  }
+
+  .career-card {
+    padding: 20px 18px;
+  }
 }
 
 @media (max-width: 767px) {
   .career-page-section {
-    padding: 36px 0 48px;
+    padding: 20px 0;
+  }
+
+  .career-page-section .row {
+    row-gap: 16px;
   }
 
   .career-subtitle {
     font-size: 18px;
   }
 
+  .career-lead {
+    margin-bottom: 16px;
+  }
+
+  .career-card {
+    padding: 16px 14px;
+  }
+
   .career-card h3 {
     font-size: 19px;
+  }
+}
+
+@media (max-width: 575px) {
+  .career-page-section {
+    padding: 10px 0;
+  }
+
+  .career-page-section .row {
+    row-gap: 12px;
+  }
+
+  .career-subtitle {
+    font-size: 17px;
+  }
+
+  .career-lead {
+    margin-bottom: 14px;
+  }
+
+  .career-card {
+    padding: 14px 12px;
+  }
+
+  .career-card h3 {
+    font-size: 18px;
   }
 }
